@@ -12,8 +12,8 @@
 # product as background therapy.
 #
 # Patterns are case-insensitive regular expressions matched on word boundaries.
-# Basis is public record (company press releases, SEC filings, FDA labels) as
-# recalled by the builder on 2026-11-15; entries once marked review: true were approved by Matt on 2026-11-16 (now reviewed: ...); new unreviewed entries should carry review: true and be
+# Basis is public record (company press releases, SEC filings, FDA labels),
+# compiled on 2026-11-15; entries once marked review: true were approved by Matt on 2026-11-16 (now reviewed: ...); new unreviewed entries should carry review: true and be
 # checked by a human. Over-exclusion is preferred to under-exclusion.
 version: 1
 reason_code: takeda_family

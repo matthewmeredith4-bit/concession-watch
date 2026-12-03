@@ -288,7 +288,7 @@ footer .in{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:
       <li>One row per Drug Tariff Part VIIIA pack per month, January 2014 onwards, about 487,000 rows. The target is a concession for that pack next month.</li>
       <li>Inputs: concession history, the Tariff price path including next month's published price, whether that price covers the last concession price, category, prescribing volume (three months behind), other packs of the same medicine, and season. A gradient-boosted model, compared against simple rules and a logistic regression.</li>
       <li>The forecast is made early each month, once the previous month's concession list is final, giving two to six weeks' notice.</li>
-      <li>Data checks were done by a second AI run that was not shown the build notes, plus a later AI review against CPE's archive. There has been no human or external audit.</li>
+      <li>How it was built: Matt set the direction, with AI (Claude) used as a coding and analysis tool. The data were checked by an independent AI review that wasn't shown the build notes, and the November list was scored against CPE's own final list. There has been no human or external audit.</li>
       <li>Weak spots: first-ever supply failures leave no trace in prices and are missed; Category C packs are close to unpredictable.</li>
     </ul>
     <ul class="small">
@@ -298,7 +298,7 @@ footer .in{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:
       <li><a href="https://www.nhsbsa.nhs.uk/pharmacies-gp-practices-and-appliance-contractors/serious-shortage-protocols-ssps">NHSBSA Serious Shortage Protocols</a></li>
       <li><a href="https://www.gov.uk/government/collections/medicine-supply-disruption-statistics-uk">DHSC medicine supply disruption statistics</a></li>
       <li><a href="https://cpe.org.uk/our-latest-news-category/dispensing-and-supply/">CPE dispensing and supply news</a></li>
-      <li>Data as of {{ d.as_of_label }}: concession lists to {{ d.feature_label }}, Drug Tariff to {{ d.target_label }}, prescribing volume to {{ d.volume_label }}.</li>
+      <li>Data as of {{ d.as_of_label }}, when the watchlist was made: concession lists to {{ d.feature_label }}, Drug Tariff to {{ d.target_label }}, prescribing volume to {{ d.volume_label }}.</li>
     </ul>
   </div>
 </div></section>
@@ -307,7 +307,7 @@ footer .in{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:
 <footer class="band"><div class="in">
   <div class="stack-v">
     <p class="brand">Concession Watch</p>
-    <p class="small">Built by Matt Meredith, a Biological Sciences student at Queen's University Belfast on a regulatory affairs placement year. Independent student research using public data. Not clinical or purchasing advice. Not affiliated with or reviewed by any employer, the NHS or DHSC.</p>
+    <p class="small">Built by Matt Meredith, a Biological Sciences student at Queen's University Belfast on a regulatory affairs placement year. Independent student research using public data, with AI used as a coding tool. Not clinical or purchasing advice. Not affiliated with or reviewed by any employer, the NHS or DHSC.</p>
   </div>
   <div class="stack-v">
     <p class="small">Questions, corrections or ideas to take it further are welcome: matthewmeredith4@gmail.com</p>

@@ -1,11 +1,11 @@
-> **Historical.** This is the original build document, from when the project lived in `fda-decisions-build` as `shortage_watch/`. The project is parked; see README.md for the current layout.
+# Original plan (16 Nov 2026)
 
-# Shortage Watch: specification
+The plan the project was built to, written before any data was collected. It still uses the first name, Shortage Watch, and the old folder layout. How things actually turned out is in `../DECISIONS.md` and `../reports/`.
 
-Project 3 in Matt Meredith's portfolio (after FDA Decision Edge and UK Access Scorecard). Chosen 16 Nov 2026 with defaults; Matt is not reviewing until the findings Doc is ready.
+Project 3 in Matt Meredith's portfolio, after FDA Decision Edge and UK Access Scorecard.
 
 ## 1. Who and why
-Matt is a QUB Biological Sciences student on a regulatory affairs placement at Takeda UK, from Belfast, aiming at consulting, health policy and pharma strategy. This is his social-good build, meant for competitions (Hult Prize, Imperial IGHI Health Innovation Prize, Map the System, One Young World, UnLtd, QUB What's the Big Idea), for pharmacy and NHS audiences, and to show an operations/supply-chain angle that consultancies value.
+A social-impact build for health-innovation competitions, pharmacy and NHS audiences, showing operations and supply-chain thinking alongside regulatory affairs.
 
 Question: can free public data warn, one to three months ahead, which generic medicines in England are about to go short (proxied by a DHSC price concession), and what has the concession system cost the NHS?
 
@@ -17,7 +17,7 @@ Context to re-verify: concessions hit record levels in 2026 (over 250 in July 20
 - Never contact anyone, post, email or file an FOI: drafts only.
 - Never invent data. Blank plus reason code.
 - No clinical advice. The output is a supply-risk signal for planners, not guidance to patients.
-- Questions for Matt only in the findings Doc's "Decide here", each with a default; otherwise decide, log in ../DECISIONS.md and continue.
+- Every judgement call is logged in ../DECISIONS.md with the reason and the alternative.
 
 ## 3. Data (checked 16 Nov 2026 unless marked)
 | Data | Source | Status |
@@ -45,10 +45,10 @@ Candidate features: Tariff price level and change over 1/3/6/12 months; price as
 1. Sources and data audit: confirm every source, find the historical Drug Tariff and concession archives, write ../SOURCES.md. Exit: each source has status, format, date range, and a sample parsed.
 2. Panel: build `data/panel.parquet` (pack × month, 2014–now) joining Tariff, concessions, volume, licence holders. Exit: `reports/P2_panel.md` with row counts, join rates by year (target ≥ 90% of concessions matched to a Tariff pack), and hand-checks of 20 random matches.
 3. Model and back-test as section 5. Exit: `reports/P3_model.md`; holdout scored once.
-4. Independent checker (Agent subagent, model opus, not shown the builder's notes): re-derive 30 random panel rows from sources; check look-ahead; recompute headline cost numbers; run at least three searches for an existing free public early-warning tool and say how this differs; confirm Takeda exclusion. Exit: `reports/P4_check.md`, error rate under 5% or fixed.
-5. Findings Doc (Claude Doc "Shortage Watch: findings (draft for Matt)"): six-line summary, headline numbers, three findings with evidence, the current top-20 watchlist (as a supply-risk signal, with caveats), cost of concessions, red-team section (how a pharmacy-economics expert and a generics manufacturer would attack it), competition angle (one paragraph on how this becomes a Hult/IGHI entry and who it helps), "Decide here" (max 3 questions with defaults). Record its link in progress.json.
-6. Dashboard and drafts: static single-page site in `shortage_watch/site/` (Jinja2 + ECharts via CDN; load the frontend-design skill first): this month's watchlist, a product page view with price and concession history, back-test performance, cost chart, method and sources, as-of date, banner "Independent student research using public data. Not clinical or purchasing advice." Publish as a PRIVATE Claude artifact; record the link. Add `src/update.py` monthly refresh. Drafts (in the findings Doc): three LinkedIn posts, a one-page competition pitch, a one-page outreach note for pharmacy bodies (CPE, NPA, RPS) and academics. Nothing posted or sent.
-7. Lessons: write `reports/LESSONS.md` (what worked, what wasted time, data or method lessons, what would make the next project better). Then set progress.json complete.
+4. Independent check (a separate review, not shown the build notes): re-derive 30 random panel rows from sources; check look-ahead; recompute headline cost numbers; run at least three searches for an existing free public early-warning tool and say how this differs; confirm Takeda exclusion. Exit: `reports/P4_check.md`, error rate under 5% or fixed.
+5. Findings write-up: six-line summary, headline numbers, three findings with evidence, the current top-20 watchlist (as a supply-risk signal, with caveats), cost of concessions, red-team section (how a pharmacy-economics expert and a generics manufacturer would attack it), competition angle (one paragraph on how this becomes a Hult/IGHI entry and who it helps), "Decide here" (max 3 questions with defaults). Record its link in progress.json.
+6. Dashboard and drafts: static single-page site in `shortage_watch/site/` (Jinja2 + ECharts via CDN): this month's watchlist, a product page view with price and concession history, back-test performance, cost chart, method and sources, as-of date, banner "Independent student research using public data. Not clinical or purchasing advice."
+7. Lessons: write `reports/LESSONS.md` (what worked, what wasted time, data or method lessons, what would make the next project better).
 
 ## 7. Definition of done
-Matt can open the findings Doc and the dashboard and understand the result in five minutes; progress.json complete; reports/FINAL.md lists links and known gaps.
+A reader can open the write-up and the dashboard and understand the result in five minutes; `reports/FINAL.md` lists what exists and the known gaps.

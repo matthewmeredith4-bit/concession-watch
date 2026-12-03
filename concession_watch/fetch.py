@@ -16,7 +16,7 @@ from .common.http import CachedClient, HttpError
 
 RAW = SW / "data" / "raw"
 UA = "ConcessionWatch student research (public data, educational project)"
-MAX_RATE = 1.0  # requests per second, per host (SPEC section 2)
+MAX_RATE = 1.0  # requests per second, per host (docs/DESIGN.md section 2)
 HOST_GAP = {"cpe.org.uk": 10.0}  # seconds between requests where robots.txt sets a Crawl-delay
 
 

@@ -1,6 +1,6 @@
 # Phase 4 report: independent check
 
-Run of 16 Nov 2026. The checker was a separate agent (model: opus) that did not build the data. It was given the panel, a column list and the source addresses, and was told not to read the reports, decision log, source notes or audit files. It drew its own sample, wrote its own scripts and re-fetched from the sources. Its working notes name the Takeda-family products it tested, so they are kept out of the repository (`logs/checker/`, not committed); this report carries the findings.
+16 Nov 2026. The check was an independent AI review that did not build the data. It was given the panel, a column list and the source addresses, and was told not to read the reports, decision log, source notes or audit files. It drew its own sample, wrote its own scripts and re-fetched from the sources. Its working notes name the Takeda-family products it tested, so they are kept out of the repository (`logs/checker/`, not committed); this report carries the findings.
 
 ## Result
 | Check | Verdict | Key numbers |

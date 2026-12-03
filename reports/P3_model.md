@@ -111,7 +111,7 @@ The independent check led to 29 more packs being flagged Takeda-family after the
 Baselines, logistic and boosted models compared on the time split; holdout scored once with the commit hash logged; precision at 20 and 50, AUC-PR, calibration, lead time and failure cases reported; cost estimated and checked against published figures.
 
 ## Open issues for Phase 4 and later
-1. The checker should re-derive the cost figures and confirm the holdout was not touched before commit `ab527df`.
+1. The independent check should re-derive the cost figures and confirm the holdout was not touched before commit `ab527df`.
 2. International shortage flags (openFDA) were not added: optional in the spec, and Tariff features already carry most of the signal.
 3. WaveData's band (generic at 1 to 7 per cent of the originator price) is in the model as `brand_ratio_l3` but was not tested as a stand-alone rule.
 4. The watchlist for the findings Doc should be built from t = Oct 2026 (predicting Nov 2026) and labelled as a supply-risk signal with the false-alarm rate beside it.

@@ -9,7 +9,7 @@ CPE archive and the new month's Drug Tariff is on the NHSBSA site:
 
 It never rescores the held-out back-tests (p3_model and p8_model holdout refuse to run twice) and never
 publishes anything: it only writes files in this repo. Publishing the rebuilt
-site/index.html to the private artifact is a separate, manual step.
+site/index.html is a separate, manual step.
 A step that fails stops the run, so a blocked source (for example HTTP 403 from CPE) leaves the
 previous outputs in place; it is not retried by other routes.
 """
@@ -64,7 +64,7 @@ def main(argv=None):
         if r.returncode != 0:
             print("[update] tests failed: do not publish the rebuilt site")
             return 1
-    print("[update] done. Review site/index.html, then publish it to the private artifact by hand.")
+    print("[update] done. Review site/index.html, then commit it to publish it.")
     return 0
 
 

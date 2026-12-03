@@ -1,4 +1,4 @@
-"""Look-ahead guards for the Phase 3 features (SPEC section 4)."""
+"""Look-ahead guards for the Phase 3 features (docs/DESIGN.md section 4)."""
 from datetime import date
 from pathlib import Path
 

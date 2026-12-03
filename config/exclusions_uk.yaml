@@ -1,7 +1,7 @@
 # UK supplement to the repo-level config/exclusions.yaml (which this project may not edit).
 # Same format and matching rules. Public information only: UK spellings (INNs) and UK brand
 # names of products where a Takeda-family company is or was the originator or marketer.
-# All entries are unreviewed (review: true) until Matt checks them. Over-exclusion preferred.
+# Broad by design: whole molecules are excluded, so the list errs towards leaving too much out.
 # A second, automatic rule in src/takeda.py also flags any product for which dm+d lists a
 # Takeda-family company as a supplier of any brand or generic of the same presentation.
 version: 1

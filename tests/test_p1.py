@@ -14,7 +14,7 @@ def test_month_from_text():
 
 
 def test_one_request_per_second_per_host():
-    """SPEC rule: at most 1 request/second per host, whatever the repo default is."""
+    """Project rule: at most 1 request/second per host, whatever the repo default is."""
     slept, now = [], [0.0]
     c = fetch.PoliteClient(sleep=lambda s: (slept.append(s), now.__setitem__(0, now[0] + s)),
                            clock=lambda: now[0])

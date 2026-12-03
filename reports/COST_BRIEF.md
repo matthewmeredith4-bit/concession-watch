@@ -15,6 +15,7 @@
 - **Gross, not net.** Costs are quantity dispensed x (concession price - Tariff price), before the pharmacy discount and before later Category M adjustments recover money. The net cost is lower. Generic prescribing only; Takeda-family packs excluded.
 - **It misses most new concessions.** 81% of new concessions in the 22-month back-test were not in the top 50 the month before. The live November 2026 test, scored against CPE's complete list on 3 Dec 2026, caught 3 of 31 new concessions in its top 20 and 6 in its top 50, close to the back-test rate, but the model expected about 40 new concessions and only 31 came.
 - **A concession is a pricing event, not a confirmed shortage.** About nine in ten new concessions had no public supply notice for the same medicine within three months, and the 2026 rise in concessions is not matched by supply issues reported to DHSC.
+- The named watchlist in this repo is a past test (November 2026), kept for the record. It is not a live warning, which is why suggestion 4 still stands for any live version.
 - The recommendations are drafts. Nobody in community pharmacy or an NHS medicines team has reviewed them.
 
 Evidence: `reports/P8_upgrade.md`, `reports/P3_model.md` (cost method and checks against OpenPrescribing and the NAO). Dashboard and findings doc links are in `reports/FINAL.md`.

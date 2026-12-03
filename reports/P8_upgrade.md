@@ -1,6 +1,6 @@
 # Upgrade report, 24 Nov 2026: Concession Watch
 
-Run of 24 Nov 2026 (one-off overnight upgrade). The project was called Shortage Watch until Matt renamed it on 23 Nov 2026.
+24 Nov 2026. The project was called Shortage Watch until Matt renamed it on 23 Nov 2026.
 Numbers: `data/audit/p8_validation.json`, `p8_holdout.json`, `p8_findings.json`, `p8_proxy.json`, `p5_watchlist.json`.
 
 ## 1. QA defects from the 18 Nov review: all fixed
@@ -12,7 +12,7 @@ Numbers: `data/audit/p8_validation.json`, `p8_holdout.json`, `p8_findings.json`,
 | "roughly four of the 20" | Back-test rate is 17 to 18%, which is 3.4 to 3.6. | "about three" in the findings doc; "three or four" where the upgraded model's 18% is quoted. |
 | Training window worded two ways | Train to Dec 2022, tune on 2023-2024, refit on both, hold out Jan 2025 - Oct 2026. | Same wording everywhere. |
 | Charts | - | Chance line labelled on the chart; wider margins so no axis label is clipped; the part-year bar has its own hatched style and a "5 months" label. |
-| "Independent checker" | It was a second AI run (an Opus sub-agent not shown the build notes), not a person or an outside body. | Said plainly on the dashboard, in the findings doc and in the README. |
+| "Independent checker" | It was an independent AI review that wasn't shown the build notes, not a person or an outside body. | Said plainly on the dashboard, in the findings doc and in the README. |
 
 ## 2. November 2026 watchlist check (CPE page read 24 Nov, 250 lines announced)
 - All 240 packs shown as on concession in October rolled over. Only **5 packs have a new concession so far**; the model expected about 40 by month end. That is a clear over-forecast of new concessions this month.

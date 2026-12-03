@@ -22,7 +22,7 @@ Run of 16 Nov 2026. Detail per source is in `../SOURCES.md`; parsed samples in `
 | openFDA shortages | current | 1,580 records |
 
 ## Exit check: passed
-Every source in SPEC section 3 has a status, format, date range and a parsed sample. Three are recorded as unavailable and are optional or have a stand-in: EMA (HTTP 429), SPS tool (login), MHRA Products (no bulk access; replaced by a dm+d supplier count).
+Every source in the plan (docs/DESIGN.md section 3) has a status, format, date range and a parsed sample. Three are recorded as unavailable and are optional or have a stand-in: EMA (HTTP 429), SPS tool (login), MHRA Products (no bulk access; replaced by a dm+d supplier count).
 
 ## Open issues carried into Phase 2
 1. **No monthly Tariff price files for 2014 – Sep 2019** (only four months of 2015). Plan: derive an implied price per unit from EPD (NIC ÷ quantity), validate it against real Tariff prices on Oct 2019 – Jun 2025, and use it only if it agrees; otherwise the panel with true Tariff prices starts in Oct 2019 and the 2014–2019 rows carry concessions and volume but a blank price with a reason code. Tariff category before Oct 2019 is known only for Category M from Apr 2019.

@@ -1,4 +1,4 @@
-"""Takeda-family flag for Shortage Watch (employer-conflict rule, SPEC section 2).
+"""Takeda-family flag for Concession Watch (employer-conflict rule, docs/DESIGN.md section 2).
 
 A product is flagged when any of these holds, using public information only:
   1. its name matches the repo-level exclusion list (config/exclusions.yaml, copied from FDA Decision Edge);
