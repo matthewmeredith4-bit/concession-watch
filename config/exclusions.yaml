@@ -1,0 +1,97 @@
+# Employer-conflict exclusions. Every event where a Takeda-family company is
+# sponsor, partner or licensor is dropped, using public information only.
+#
+# Two levels:
+#   companies: any event whose sponsor/company text matches a pattern is dropped.
+#   assets:    any event whose drug/brand/text matches a pattern is dropped, whoever
+#              the sponsor is (Takeda family is partner or licensor on the asset).
+#
+# Company patterns are matched on every text column. Asset patterns are matched on
+# name-level columns only (drug names, sponsor, CRL letter header), not on free text such
+# as indications or snippets, where another firm's drug may merely mention a Takeda
+# product as background therapy.
+#
+# Patterns are case-insensitive regular expressions matched on word boundaries.
+# Basis is public record (company press releases, SEC filings, FDA labels) as
+# recalled by the builder on 2026-11-15; entries once marked review: true were approved by Matt on 2026-11-16 (now reviewed: ...); new unreviewed entries should carry review: true and be
+# checked by a human. Over-exclusion is preferred to under-exclusion.
+version: 1
+reason_code: takeda_family
+companies:
+  - {pattern: 'takeda', note: 'Takeda Pharmaceutical Co and subsidiaries'}
+  - {pattern: 'shire', note: 'Shire plc, acquired by Takeda Jan 2019'}
+  - {pattern: 'baxalta', note: 'Baxalta, acquired by Shire 2016'}
+  - {pattern: 'millennium pharm\w*', note: 'Millennium Pharmaceuticals, Takeda Oncology since 2008'}
+  - {pattern: 'tigenix', note: 'TiGenix, acquired by Takeda 2018'}
+  - {pattern: 'ariad', note: 'ARIAD Pharmaceuticals, acquired by Takeda 2017'}
+  - {pattern: 'nycomed', note: 'Nycomed, acquired by Takeda 2011'}
+  - {pattern: 'dyax', note: 'Dyax, acquired by Shire 2016'}
+  - {pattern: 'nps pharm\w*', note: 'NPS Pharmaceuticals, acquired by Shire 2015'}
+  - {pattern: 'viropharma', note: 'ViroPharma, acquired by Shire 2014'}
+  - {pattern: 'lumena pharm\w*', note: 'Lumena Pharmaceuticals, acquired by Shire 2014'}
+  - {pattern: 'nimbus lakshmi', note: 'Nimbus Lakshmi (TYK2 programme), acquired by Takeda 2023'}
+  - {pattern: 'tap pharmaceutical\w*', note: 'TAP Pharmaceutical Products, Takeda-Abbott JV'}
+  - {pattern: 'intellikine', note: 'acquired by Takeda 2012'}
+  - {pattern: 'maverick therapeutics', note: 'acquired by Takeda 2021'}
+  - {pattern: 'phathom', note: 'Phathom Pharmaceuticals: sole asset vonoprazan is licensed from Takeda (2019); whole company excluded because its events are often named only by indication', reviewed: '2026-11-16 Matt'}
+  - {pattern: 'myovant', note: 'Myovant Sciences: founded on relugolix licensed from Takeda (2016); whole company excluded', reviewed: '2026-11-16 Matt'}
+  - {pattern: 'gammadelta therapeutics', note: 'acquired by Takeda 2022'}
+  - {pattern: 'adaptate biotherapeutics', note: 'acquired by Takeda 2022'}
+  - {pattern: 'pvp biologics', note: 'acquired by Takeda 2020'}
+assets:
+  # Takeda / Shire / Baxalta / ARIAD / Millennium own products (belt and braces: sponsor names change)
+  - {pattern: 'vedolizumab|entyvio', note: 'Takeda'}
+  - {pattern: 'ixazomib|ninlaro', note: 'Millennium/Takeda'}
+  - {pattern: 'bortezomib|velcade', note: 'Millennium/Takeda (originator; generics also dropped)', reviewed: '2026-11-16 Matt'}
+  - {pattern: 'brigatinib|alunbrig', note: 'ARIAD/Takeda'}
+  - {pattern: 'ponatinib|iclusig', note: 'ARIAD/Takeda'}
+  - {pattern: 'mobocertinib|exkivity', note: 'Takeda'}
+  - {pattern: 'alogliptin|nesina|kazano|oseni', note: 'Takeda'}
+  - {pattern: 'vortioxetine|brintellix|trintellix', note: 'Takeda NDA holder, Lundbeck partner'}
+  - {pattern: 'dexlansoprazole|dexilant|kapidex', note: 'Takeda'}
+  - {pattern: 'febuxostat|uloric', note: 'Takeda (Teijin licence)'}
+  - {pattern: 'azilsartan|edarbi|edarbyclor', note: 'Takeda'}
+  - {pattern: 'lisdexamfetamine|vyvanse|mydayis', note: 'Shire'}
+  - {pattern: 'lifitegrast|xiidra', note: 'Shire (later Novartis, Bausch)'}
+  - {pattern: 'teduglutide|gattex', note: 'NPS/Shire'}
+  - {pattern: 'natpara', note: 'NPS/Shire'}
+  - {pattern: 'lanadelumab|takhzyro', note: 'Dyax/Shire'}
+  - {pattern: 'ecallantide|kalbitor', note: 'Dyax'}
+  - {pattern: 'icatibant|firazyr', note: 'Shire (originator; generics also dropped)', reviewed: '2026-11-16 Matt'}
+  - {pattern: 'cinryze', note: 'ViroPharma/Shire'}
+  - {pattern: 'prucalopride|motegrity', note: 'Shire'}
+  - {pattern: 'maribavir|livtencity', note: 'Shire/Takeda'}
+  - {pattern: 'darvadstrocel|alofisel', note: 'TiGenix/Takeda'}
+  - {pattern: 'fruquintinib|fruzaqla', note: 'HUTCHMED, Takeda licence ex-China'}
+  - {pattern: 'zasocitinib|tak-279', note: 'Takeda (Nimbus)'}
+  - {pattern: 'oveporexton|tak-861', note: 'Takeda'}
+  - {pattern: 'mezagitamab', note: 'Takeda'}
+  - {pattern: 'pevonedistat', note: 'Takeda'}
+  - {pattern: 'qdenga|tak-003', note: 'Takeda dengue vaccine'}
+  - {pattern: 'adzynma|apadamtase', note: 'Takeda'}
+  - {pattern: 'eohilia', note: 'Takeda budesonide oral suspension'}
+  - {pattern: 'gammagard|hyqvia|cuvitru|advate|adynovate|adynovi|feiba|rixubis|obizur|vonvendi|flexbumin|glassia|aralast|ceprotin', note: 'Baxter BioScience -> Baxalta -> Shire -> Takeda plasma/haemophilia products'}
+  - {pattern: 'oncaspar|pegaspargase|calaspargase|asparlas', note: 'Baxalta/Shire oncology (sold to Servier 2018)'}
+  - {pattern: 'leuprolide|lupron', note: 'Takeda originator / TAP; AbbVie Lupron made by Takeda (generics also dropped)', reviewed: '2026-11-16 Matt'}
+  - {pattern: 'tak-\d{3}', note: 'any Takeda development code'}
+  - {pattern: 'shp-?\d{3}', note: 'any Shire development code'}
+  # Third-party sponsors where Takeda family is partner or licensor on the asset
+  - {pattern: 'vonoprazan|voquezna', note: 'Phathom, licensed from Takeda'}
+  - {pattern: 'relugolix|orgovyx|myfembree', note: 'Myovant/Sumitomo, licensed from Takeda'}
+  - {pattern: 'maralixibat|livmarli|volixibat', note: 'Mirum, licensed from Shire'}
+  - {pattern: 'contrave|naltrexone.{0,20}bupropion', note: 'Orexigen, Takeda US partner 2010-2016'}
+  - {pattern: 'lubiprostone|amitiza', note: 'Sucampo, Takeda partner'}
+  - {pattern: 'rusfertide', note: 'Protagonist, Takeda partner (2024)'}
+  - {pattern: 'fazirsiran', note: 'Arrowhead, Takeda partner'}
+  - {pattern: 'soticlestat', note: 'Ovid / Takeda'}
+  - {pattern: 'elritercept', note: 'Keros, Takeda licence (2024)'}
+  - {pattern: 'olverembatinib', note: 'Ascentage, Takeda option (2024)'}
+  - {pattern: 'brentuximab|adcetris', note: 'Seagen, Takeda ex-US partner', reviewed: '2026-11-16 Matt'}
+  - {pattern: 'pacritinib|vonjo', note: 'CTI BioPharma, Baxalta partner 2013-2016', reviewed: '2026-11-16 Matt'}
+  - {pattern: 'onivyde|mm-398', note: 'Merrimack, Baxalta ex-US partner', reviewed: '2026-11-16 Matt'}
+  - {pattern: 'cabozantinib|cabometyx|cometriq', note: 'Exelixis, Takeda Japan partner', reviewed: '2026-11-16 Matt'}
+  - {pattern: 'niraparib|zejula', note: 'Tesaro/GSK, Takeda Japan partner', reviewed: '2026-11-16 Matt'}
+  - {pattern: 'ferumoxytol|feraheme', note: 'AMAG, Takeda ex-US partner to 2014', reviewed: '2026-11-16 Matt'}
+  - {pattern: 'peginesatide|omontys', note: 'Affymax, Takeda partner'}
+  - {pattern: 'nvx-cov2373|nuvaxovid', note: 'Novavax COVID-19 vaccine, Takeda Japan partner', reviewed: '2026-11-16 Matt'}
+  - {pattern: 'mrna-1273|spikevax', note: 'Moderna COVID-19 vaccine, Takeda Japan distributor to 2022', reviewed: '2026-11-16 Matt'}

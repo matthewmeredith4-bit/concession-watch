@@ -1,0 +1,335 @@
+{
+ "generated_utc": "2026-11-16T21:34:52Z",
+ "cpe_archive_xlsx": {
+  "status": "ok",
+  "url": "https://cpe.org.uk/wp-content/uploads/2026/11/Price-concession-archive-1026.2.xlsx",
+  "format": "xlsx",
+  "rows": 9628,
+  "from": "2020-01-01",
+  "to": "2026-10-01",
+  "months": 82,
+  "vmpp_missing": 0,
+  "distinct_vmpp": 942,
+  "sample": [
+   "2026-10-01",
+   "Acamprosate 333mg gastro-resistant tablets",
+   "168.0",
+   "51.45",
+   "994511000001109"
+  ]
+ },
+ "cpe_archive_html": {
+  "status": "ok",
+  "url": "https://cpe.org.uk/funding-and-reimbursement/reimbursement/price-concessions/archive/",
+  "format": "html tables",
+  "rows": 12298,
+  "from": "2014-01-01",
+  "to": "2026-10-01",
+  "months": 154,
+  "rows_by_year": {
+   "2014": [
+    182,
+    12
+   ],
+   "2015": [
+    191,
+    12
+   ],
+   "2016": [
+    258,
+    12
+   ],
+   "2017": [
+    588,
+    12
+   ],
+   "2018": [
+    713,
+    12
+   ],
+   "2019": [
+    739,
+    12
+   ],
+   "2020": [
+    641,
+    12
+   ],
+   "2021": [
+    546,
+    12
+   ],
+   "2022": [
+    1497,
+    12
+   ],
+   "2023": [
+    1798,
+    12
+   ],
+   "2024": [
+    1691,
+    12
+   ],
+   "2025": [
+    1243,
+    12
+   ],
+   "2026": [
+    2211,
+    10
+   ]
+  },
+  "sample": [
+   "2014-01-01",
+   "Propranolol 80mg tablets",
+   "56",
+   "\u00a36.85"
+  ]
+ },
+ "tariff_part_viiia": {
+  "status": "ok",
+  "url": "https://www.nhsbsa.nhs.uk/pharmacies-gp-practices-and-appliance-contractors/drug-tariff/drug-tariff-part-viii",
+  "format": "csv (Jun 2021 on), xlsx (earlier)",
+  "files": 155,
+  "months": 90,
+  "from": "2015-05-01",
+  "to": "2026-11-01",
+  "via": {
+   "nhsbsa_page": 131,
+   "wayback_index": 24
+  },
+  "missing_months_since_2019_10": [],
+  "months_before_2019_10": [
+   "2015-05-01",
+   "2015-06-01",
+   "2015-07-01",
+   "2015-12-01"
+  ],
+  "latest": {
+   "month": "2026-11-01",
+   "rows": 3532,
+   "categories": {
+    "Part VIIIA Category A": 470,
+    "Part VIIIA Category C": 2424,
+    "Part VIIIA Category H": 19,
+    "Part VIIIA Category M": 619
+   },
+   "sample": {
+    "medicine": "Acamprosate 333mg gastro-resistant tablets",
+    "pack_size": "168",
+    "unit": "tablet",
+    "vmp": "42267511000001104",
+    "vmpp": "994511000001109",
+    "category": "Part VIIIA Category M",
+    "price_pence": "2204"
+   }
+  },
+  "earliest_continuous": {
+   "month": "2019-10-01",
+   "url": "https://www.nhsbsa.nhs.uk/sites/default/files/2019-09/Part%20VIIIA%20Oct%2019_0.xlsx",
+   "rows": 3799,
+   "sample": {
+    "medicine": "Abatacept 125mg/1ml solution for injection pre-filled disposable devices",
+    "pack_size": "4",
+    "unit": "pre-filled disposable injection",
+    "vmp": null,
+    "vmpp": "29747011000001102",
+    "category": "Part VIIIA Category C",
+    "price_pence": "120960"
+   }
+  }
+ },
+ "category_m_prices": {
+  "status": "ok",
+  "url": "https://www.nhsbsa.nhs.uk/pharmacies-gp-practices-and-appliance-contractors/drug-tariff/drug-tariff-part-viii",
+  "format": "csv/xlsx, quarterly plus ad hoc",
+  "files": 67,
+  "from": "2019-04-01",
+  "to": "2026-10-01",
+  "sample_file": "https://www.nhsbsa.nhs.uk/sites/default/files/2026-09/Cat%20M%20Prices%20-%20Quarter%203%20Oct%2026.xlsx",
+  "sample_bytes": 48526
+ },
+ "epd": {
+  "status": "ok",
+  "url": "https://opendata.nhsbsa.net/dataset/english-prescribing-data-epd",
+  "format": "CKAN datastore SQL (national GROUP BY, no bulk download)",
+  "from": "EPD_201401",
+  "to": "EPD_202506",
+  "months": 138,
+  "sample_month": 201401,
+  "sample_rows": 20362,
+  "sample": {
+   "BNF_CODE": "0101021B0BEAYAP",
+   "ITEMS": 17536,
+   "QTY": 1349963,
+   "NIC": 69075.34,
+   "ACTUAL_COST": 65372.81196
+  }
+ },
+ "pca": {
+  "status": "ok",
+  "url": "https://opendata.nhsbsa.net/dataset/prescription-cost-analysis-pca-monthly-data",
+  "format": "CKAN datastore SQL",
+  "from": "PCA_202101",
+  "to": "PCA_202608",
+  "months": 68,
+  "sample_month": 202608,
+  "sample_rows": 20550,
+  "sample": {
+   "BNF_PRESENTATION_CODE": "0301020Q0BCAAAD",
+   "ITEMS": 25344,
+   "QTY": 892350,
+   "NIC": 767421
+  }
+ },
+ "bnf_snomed_mapping": {
+  "status": "ok",
+  "url": "https://opendata.nhsbsa.net/dataset/bnf-snomed-mapping",
+  "format": "csv snapshot",
+  "snapshot": "BNF_SNOMED_MAPPING_DATA_202608",
+  "rows": 406810,
+  "levels": {
+   "VMP": 24043,
+   "VMPP": 36204,
+   "AMP": 163835,
+   "AMPP": 182728
+  },
+  "supplier_parse_rate": 0.9403,
+  "median_suppliers_per_bnf_code": 1.0,
+  "sample": {
+   "PRESENTATION_PACK_LEVEL": "Pack",
+   "VMP_VMPP_AMP_AMPP": "VMPP",
+   "BNF_CODE": "0206020T0AAAGAG",
+   "BNF_NAME": "Verapamil 160mg tablets",
+   "SNOMED_CODE": "982511000001103",
+   "DMD_PRODUCT_DESC": "Verapamil 160mg tablets",
+   "STRENGTH": "160",
+   "UNIT_OF_MEASURE": "tablet",
+   "DMD_PRODUCT_PACK_DESC": "Verapamil 160mg 56 tablets",
+   "PACK": "56",
+   "SUB_PACK": "",
+   "VTM": "777927003",
+   "VTM_NAME": "Verapamil",
+   "snapshot": "BNF_SNOMED_MAPPING_DATA_202608"
+  }
+ },
+ "mhra_products": {
+  "status": "ok",
+  "url": "https://products.mhra.gov.uk/",
+  "format": "client-rendered web app",
+  "pl_numbers_in_static_html": 0,
+  "loading_placeholder": true,
+  "note": "no product data in served HTML; no documented bulk file or API"
+ },
+ "ssp": {
+  "status": "ok",
+  "url": "https://www.nhsbsa.nhs.uk/pharmacies-gp-practices-and-appliance-contractors/serious-shortage-protocols-ssps",
+  "format": "html table",
+  "rows": 90,
+  "first": {
+   "ssp": "SSP01",
+   "dates_raw": "3 Oct 2019 to 25 Oct 2019"
+  },
+  "last": {
+   "ssp": "SSP089",
+   "dates_raw": "09 September 2026 to 15 January 2027"
+  }
+ },
+ "dhsc_supply_statistics": {
+  "status": "ok",
+  "url": "https://www.gov.uk/government/collections/medicine-supply-disruption-statistics-uk",
+  "latest_release": "https://www.gov.uk/government/statistics/medicine-supply-disruption-statistics-uk-data-to-june-2026",
+  "file": "https://assets.publishing.service.gov.uk/media/6a706c64cceb23e867897823/medicine-supply-disruption-statistics-uk-data-to-june-2026.ods",
+  "format": "ods",
+  "sheets": [
+   "Contents",
+   "Information",
+   "Notes",
+   "Table_1",
+   "Table_2",
+   "Table_3"
+  ]
+ },
+ "openfda_shortages": {
+  "status": "ok",
+  "url": "https://api.fda.gov/drug/shortages.json",
+  "format": "json api",
+  "total": 1580,
+  "last_updated": "2026-11-13",
+  "sample": {
+   "generic_name": "Cefazolin in Dextrose Injection",
+   "status": "To Be Discontinued",
+   "initial_posting_date": "10/30/2026",
+   "update_date": "10/30/2026"
+  }
+ },
+ "ema_shortages": {
+  "status": "ok",
+  "bytes": 96346
+ },
+ "ni_bso": {
+  "status": "ok",
+  "url": "https://bso.hscni.net/directorates/operations/family-practitioner-services/pharmacy/contractor-information/drug-tariff-and-related-materials/",
+  "format": "html table (concessions), pdf (tariff)",
+  "current": {
+   "table_rows": 19,
+   "from": "2026-11-01",
+   "to": "2026-11-01",
+   "header": [
+    "Month",
+    "Drug",
+    "Pack",
+    "DT Price",
+    "Concession",
+    "On Time / Late"
+   ],
+   "sample": [
+    "Nov-26",
+    "Alfacalcidol 250nanogram capsules",
+    "30",
+    "\u00a31.77",
+    "\u00a32.45",
+    "On Time"
+   ],
+   "month_headings": 0,
+   "first_heading": null,
+   "last_heading": null
+  },
+  "archive": {
+   "table_rows": 759,
+   "from": "2026-08-01",
+   "to": "2026-10-01",
+   "header": [
+    "Month",
+    "Drug",
+    "Pack",
+    "DT Price",
+    "Concession",
+    "OnTime /Late"
+   ],
+   "sample": [
+    "Oct-26",
+    "Acamprosate 333mg gastro-resistant tablets",
+    "168",
+    "\u00a322.04",
+    "\u00a351.45",
+    "On Time"
+   ],
+   "month_headings": 0,
+   "first_heading": null,
+   "last_heading": null
+  },
+  "tariff_pdfs": {
+   "files": 12,
+   "first": "November 2025",
+   "last": "October 2026"
+  }
+ },
+ "sps_supply_tool": {
+  "status": "ok",
+  "url": "https://www.sps.nhs.uk/home/tools/medicines-supply-tool/",
+  "page_title": "Log In \u2039 SPS \u2013 Specialist Pharmacy Service \u2014 WordPress",
+  "login_required": true
+ }
+}

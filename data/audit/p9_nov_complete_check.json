@@ -1,0 +1,105 @@
+{
+ "checked": "2026-12-03",
+ "source": "CPE price concessions page, full November 2026 list (245 lines, all updates to 2 Dec), read 3 Dec 2026",
+ "nov_lines": 245,
+ "matched": 245,
+ "unmatched": [],
+ "oct_packs_back_on": 214,
+ "oct_packs": 245,
+ "new": 31,
+ "new_labels": [
+  "Acetazolamide 250mg tablets",
+  "Amoxicillin 125mg/5ml oral suspension sugar free",
+  "Budesonide 500micrograms/2ml nebuliser liquid unit dose vials",
+  "Bumetanide 5mg tablets",
+  "Cefalexin 250mg tablets",
+  "Chlordiazepoxide 10mg capsules",
+  "Dabigatran etexilate 110mg capsules",
+  "Dabigatran etexilate 110mg capsules",
+  "Degarelix 80mg powder and solvent for solution for injection vials",
+  "Fluoxetine 20mg/5ml oral solution sugar free",
+  "Gliclazide 160mg tablets",
+  "Hyoscine butylbromide 20mg/1ml solution for injection ampoules",
+  "Isosorbide mononitrate 20mg tablets",
+  "Levothyroxine sodium 25micrograms/5ml oral solution sugar free",
+  "Levothyroxine sodium 50micrograms/5ml oral solution sugar free",
+  "Loprazolam 1mg tablets",
+  "Losartan 12.5mg tablets",
+  "Memantine 10mg tablets",
+  "Memantine 20mg tablets",
+  "Midazolam 10mg/2ml solution for injection ampoules",
+  "Midodrine 2.5mg tablets",
+  "Nortriptyline 50mg tablets",
+  "Pregabalin 20mg/ml oral solution sugar free",
+  "Propranolol 10mg tablets",
+  "Propranolol 40mg tablets",
+  "Propylthiouracil 50mg tablets",
+  "Risperidone 1mg/ml oral solution sugar free",
+  "Sitagliptin 100mg tablets",
+  "Topiramate 50mg tablets",
+  "Venlafaxine 150mg modified-release tablets",
+  "Venlafaxine 75mg modified-release tablets"
+ ],
+ "lists": {
+  "v1": {
+   "top20": 3,
+   "top50": 6,
+   "hits": [
+    [
+     7,
+     "Amoxicillin 125mg/5ml oral suspension sugar free"
+    ],
+    [
+     12,
+     "Venlafaxine 75mg modified-release tablets"
+    ],
+    [
+     14,
+     "Midodrine 2.5mg tablets"
+    ],
+    [
+     21,
+     "Dabigatran etexilate 110mg capsules"
+    ],
+    [
+     35,
+     "Dabigatran etexilate 110mg capsules"
+    ],
+    [
+     41,
+     "Propranolol 10mg tablets"
+    ]
+   ],
+   "exp20": null,
+   "exp_new": 40.5
+  },
+  "upgraded": {
+   "top20": 2,
+   "top50": 5,
+   "hits": [
+    [
+     11,
+     "Amoxicillin 125mg/5ml oral suspension sugar free"
+    ],
+    [
+     16,
+     "Propranolol 10mg tablets"
+    ],
+    [
+     24,
+     "Venlafaxine 75mg modified-release tablets"
+    ],
+    [
+     38,
+     "Midodrine 2.5mg tablets"
+    ],
+    [
+     43,
+     "Memantine 20mg tablets"
+    ]
+   ],
+   "exp20": 4.1,
+   "exp_new": 39.8
+  }
+ }
+}

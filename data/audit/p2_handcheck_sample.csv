@@ -1,0 +1,21 @@
+month,drug,pack_size_raw,concession_pence,match_method,vmpp,name,panel_pack_size,dmd_pack_desc,price_pence,price_source,category,spine_source
+2014-01-01,Gabapentin 100mg capsules,100,585.0,name_pack_cpe,941311000001105,Gabapentin 100mg capsules,100.0,Gabapentin 100mg 100 capsules,,,M,backcast
+2019-06-01,Carvedilol 3.125mg tablets,28,117.0,name_pack_cpe,1053911000001103,Carvedilol 3.125mg tablets,28.0,Carvedilol 3.125mg 28 tablets,,,M,bracketed
+2015-09-01,Diclofenac Sodium 50mg gastro-resistant tablets,28,273.0,name_pack_cpe,1235911000001106,Diclofenac sodium 50mg gastro-resistant tablets,28.0,Diclofenac sodium 50mg gastro-resistant 28 tablets,,,M,bracketed
+2016-08-01,Amitriptyline 50mg tablets,28,344.0,name_pack_cpe,1262111000001109,Amitriptyline 50mg tablets,28.0,Amitriptyline 50mg 28 tablets,,,M,bracketed
+2017-12-01,Pregabalin 225mg capsules,56,344.0,name_pack_cpe,13075911000001106,Pregabalin 225mg capsules,56.0,Pregabalin 225mg 56 capsules,,,,bracketed
+2018-05-01,Lamotrigine 200mg tablets,56,2347.0,name_pack_cpe,3144911000001100,Lamotrigine 200mg tablets,56.0,Lamotrigine 200mg 56 tablets,,,M,bracketed
+2018-03-01,Lacidipine 4mg tablets,28,325.0,name_pack_cpe,1196711000001105,Lacidipine 4mg tablets,28.0,Lacidipine 4mg 28 tablets,,,,bracketed
+2019-01-01,Topiramate 50mg tablets,60,1150.0,name_pack_cpe,1268011000001106,Topiramate 50mg tablets,60.0,Topiramate 50mg 60 tablets,,,M,bracketed
+2017-11-01,Zolmitriptan 2.5mg tablets,6,1282.0,name_pack_cpe,974711000001108,Zolmitriptan 2.5mg tablets,6.0,Zolmitriptan 2.5mg 6 tablets,,,M,bracketed
+2014-12-01,Co-amilofruse 5/40 tablets,28,480.0,name_pack_cpe_respelled,1245011000001108,Co-amilofruse 5mg/40mg tablets,28.0,Co-amilofruse 5mg/40mg 28 tablets,,,M,backcast
+2016-12-01,Valsartan 160mg capsules,28,520.0,name_pack_cpe,1272411000001108,Valsartan 160mg capsules,28.0,Valsartan 160mg 28 capsules,,,M,bracketed
+2019-04-01,Metoprolol 50mg tablets,28,433.0,name_pack_cpe,1280211000001101,Metoprolol 50mg tablets,28.0,Metoprolol 50mg 28 tablets,,,M,bracketed
+2020-01-01,Fluoxetine 10mg capsules,30.0,4750.0,code,32745711000001103,Fluoxetine 10mg capsules,30.0,Fluoxetine 10mg 30 capsules,3085.0,tariff_file,M,tariff_file
+2026-06-01,Azathioprine 50mg tablets,56.0,151.0,code,998711000001107,Azathioprine 50mg tablets,56.0,Azathioprine 50mg 56 tablets,125.0,tariff_file,M,tariff_file
+2021-12-01,Ropinirole 1mg tablets,84.0,4950.0,code,1290011000001107,Ropinirole 1mg tablets,84.0,Ropinirole 1mg 84 tablets,2570.0,tariff_file,M,tariff_file
+2022-07-01,Clarithromycin 250mg/5ml oral suspension,70.0,500.0,code,1322811000001100,Clarithromycin 250mg/5ml oral suspension,70.0,Clarithromycin 250mg/5ml oral 70 mls,455.0,tariff_file,M,tariff_file
+2023-12-01,Carvedilol 6.25mg tablets,28.0,129.0,code,1166311000001108,Carvedilol 6.25mg tablets,28.0,Carvedilol 6.25mg 28 tablets,122.0,tariff_file,M,tariff_file
+2024-07-01,Fluticasone 400microgram/unit dose nasal drops,30.0,1681.0,code,41810911000001102,Fluticasone 400microgram/unit dose nasal drops,30.0,Fluticasone 400microgram/unit dose nasal 30 unit doses,1599.0,tariff_file,C,tariff_file
+2024-04-01,Sodium chloride 0.9% nebuliser liquid 2.5ml unit dose ampoules,20.0,950.0,code,22664911000001104,Sodium chloride 0.9% nebuliser liquid 2.5ml unit dose ampoules,20.0,Sodium chloride 0.9% nebuliser liquid 2.5ml unit dose 20 unit doses,746.0,tariff_file,M,tariff_file
+2025-11-01,Fenofibrate micronised 67mg capsules,90.0,869.0,code,2956611000001106,Fenofibrate micronised 67mg capsules,90.0,Fenofibrate micronised 67mg 90 capsules,839.0,tariff_file,A,tariff_file

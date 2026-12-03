@@ -1,0 +1,553 @@
+{
+ "panel_months": [
+  "2019-10-01",
+  "2026-10-01"
+ ],
+ "window_months_either_side": 3,
+ "dhsc_aggregate": {
+  "months": 69,
+  "from": "2020-10-01",
+  "to": "2026-06-01",
+  "concessions": {
+   "pearson": 0.41,
+   "spearman": 0.46,
+   "pearson_by_lead_of_notifications_months": {
+    "-3": 0.49,
+    "-2": 0.5,
+    "-1": 0.51,
+    "0": 0.41,
+    "1": 0.37,
+    "2": 0.34,
+    "3": 0.36
+   }
+  },
+  "new_concessions": {
+   "pearson": 0.17,
+   "spearman": 0.27,
+   "pearson_by_lead_of_notifications_months": {
+    "-3": 0.23,
+    "-2": 0.25,
+    "-1": 0.5,
+    "0": 0.17,
+    "1": 0.17,
+    "2": 0.14,
+    "3": 0.07
+   }
+  },
+  "by_year": [
+   {
+    "year": 2020,
+    "supply_issue_notifications": 404,
+    "concessions": 116,
+    "new_concessions": 29,
+    "months": 3
+   },
+   {
+    "year": 2021,
+    "supply_issue_notifications": 989,
+    "concessions": 532,
+    "new_concessions": 127,
+    "months": 12
+   },
+   {
+    "year": 2022,
+    "supply_issue_notifications": 1608,
+    "concessions": 1472,
+    "new_concessions": 333,
+    "months": 12
+   },
+   {
+    "year": 2023,
+    "supply_issue_notifications": 1629,
+    "concessions": 1743,
+    "new_concessions": 285,
+    "months": 12
+   },
+   {
+    "year": 2024,
+    "supply_issue_notifications": 1942,
+    "concessions": 1681,
+    "new_concessions": 312,
+    "months": 12
+   },
+   {
+    "year": 2025,
+    "supply_issue_notifications": 1411,
+    "concessions": 1187,
+    "new_concessions": 283,
+    "months": 12
+   },
+   {
+    "year": 2026,
+    "supply_issue_notifications": 687,
+    "concessions": 1196,
+    "new_concessions": 284,
+    "months": 6
+   }
+  ],
+  "monthly": [
+   {
+    "m": "2020-10",
+    "notif": 182,
+    "conc": 40,
+    "new": 15
+   },
+   {
+    "m": "2020-11",
+    "notif": 134,
+    "conc": 37,
+    "new": 8
+   },
+   {
+    "m": "2020-12",
+    "notif": 88,
+    "conc": 39,
+    "new": 6
+   },
+   {
+    "m": "2021-01",
+    "notif": 89,
+    "conc": 40,
+    "new": 14
+   },
+   {
+    "m": "2021-02",
+    "notif": 67,
+    "conc": 45,
+    "new": 6
+   },
+   {
+    "m": "2021-03",
+    "notif": 62,
+    "conc": 46,
+    "new": 5
+   },
+   {
+    "m": "2021-04",
+    "notif": 54,
+    "conc": 41,
+    "new": 11
+   },
+   {
+    "m": "2021-05",
+    "notif": 64,
+    "conc": 36,
+    "new": 3
+   },
+   {
+    "m": "2021-06",
+    "notif": 125,
+    "conc": 36,
+    "new": 5
+   },
+   {
+    "m": "2021-07",
+    "notif": 61,
+    "conc": 34,
+    "new": 9
+   },
+   {
+    "m": "2021-08",
+    "notif": 101,
+    "conc": 37,
+    "new": 6
+   },
+   {
+    "m": "2021-09",
+    "notif": 90,
+    "conc": 42,
+    "new": 9
+   },
+   {
+    "m": "2021-10",
+    "notif": 76,
+    "conc": 45,
+    "new": 19
+   },
+   {
+    "m": "2021-11",
+    "notif": 99,
+    "conc": 59,
+    "new": 24
+   },
+   {
+    "m": "2021-12",
+    "notif": 101,
+    "conc": 71,
+    "new": 16
+   },
+   {
+    "m": "2022-01",
+    "notif": 114,
+    "conc": 97,
+    "new": 43
+   },
+   {
+    "m": "2022-02",
+    "notif": 131,
+    "conc": 88,
+    "new": 10
+   },
+   {
+    "m": "2022-03",
+    "notif": 70,
+    "conc": 97,
+    "new": 18
+   },
+   {
+    "m": "2022-04",
+    "notif": 95,
+    "conc": 87,
+    "new": 19
+   },
+   {
+    "m": "2022-05",
+    "notif": 118,
+    "conc": 100,
+    "new": 22
+   },
+   {
+    "m": "2022-06",
+    "notif": 137,
+    "conc": 109,
+    "new": 19
+   },
+   {
+    "m": "2022-07",
+    "notif": 205,
+    "conc": 93,
+    "new": 28
+   },
+   {
+    "m": "2022-08",
+    "notif": 137,
+    "conc": 138,
+    "new": 49
+   },
+   {
+    "m": "2022-09",
+    "notif": 182,
+    "conc": 158,
+    "new": 30
+   },
+   {
+    "m": "2022-10",
+    "notif": 128,
+    "conc": 154,
+    "new": 37
+   },
+   {
+    "m": "2022-11",
+    "notif": 179,
+    "conc": 156,
+    "new": 14
+   },
+   {
+    "m": "2022-12",
+    "notif": 112,
+    "conc": 195,
+    "new": 44
+   },
+   {
+    "m": "2023-01",
+    "notif": 168,
+    "conc": 175,
+    "new": 25
+   },
+   {
+    "m": "2023-02",
+    "notif": 128,
+    "conc": 173,
+    "new": 15
+   },
+   {
+    "m": "2023-03",
+    "notif": 136,
+    "conc": 177,
+    "new": 18
+   },
+   {
+    "m": "2023-04",
+    "notif": 115,
+    "conc": 142,
+    "new": 20
+   },
+   {
+    "m": "2023-05",
+    "notif": 115,
+    "conc": 152,
+    "new": 25
+   },
+   {
+    "m": "2023-06",
+    "notif": 130,
+    "conc": 128,
+    "new": 11
+   },
+   {
+    "m": "2023-07",
+    "notif": 130,
+    "conc": 126,
+    "new": 47
+   },
+   {
+    "m": "2023-08",
+    "notif": 160,
+    "conc": 128,
+    "new": 22
+   },
+   {
+    "m": "2023-09",
+    "notif": 114,
+    "conc": 134,
+    "new": 19
+   },
+   {
+    "m": "2023-10",
+    "notif": 128,
+    "conc": 125,
+    "new": 36
+   },
+   {
+    "m": "2023-11",
+    "notif": 169,
+    "conc": 134,
+    "new": 21
+   },
+   {
+    "m": "2023-12",
+    "notif": 136,
+    "conc": 149,
+    "new": 26
+   },
+   {
+    "m": "2024-01",
+    "notif": 158,
+    "conc": 157,
+    "new": 49
+   },
+   {
+    "m": "2024-02",
+    "notif": 283,
+    "conc": 167,
+    "new": 21
+   },
+   {
+    "m": "2024-03",
+    "notif": 150,
+    "conc": 140,
+    "new": 16
+   },
+   {
+    "m": "2024-04",
+    "notif": 106,
+    "conc": 132,
+    "new": 28
+   },
+   {
+    "m": "2024-05",
+    "notif": 182,
+    "conc": 144,
+    "new": 17
+   },
+   {
+    "m": "2024-06",
+    "notif": 134,
+    "conc": 150,
+    "new": 35
+   },
+   {
+    "m": "2024-07",
+    "notif": 175,
+    "conc": 150,
+    "new": 41
+   },
+   {
+    "m": "2024-08",
+    "notif": 167,
+    "conc": 149,
+    "new": 17
+   },
+   {
+    "m": "2024-09",
+    "notif": 193,
+    "conc": 138,
+    "new": 18
+   },
+   {
+    "m": "2024-10",
+    "notif": 144,
+    "conc": 105,
+    "new": 22
+   },
+   {
+    "m": "2024-11",
+    "notif": 147,
+    "conc": 114,
+    "new": 23
+   },
+   {
+    "m": "2024-12",
+    "notif": 103,
+    "conc": 135,
+    "new": 25
+   },
+   {
+    "m": "2025-01",
+    "notif": 183,
+    "conc": 118,
+    "new": 37
+   },
+   {
+    "m": "2025-02",
+    "notif": 166,
+    "conc": 101,
+    "new": 24
+   },
+   {
+    "m": "2025-03",
+    "notif": 146,
+    "conc": 92,
+    "new": 16
+   },
+   {
+    "m": "2025-04",
+    "notif": 126,
+    "conc": 93,
+    "new": 36
+   },
+   {
+    "m": "2025-05",
+    "notif": 125,
+    "conc": 96,
+    "new": 21
+   },
+   {
+    "m": "2025-06",
+    "notif": 111,
+    "conc": 93,
+    "new": 15
+   },
+   {
+    "m": "2025-07",
+    "notif": 116,
+    "conc": 88,
+    "new": 17
+   },
+   {
+    "m": "2025-08",
+    "notif": 75,
+    "conc": 94,
+    "new": 25
+   },
+   {
+    "m": "2025-09",
+    "notif": 88,
+    "conc": 100,
+    "new": 18
+   },
+   {
+    "m": "2025-10",
+    "notif": 90,
+    "conc": 104,
+    "new": 42
+   },
+   {
+    "m": "2025-11",
+    "notif": 100,
+    "conc": 97,
+    "new": 12
+   },
+   {
+    "m": "2025-12",
+    "notif": 85,
+    "conc": 111,
+    "new": 20
+   },
+   {
+    "m": "2026-01",
+    "notif": 101,
+    "conc": 144,
+    "new": 66
+   },
+   {
+    "m": "2026-02",
+    "notif": 112,
+    "conc": 172,
+    "new": 48
+   },
+   {
+    "m": "2026-03",
+    "notif": 150,
+    "conc": 199,
+    "new": 47
+   },
+   {
+    "m": "2026-04",
+    "notif": 91,
+    "conc": 210,
+    "new": 53
+   },
+   {
+    "m": "2026-05",
+    "notif": 100,
+    "conc": 222,
+    "new": 33
+   },
+   {
+    "m": "2026-06",
+    "notif": 133,
+    "conc": 249,
+    "new": 37
+   }
+  ]
+ },
+ "notices": {
+  "msn": {
+   "n": 100,
+   "first": "2024-10-02",
+   "last": "2026-11-23"
+  },
+  "ssp": {
+   "n": 85,
+   "first": "2019-10-03",
+   "last": "2026-09-09"
+  }
+ },
+ "medicine_supply_notifications": {
+  "feed_months": [
+   "2024-10-01",
+   "2026-10-01"
+  ],
+  "notices_matched_to_a_tariff_molecule": 99,
+  "notices_total": 100,
+  "molecules_with_a_notice": 76,
+  "new_concessions_in_window": 608,
+  "new_concessions_with_notice_within_3_months_pct": 9.5,
+  "comparison_pack_months_not_on_concession": 64227,
+  "comparison_with_notice_within_3_months_pct": 5.5,
+  "molecule_months_with_notice": 82,
+  "after_notice_concession_within_3_months_pct": 42.7,
+  "after_notice_new_concession_within_3_months_pct": 25.6,
+  "all_molecule_months_concession_within_3_months_pct": 13.1,
+  "all_molecule_months_new_concession_within_3_months_pct": 8.1
+ },
+ "serious_shortage_protocols": {
+  "feed_months": [
+   "2019-10-01",
+   "2026-09-01"
+  ],
+  "notices_matched_to_a_tariff_molecule": 52,
+  "notices_total": 85,
+  "molecules_with_a_notice": 16,
+  "new_concessions_in_window": 1764,
+  "new_concessions_with_notice_within_3_months_pct": 2.2,
+  "comparison_pack_months_not_on_concession": 279485,
+  "comparison_with_notice_within_3_months_pct": 0.5,
+  "molecule_months_with_notice": 27,
+  "after_notice_concession_within_3_months_pct": 59.3,
+  "after_notice_new_concession_within_3_months_pct": 40.7,
+  "all_molecule_months_concession_within_3_months_pct": 9.5,
+  "all_molecule_months_new_concession_within_3_months_pct": 5.6
+ }
+}

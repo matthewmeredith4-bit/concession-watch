@@ -1,0 +1,271 @@
+{
+ "params": {
+  "max_iter": 300,
+  "learning_rate": 0.05,
+  "max_leaf_nodes": 7,
+  "min_samples_leaf": 200,
+  "l2_regularization": 5.0
+ },
+ "rows": {
+  "train": 143001,
+  "valid": 88897
+ },
+ "configs": {
+  "base (42 features, as Phase 3)": {
+   "n_features": 42,
+   "dropped_no_history": [],
+   "auc_pr": 0.8641,
+   "p20": 0.9917,
+   "p50": 0.965,
+   "onset_auc_pr": 0.1213,
+   "onset_p20": 0.2125,
+   "onset_p50": 0.1258
+  },
+  "base without month-of-year": {
+   "n_features": 40,
+   "dropped_no_history": [],
+   "auc_pr": 0.8634,
+   "p20": 0.9958,
+   "p50": 0.9683,
+   "onset_auc_pr": 0.1202,
+   "onset_p20": 0.2,
+   "onset_p50": 0.1233
+  },
+  "base + gap": {
+   "n_features": 47,
+   "dropped_no_history": [],
+   "auc_pr": 0.869,
+   "p20": 0.9979,
+   "p50": 0.975,
+   "onset_auc_pr": 0.1309,
+   "onset_p20": 0.225,
+   "onset_p50": 0.1325
+  },
+  "base + season": {
+   "n_features": 45,
+   "dropped_no_history": [],
+   "auc_pr": 0.8639,
+   "p20": 0.9958,
+   "p50": 0.97,
+   "onset_auc_pr": 0.1196,
+   "onset_p20": 0.1937,
+   "onset_p50": 0.1258
+  },
+  "base + ssp": {
+   "n_features": 44,
+   "dropped_no_history": [],
+   "auc_pr": 0.8642,
+   "p20": 0.9917,
+   "p50": 0.9675,
+   "onset_auc_pr": 0.1192,
+   "onset_p20": 0.2062,
+   "onset_p50": 0.1267
+  },
+  "base + suppliers_snapshot": {
+   "n_features": 44,
+   "dropped_no_history": [],
+   "auc_pr": 0.8639,
+   "p20": 0.9938,
+   "p50": 0.9683,
+   "onset_auc_pr": 0.1259,
+   "onset_p20": 0.2125,
+   "onset_p50": 0.13
+  },
+  "base + intl_shortage_lists_snapshot": {
+   "n_features": 44,
+   "dropped_no_history": [],
+   "auc_pr": 0.8641,
+   "p20": 0.9917,
+   "p50": 0.965,
+   "onset_auc_pr": 0.1213,
+   "onset_p20": 0.2125,
+   "onset_p50": 0.1258
+  },
+  "upgraded = base + gap": {
+   "n_features": 47,
+   "dropped_no_history": [],
+   "auc_pr": 0.869,
+   "p20": 0.9979,
+   "p50": 0.975,
+   "onset_auc_pr": 0.1309,
+   "onset_p20": 0.225,
+   "onset_p50": 0.1325
+  },
+  "everything incl. snapshots (not eligible)": {
+   "n_features": 56,
+   "dropped_no_history": [
+    "mkt_msn_t",
+    "msn_12",
+    "msn_3",
+    "recall_12"
+   ],
+   "auc_pr": 0.8698,
+   "p20": 0.9979,
+   "p50": 0.975,
+   "onset_auc_pr": 0.1301,
+   "onset_p20": 0.2146,
+   "onset_p50": 0.135
+  }
+ },
+ "month_of_year_already_in_base": {
+  "gain_onset_auc_pr": 0.0011,
+  "bootstrap": {
+   "resamples": 500,
+   "share_positive": 0.622,
+   "p05": -0.0039,
+   "p50": 0.0008,
+   "p95": 0.0059
+  }
+ },
+ "gains_vs_base": {
+  "gap": {
+   "gain_onset_auc_pr": 0.0096,
+   "gain_onset_p20": 0.0125,
+   "gain_auc_pr_all": 0.0049,
+   "bootstrap": {
+    "resamples": 500,
+    "share_positive": 0.972,
+    "p05": 0.0011,
+    "p50": 0.0086,
+    "p95": 0.0155
+   },
+   "point_in_time": true
+  },
+  "season": {
+   "gain_onset_auc_pr": -0.0017,
+   "gain_onset_p20": -0.0188,
+   "gain_auc_pr_all": -0.0002,
+   "bootstrap": {
+    "resamples": 500,
+    "share_positive": 0.278,
+    "p05": -0.0048,
+    "p50": -0.0011,
+    "p95": 0.002
+   },
+   "point_in_time": true
+  },
+  "ssp": {
+   "gain_onset_auc_pr": -0.0021,
+   "gain_onset_p20": -0.0063,
+   "gain_auc_pr_all": 0.0001,
+   "bootstrap": {
+    "resamples": 500,
+    "share_positive": 0.024,
+    "p05": -0.0034,
+    "p50": -0.0019,
+    "p95": -0.0003
+   },
+   "point_in_time": true
+  },
+  "relayed_supply_notices": {
+   "not_testable": "no data for this signal in the training years",
+   "point_in_time": true
+  },
+  "suppliers_snapshot": {
+   "gain_onset_auc_pr": 0.0046,
+   "gain_onset_p20": 0.0,
+   "gain_auc_pr_all": -0.0002,
+   "bootstrap": {
+    "resamples": 500,
+    "share_positive": 0.994,
+    "p05": 0.0016,
+    "p50": 0.0047,
+    "p95": 0.0096
+   },
+   "point_in_time": false
+  },
+  "intl_shortage_lists_snapshot": {
+   "gain_onset_auc_pr": 0.0,
+   "gain_onset_p20": 0.0,
+   "gain_auc_pr_all": 0.0,
+   "bootstrap": {
+    "resamples": 500,
+    "share_positive": 0.0,
+    "p05": 0.0,
+    "p50": 0.0,
+    "p95": 0.0
+   },
+   "point_in_time": false
+  }
+ },
+ "rule": "keep a point-in-time group if it raises new-concession AUC-PR on validation and the gain is positive in at least 90% of 500 resamples of the 24 validation months",
+ "kept_groups": [
+  "gap"
+ ],
+ "v2_features": [
+  "conc_t",
+  "conc_l1",
+  "conc_l2",
+  "conc_cnt3",
+  "conc_cnt6",
+  "conc_cnt12",
+  "conc_cnt24",
+  "conc_streak",
+  "months_since_conc",
+  "uplift_last",
+  "sib_conc_t",
+  "sib_conc_cnt3",
+  "mkt_conc_share_t",
+  "mkt_conc_share_l1",
+  "cat_conc_share_t",
+  "log_price",
+  "log_unit_price",
+  "cat_A",
+  "cat_C",
+  "cat_M",
+  "in_tariff_next",
+  "cat_changes_next",
+  "d_next",
+  "d1",
+  "d3",
+  "d6",
+  "d12",
+  "dn3",
+  "dn6",
+  "dn12",
+  "next_vs_min12",
+  "next_vs_max12",
+  "n_packs_vtm",
+  "log_items_l3",
+  "items_g3",
+  "items_g12",
+  "generic_share_l3",
+  "paid_over_tariff_l3",
+  "brand_ratio_l3",
+  "log_nic_l3",
+  "moy_sin",
+  "moy_cos",
+  "gap_next_lastconc",
+  "gap_now_lastconc",
+  "next_vs_tariff_at_lastconc",
+  "priced_in",
+  "lastconc_uplift"
+ ],
+ "upgraded_vs_base": {
+  "gain_onset_auc_pr": 0.0096,
+  "bootstrap": {
+   "resamples": 500,
+   "share_positive": 0.972,
+   "p05": 0.0011,
+   "p50": 0.0086,
+   "p95": 0.0155
+  }
+ },
+ "just_off_concession_train_valid": [
+  {
+   "priced_in": null,
+   "pack_months": 2,
+   "back_on_next_month_pct": 0.0
+  },
+  {
+   "priced_in": 0,
+   "pack_months": 639,
+   "back_on_next_month_pct": 20.5
+  },
+  {
+   "priced_in": 1,
+   "pack_months": 492,
+   "back_on_next_month_pct": 3.7
+  }
+ ]
+}

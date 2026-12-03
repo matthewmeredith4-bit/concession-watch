@@ -1,0 +1,224 @@
+{
+ "rows_not_on_concession": 299886,
+ "months": [
+  "2019-10-01",
+  "2026-09-01"
+ ],
+ "base_rate_new_pct": 0.66,
+ "just_off_concession_by_new_tariff_price": [
+  {
+   "group": "1 Tariff price still below the last concession price",
+   "pack_months": 980,
+   "new_concessions": 194,
+   "rate_pct": 19.8
+  },
+  {
+   "group": "2 Tariff price raised to or above the last concession price",
+   "pack_months": 722,
+   "new_concessions": 30,
+   "rate_pct": 4.16
+  }
+ ],
+ "off_concession_within_12_months_by_gap": [
+  {
+   "group": "1 Tariff more than 22% below last concession price",
+   "pack_months": 3112,
+   "new_concessions": 215,
+   "rate_pct": 6.91
+  },
+  {
+   "group": "2 Tariff 5% to 22% below",
+   "pack_months": 3740,
+   "new_concessions": 261,
+   "rate_pct": 6.98
+  },
+  {
+   "group": "3 within 5%",
+   "pack_months": 3009,
+   "new_concessions": 103,
+   "rate_pct": 3.42
+  },
+  {
+   "group": "4 Tariff more than 5% above",
+   "pack_months": 4565,
+   "new_concessions": 95,
+   "rate_pct": 2.08
+  }
+ ],
+ "ssp_live_for_molecule": [
+  {
+   "group": "no",
+   "pack_months": 298569,
+   "new_concessions": 1969,
+   "rate_pct": 0.66
+  },
+  {
+   "group": "yes",
+   "pack_months": 1317,
+   "new_concessions": 25,
+   "rate_pct": 1.9
+  }
+ ],
+ "supply_notification_last_3_months": {
+  "months": [
+   "2024-10-01",
+   "2026-09-01"
+  ],
+  "rows": [
+   {
+    "group": "no",
+    "pack_months": 79244,
+    "new_concessions": 789,
+    "rate_pct": 1.0
+   },
+   {
+    "group": "yes",
+    "pack_months": 1918,
+    "new_concessions": 29,
+    "rate_pct": 1.51
+   }
+  ]
+ },
+ "recall_notice_last_12_months": [
+  {
+   "group": "no",
+   "pack_months": 77426,
+   "new_concessions": 742,
+   "rate_pct": 0.96
+  },
+  {
+   "group": "yes",
+   "pack_months": 3736,
+   "new_concessions": 76,
+   "rate_pct": 2.03
+  }
+ ],
+ "suppliers_snapshot_2026": [
+  {
+   "group": "1 none or one",
+   "pack_months": 362,
+   "new_concessions": 1,
+   "rate_pct": 0.28
+  },
+  {
+   "group": "2 two or three",
+   "pack_months": 9077,
+   "new_concessions": 46,
+   "rate_pct": 0.51
+  },
+  {
+   "group": "3 four to seven",
+   "pack_months": 16929,
+   "new_concessions": 199,
+   "rate_pct": 1.18
+  },
+  {
+   "group": "4 eight or more",
+   "pack_months": 65560,
+   "new_concessions": 1571,
+   "rate_pct": 2.4
+  }
+ ],
+ "on_us_fda_shortage_list_snapshot": [
+  {
+   "group": "no",
+   "pack_months": 279682,
+   "new_concessions": 1941,
+   "rate_pct": 0.69
+  },
+  {
+   "group": "yes",
+   "pack_months": 20204,
+   "new_concessions": 53,
+   "rate_pct": 0.26
+  }
+ ],
+ "by_month_predicted": [
+  {
+   "month_of_year": 1,
+   "pack_months": 25082,
+   "new_concessions": 242,
+   "rate_pct": 0.96
+  },
+  {
+   "month_of_year": 2,
+   "pack_months": 25044,
+   "new_concessions": 135,
+   "rate_pct": 0.54
+  },
+  {
+   "month_of_year": 3,
+   "pack_months": 25070,
+   "new_concessions": 147,
+   "rate_pct": 0.59
+  },
+  {
+   "month_of_year": 4,
+   "pack_months": 25026,
+   "new_concessions": 180,
+   "rate_pct": 0.72
+  },
+  {
+   "month_of_year": 5,
+   "pack_months": 25044,
+   "new_concessions": 140,
+   "rate_pct": 0.56
+  },
+  {
+   "month_of_year": 6,
+   "pack_months": 24908,
+   "new_concessions": 125,
+   "rate_pct": 0.5
+  },
+  {
+   "month_of_year": 7,
+   "pack_months": 24884,
+   "new_concessions": 199,
+   "rate_pct": 0.8
+  },
+  {
+   "month_of_year": 8,
+   "pack_months": 24907,
+   "new_concessions": 161,
+   "rate_pct": 0.65
+  },
+  {
+   "month_of_year": 9,
+   "pack_months": 24761,
+   "new_concessions": 157,
+   "rate_pct": 0.63
+  },
+  {
+   "month_of_year": 10,
+   "pack_months": 24721,
+   "new_concessions": 243,
+   "rate_pct": 0.98
+  },
+  {
+   "month_of_year": 11,
+   "pack_months": 25220,
+   "new_concessions": 115,
+   "rate_pct": 0.46
+  },
+  {
+   "month_of_year": 12,
+   "pack_months": 25219,
+   "new_concessions": 150,
+   "rate_pct": 0.59
+  }
+ ],
+ "category_m_by_reset_cycle": [
+  {
+   "group": "1 quarterly reset month (Jan, Apr, Jul, Oct)",
+   "pack_months": 14628,
+   "new_concessions": 648,
+   "rate_pct": 4.43
+  },
+  {
+   "group": "2 other months",
+   "pack_months": 29693,
+   "new_concessions": 841,
+   "rate_pct": 2.83
+  }
+ ]
+}

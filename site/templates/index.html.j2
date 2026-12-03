@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Concession Watch</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* VOICE: a central-bank style bulletin on NHS medicine spending: calm, exact, finding first.
+   IDEA: the monthly price-concession bulletin a pharmacy reads, rewritten as a public cost brief.
+   PICTURE: one large chart of what concessions cost each month since 2019, the 2026 surge drawn in crimson.
+   COLOUR and TYPE: white paper, ink, deep teal for Tariff prices and the model, crimson only for money paid above the Tariff. Libre Caslon titles, Inter text.
+   LAYOUT: title across the top; two-thirds chart, one-third ruled column of figures; then findings, actions, the live list, the test, method. */
+:root{color-scheme:light dark;
+  --bg:light-dark(#ffffff,#0e1416);--band:light-dark(#f3f6f6,#141c1e);--ink:light-dark(#14171b,#e9eeef);--ink2:light-dark(#4b535c,#b3bdc0);--ink3:light-dark(#757d86,#87939a);
+  --rule:light-dark(#dce2e4,#273235);--teal:light-dark(#0b5d63,#5cb8be);--tealsoft:light-dark(#e3eff0,#173337);--red:light-dark(#b3202c,#f0727a);--redsoft:light-dark(#f8e5e6,#3a1d21);
+  --serif:"Libre Caslon Text",Georgia,serif;--sans:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--sans);overflow-x:clip;font-variant-numeric:tabular-nums}
+.in{max-width:1240px;margin:0 auto}
+.band{padding:clamp(28px,4vw,60px) max(5vw,16px)}
+.band.alt{background:var(--band)}
+h1,h2{font-family:var(--serif);font-weight:400;line-height:1.08;text-wrap:balance;margin:0}
+h1{font-size:clamp(32px,4.6vw,52px);max-width:22ch}
+h2{font-size:clamp(26px,3vw,36px);max-width:28ch}
+h3{font-size:17px;font-weight:600;margin:0;line-height:1.35}
+p{margin:0;max-width:68ch}
+.lede{font-size:18px;color:var(--ink2);max-width:64ch}
+.intro{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(16px,3vw,48px);align-items:end}
+.intro h1{max-width:none}
+@media (max-width:860px){.intro{grid-template-columns:minmax(0,1fr)}}
+.small{font-size:14px;color:var(--ink2)}
+.stack-v{display:flex;flex-direction:column;gap:14px}
+a{color:var(--teal);text-underline-offset:2px}
+a:focus-visible,button:focus-visible,input:focus-visible,tr:focus-visible,summary:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+/* top bar */
+.top{border-bottom:1px solid var(--rule);background:var(--bg);padding:12px max(5vw,16px)}
+@media (min-width:900px){.top{position:sticky;top:0;z-index:5}}
+.top .in{display:flex;flex-wrap:wrap;gap:10px 28px;align-items:baseline;justify-content:space-between}
+.brand{font-family:var(--serif);font-size:20px}
+.brand span{font-family:var(--sans);font-size:14px;color:var(--ink3);margin-left:10px}
+nav{display:flex;gap:4px 18px;flex-wrap:wrap;font-size:14px}
+nav a{color:var(--ink2);text-decoration:none;padding:6px 0}
+nav a:hover{color:var(--teal)}
+.note{font-size:14px;color:var(--ink2);border-left:3px solid var(--rule);padding-left:12px}
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:clamp(20px,3vw,48px);margin-top:28px;align-items:stretch}
+@media (max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}}
+.fig{position:relative;min-height:340px}
+.fig.lg{min-height:400px}.fig.sm{min-height:280px}
+.fig>div{position:absolute;inset:0}
+.cap{font-size:14px;color:var(--ink2);margin-top:8px}
+.key{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;color:var(--ink2)}
+.key i{display:inline-block;width:12px;height:12px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+.figs{border-top:3px solid var(--ink);display:flex;flex-direction:column}
+.figs div{padding:14px 0;border-bottom:1px solid var(--rule)}
+.figs b{display:block;font-family:var(--serif);font-weight:400;font-size:clamp(30px,3.2vw,40px);line-height:1.1}
+.figs b.r{color:var(--red)}.figs b.t{color:var(--teal)}
+.figs span{font-size:14px;color:var(--ink2);display:block;margin-top:4px}
+/* explainer */
+.how{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,4vw,56px);align-items:center}
+@media (max-width:860px){.how{grid-template-columns:minmax(0,1fr)}}
+.mech{display:flex;flex-direction:column;gap:12px}
+.mrow{display:grid;grid-template-columns:11em minmax(0,1fr);gap:12px;align-items:center;font-size:14px}
+.mbar{height:30px;border-radius:3px;position:relative}
+.mbar em{position:absolute;right:8px;top:50%;transform:translateY(-50%);font-style:normal;font-size:13px;color:#fff;white-space:nowrap}
+.gap{background:repeating-linear-gradient(135deg,var(--red) 0 4px,transparent 4px 8px);border:1.5px solid var(--red)}
+@media (max-width:520px){.mrow{grid-template-columns:minmax(0,1fr)}.mbar em{display:none}.mech p.small{margin-left:0!important}}
+/* findings */
+.find{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(20px,4vw,56px);padding-block:32px;border-top:1px solid var(--rule)}
+.find:first-of-type{border-top:0}
+@media (max-width:860px){.find{grid-template-columns:minmax(0,1fr)}}
+.rows{display:flex;flex-direction:column;gap:8px}
+.hb{display:grid;grid-template-columns:12.5em minmax(0,1fr) 4em;gap:10px;align-items:center;font-size:14px}
+.hb .tr{height:16px;background:var(--band);border-radius:2px}
+.hb .tr i{display:block;height:100%;border-radius:2px;background:var(--teal)}
+.hb .tr i.r{background:var(--red)}
+.hb b{font-weight:600;text-align:right}
+@media (max-width:520px){.hb{grid-template-columns:minmax(0,1fr) 3.5em}.hb .tr{grid-column:1/-1;order:3}}
+/* actions */
+.acts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:24px;margin-top:24px}
+.act{border-top:3px solid var(--teal);padding-top:12px;display:flex;flex-direction:column;gap:6px}
+.limits{margin-top:28px;border-top:1px solid var(--rule);padding-top:18px}
+.limits ul{margin:8px 0 0;padding-left:1.1em;max-width:80ch}.limits li{margin:4px 0}
+/* watchlist */
+.wl{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);margin-top:20px;align-items:start}
+@media (max-width:900px){.wl{grid-template-columns:minmax(0,1fr)}}
+.scroll{overflow-x:auto}.tall{max-height:560px;overflow-y:auto;border:1px solid var(--rule);border-radius:4px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{padding:9px 10px;text-align:left;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-size:13px;font-weight:600;color:var(--ink2);background:var(--bg);position:sticky;top:0}
+td.n,th.n{text-align:right}td.n{white-space:nowrap}
+tr.pick{cursor:pointer}tr.pick:hover{background:var(--band)}
+tr.on{background:var(--tealsoft)}tr.on td:nth-child(2){font-weight:600}
+.cat{font-size:12px;color:var(--ink3);border:1px solid var(--rule);border-radius:3px;padding:0 5px;white-space:nowrap}
+.tag{font-size:12px;font-weight:600;color:var(--red);background:var(--redsoft);border-radius:3px;padding:1px 6px;white-space:nowrap}
+.mini{display:inline-block;width:44px;height:6px;background:var(--band);border-radius:2px;margin-right:6px;vertical-align:middle;overflow:hidden}
+.mini i{display:block;height:100%;background:var(--teal)}
+.search{display:flex;flex-direction:column;gap:6px;margin-bottom:12px}
+input[type=search]{font:inherit;font-size:16px;min-height:44px;padding:8px 12px;border:1px solid var(--rule);border-radius:4px;background:var(--bg);color:var(--ink);max-width:340px}
+.live{background:var(--band);border-radius:4px;padding:16px 18px;margin-top:20px}
+/* tables of evidence */
+.verdict{font-size:12px;font-weight:600;border-radius:3px;padding:1px 6px;white-space:nowrap;border:1px solid var(--rule);color:var(--ink2)}
+.verdict.yes{border-color:var(--teal);color:var(--teal);background:var(--tealsoft)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);margin-top:20px;align-items:start}
+@media (max-width:860px){.two{grid-template-columns:minmax(0,1fr)}}
+details{border-top:1px solid var(--rule);padding:12px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+.meth{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,3vw,40px)}
+@media (max-width:860px){.meth{grid-template-columns:minmax(0,1fr)}}
+.meth ul{margin:0;padding-left:1.1em}.meth li{margin:6px 0;max-width:70ch}
+footer{border-top:3px solid var(--ink)}
+footer .in{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:28px}
+@media (max-width:760px){footer .in{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--rule)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--ink3)}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<header class="top"><div class="in">
+  <div class="brand">Concession Watch<span>by Matt Meredith</span></div>
+  <nav aria-label="Sections"><a href="#how">What a concession is</a><a href="#findings">Findings</a><a href="#actions">What the NHS could do</a><a href="#watchlist">Watchlist</a><a href="#test">Does it work?</a><a href="#method">Method</a></nav>
+</div></header>
+
+<main>
+<section class="band" aria-labelledby="h1"><div class="in">
+  <div class="intro"><h1 id="h1">The NHS paid £{{ d.cur.m|round|int }}m above list price for generic medicines in five months of 2026</h1>
+  <p class="lede">That is more than in the whole of the 2025/26 financial year. When pharmacies can't buy a generic medicine at the price the NHS sets, the government agrees a temporary higher price, called a price concession. This project measures what those concessions cost England, tests how much of them can be seen coming, and suggests what the NHS could do about it.</p></div>
+  <div class="hero">
+    <div>
+      <div class="key"><span><i style="background:var(--red)"></i>Extra paid because of concessions, £ million a month (gross)</span><span><i style="background:var(--tealsoft);border:1px solid var(--teal)"></i>2022/23, the previous peak year</span></div>
+      <div class="fig lg"><div id="c-hero" role="img" aria-label="Monthly extra cost of price concessions in England from October 2019 to {{ d.volume_label }}, peaking in December 2022 and rising again through 2026"></div></div>
+      <p class="cap">Independent student research using public data. Not clinical or purchasing advice. England, October 2019 to {{ d.volume_label }}. Quantity dispensed × (concession price − Drug Tariff price), before the pharmacy discount and later clawback, so the net cost is lower.</p>
+    </div>
+    <div class="figs" aria-label="Key figures">
+      <div><b class="r">£{{ d.cur.m|round|int }}m</b><span>extra paid April to {{ d.volume_label }}. All of {{ d.prev.fy }}: £{{ d.prev.m|round|int }}m.</span></div>
+      <div><b class="r">£{{ d.run_rate.cur|round|int }}m a month</b><span>this year, above the {{ d.peak.fy }} peak (£{{ d.run_rate.peak|round|int }}m a month) and more than double {{ d.prev.fy }} (£{{ d.run_rate.prev|round|int }}m).</span></div>
+      <div><b class="t">{{ d.methods[0].n20 }}% vs {{ d.methods[5].n20 }}% vs {{ d.base_new|round|int }}%</b><span>how often the model's top 20 monthly warnings came true, against the best simple rule and chance (22-month test).</span></div>
+      <div><b>{{ d.missed_pct }}%</b><span>of new concessions were not flagged the month before. Most still can't be seen coming from public data.</span></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="band alt" id="how" aria-labelledby="h-how"><div class="in how">
+  <div class="stack-v">
+    <h2 id="h-how">A price concession is a pricing event, not a shortage notice</h2>
+    <p>Every month the NHS publishes the Drug Tariff: the price it reimburses pharmacies for each generic medicine. If wholesalers charge more than that, pharmacies dispense at a loss. Community Pharmacy England then asks the Department of Health and Social Care for a concession, a higher price for that month only.</p>
+    <p>Concessions often follow supply trouble, but not always. In 2026 they doubled while supply problems reported to the government stayed flat.</p>
+  </div>
+  <div class="mech" role="img" aria-label="Diagram: the Drug Tariff price is below what pharmacies pay to buy the medicine; a concession raises the NHS price to cover it, and the difference is the extra cost measured here">
+    <div class="mrow"><span>Drug Tariff price</span><div class="mbar" style="width:46%;background:var(--teal)"><em>what the NHS normally pays</em></div></div>
+    <div class="mrow"><span>What pharmacies pay to buy it</span><div class="mbar" style="width:86%;background:var(--ink3)"><em>above the Tariff</em></div></div>
+    <div class="mrow"><span>With a concession</span><div style="display:flex;width:88%"><div class="mbar" style="width:52%;background:var(--teal);border-radius:3px 0 0 3px"></div><div class="mbar gap" style="width:48%;border-radius:0 3px 3px 0"></div></div></div>
+    <p class="small" style="margin-left:calc(11em + 12px)">The hatched part is the extra cost this project adds up.</p>
+  </div>
+</div></section>
+
+<section class="band" id="findings" aria-label="Findings"><div class="in">
+  <article class="find">
+    <div class="stack-v">
+      <h2>Costs are back near the 2022/23 peak</h2>
+      <p>After two calmer years at about £155m, five months of {{ d.cur.fy }} have already cost £{{ d.cur.m|round|int }}m. A medicines budget set on last year's figure would have run out by August.</p>
+      <p class="small">The biggest contributors in the latest 12 months: {% for t in d.top_cost[:5] %}{{ t.name }} (£{{ t.m }}m){{ ", " if not loop.last else "." }}{% endfor %} The method agrees with OpenPrescribing's published estimates to about 2%.</p>
+    </div>
+    <div>
+      <div class="key"><span><i style="background:var(--red)"></i>Real Tariff prices</span><span><i style="background:var(--red);opacity:.35"></i>Estimated (no monthly Tariff files before Oct 2019)</span><span><i class="gap" style="border-width:1px"></i>{{ d.cur.months }} months so far</span></div>
+      <div class="fig sm"><div id="c-fy" role="img" aria-label="Extra cost of concessions by financial year, 2014/15 to {{ d.cur.fy }}"></div></div>
+    </div>
+  </article>
+
+  <article class="find">
+    <div class="stack-v">
+      <h2>Part of the cost can be seen coming, from prices the NHS itself publishes</h2>
+      <p>Two warning signs stand out, and both are known before the month starts: a sharp cut in next month's Tariff price, and a concession ending without the Tariff price rising to cover it.</p>
+      <p class="small">Among packs not on concession, October 2019 to September 2026. Season, Serious Shortage Protocols, supply notices and US and EU shortage lists were also tested and added nothing; see the full table under <a href="#test">Does it work?</a></p>
+    </div>
+    <div class="stack-v">
+      <h3>New concession the next month, by change in next month's Tariff price</h3>
+      <div class="rows">{% for r in d.signals.tariff %}<div class="hb"><span>{{ r.tariff_change[2:]|capitalize }}</span><div class="tr"><i style="width:{{ (r.rate_pct/20*100)|round(1) }}%"></i></div><b>{{ "%.1f"|format(r.rate_pct) }}%</b></div>{% endfor %}</div>
+      <h3 style="margin-top:10px">Packs just off concession: back on the next month</h3>
+      <div class="rows">
+        <div class="hb"><span>Tariff price still below the last concession price</span><div class="tr"><i class="r" style="width:{{ (d.gap[0].rate_pct/20*100)|round(1) }}%"></i></div><b>{{ "%.1f"|format(d.gap[0].rate_pct) }}%</b></div>
+        <div class="hb"><span>Tariff price raised to cover it</span><div class="tr"><i style="width:{{ (d.gap[1].rate_pct/20*100)|round(1) }}%"></i></div><b>{{ "%.1f"|format(d.gap[1].rate_pct) }}%</b></div>
+      </div>
+    </div>
+  </article>
+
+  <article class="find">
+    <div class="stack-v">
+      <h2>The 2026 surge looks like a pricing squeeze, not a wave of shortages</h2>
+      <p>Concessions and reported supply problems moved together loosely until 2026 (correlation {{ d.proxy.agg.concessions.pearson }}). Then concessions doubled, from {{ d.proxy.per_month.c25 }} to {{ d.proxy.per_month.c26 }} packs a month, while supply issues reported to DHSC stayed flat at about {{ d.proxy.per_month.n26 }}.</p>
+      <p class="small">Medicine by medicine, a supply notice roughly triples the odds of a concession, yet about nine in ten new concessions arrive with no public notice for that medicine. The full DHSC notification list needs an NHS login and was not used.</p>
+    </div>
+    <div>
+      <div class="key"><span><i style="background:var(--red)"></i>Packs on concession</span><span><i style="background:var(--teal)"></i>Supply issues reported to DHSC</span></div>
+      <div class="fig sm"><div id="c-px" role="img" aria-label="Packs on concession and supply issues reported to DHSC each month"></div></div>
+    </div>
+  </article>
+</div></section>
+
+<section class="band alt" id="actions" aria-labelledby="h-act"><div class="in">
+  <h2 id="h-act">What the NHS could do</h2>
+  <div class="acts">
+    <div class="act"><h3>Screen big Tariff price cuts before each quarterly reset</h3><p class="small">Packs cut by 20% or more had a {{ "%.1f"|format(d.signals.tariff[0].rate_pct) }}% chance of a new concession the next month, against {{ "%.1f"|format(d.signals.tariff[2].rate_pct) }}% when the price held.</p></div>
+    <div class="act"><h3>When a concession ends, check the new Tariff price covers it</h3><p class="small">Otherwise {{ "%.0f"|format(d.gap[0].rate_pct) }}% go straight back on concession, against {{ "%.0f"|format(d.gap[1].rate_pct) }}% when the price is raised to cover it.</p></div>
+    <div class="act"><h3>Budget on this year's run rate, not last year's total</h3><p class="small">A budget set on {{ d.prev.fy }} would have been used up within {{ d.cur.months }} months of {{ d.cur.fy }}.</p></div>
+    <div class="act"><h3>Pilot a watchlist privately before naming medicines</h3><p class="small">About five in six warnings are false alarms, and a public list could prompt stockpiling.</p></div>
+  </div>
+  <div class="limits">
+    <h3>Read these beside the four suggestions</h3>
+    <ul class="small">
+      <li>Costs are gross: before the pharmacy discount and later Category M clawback. The net cost to the NHS is lower.</li>
+      <li>The model misses most new concessions ({{ d.missed_pct }}% were not in its top 50 the month before).</li>
+      <li>These are a student's drafts. Nobody in community pharmacy or an NHS medicines team has reviewed them yet.</li>
+    </ul>
+  </div>
+</div></section>
+
+<section class="band" id="watchlist" aria-labelledby="h-wl"><div class="in">
+  <h2 id="h-wl">Watchlist for {{ d.target_label }}</h2>
+  <p class="lede" style="margin-top:12px">The 50 packs not on concession in {{ d.feature_label }} with the highest modelled chance of one in {{ d.target_label }}. In testing, about three or four of each month's top 20 came true, so this is a shortlist to check, not a forecast to act on. Select a pack to see its price history.</p>
+  <div class="wl">
+    <div>
+      <div class="search"><label class="small" for="q">Find a medicine</label><input type="search" id="q" placeholder="For example, bisoprolol" autocomplete="off"></div>
+      <div class="scroll tall">
+        <table id="watch"><thead><tr><th class="n">Rank</th><th>Pack (size)</th><th>Category</th><th class="n">Tariff price</th><th class="n">Concessions in 12 months</th><th class="n">Chance</th></tr></thead><tbody></tbody></table>
+      </div>
+      <p class="small" style="margin-top:10px">{{ d.lines.shown }} packs were already on concession in {{ d.feature_label }} and are not listed. Five Takeda-family packs are excluded from everything here because the author works on placement at Takeda; absence from the list says nothing about them.</p>
+    </div>
+    <div class="stack-v">
+      <h3 id="p-name">Price history</h3>
+      <p class="small" id="p-meta"></p>
+      <div class="key"><span><i style="background:var(--teal)"></i>Drug Tariff price per pack</span><span><i style="background:var(--red);border-radius:50%"></i>Concession price, in months with one</span></div>
+      <div class="fig sm"><div id="c-pack" role="img" aria-label="Tariff price and concession price by month for the selected pack"></div></div>
+    </div>
+  </div>
+  <div class="live">
+    <h3>Live check: how the {{ d.target_label }} list did against what actually happened</h3>
+    <p class="small" id="partmonth" style="margin-top:6px"></p>
+  </div>
+</div></section>
+
+<section class="band alt" id="test" aria-labelledby="h-test"><div class="in">
+  <h2 id="h-test">Does it work? Tested on 22 months it never saw</h2>
+  <p class="lede" style="margin-top:12px">Trained on months to December 2022, tuned on 2023–2024, then scored once on {{ d.bt[0].target }} to {{ d.bt[-1].target }}. Most concessions simply roll over from the month before, so the honest test is on packs not yet on concession.</p>
+  <div class="two">
+    <div>
+      <h3>Of each month's top 20 warnings, how many came true</h3>
+      <div class="fig sm"><div id="c-bt" role="img" aria-label="Correct warnings out of 20 in each held-out month"></div></div>
+      <p class="cap">{{ d.hits.up }} correct out of {{ d.hits.picks }} warnings. Picking at random would have found about 4 in total.</p>
+    </div>
+    <div>
+      <h3>Share of top picks that came true</h3>
+      <div class="scroll"><table class="stack">
+        <thead><tr><th>Method</th><th class="n">Top 20, packs not on concession</th><th class="n">Top 50, packs not on concession</th></tr></thead>
+        <tbody>{% for m in d.methods %}<tr><td>{{ m.name }}</td><td class="n">{{ m.n20 }}%</td><td class="n">{{ m.n50 }}%</td></tr>{% endfor %}</tbody>
+      </table></div>
+    </div>
+  </div>
+  <h3 style="margin-top:32px">Every warning sign tested</h3>
+  <p class="small" style="margin:6px 0 10px">Each was added on its own and judged on 2023–2024 data only, with the rule for keeping it written down before the comparison ran.</p>
+  <div class="scroll"><table class="stack">
+    <thead><tr><th>Warning sign</th><th>Verdict</th><th>What the data shows</th><th>Test result</th></tr></thead>
+    <tbody>{% for r in d.signs %}<tr><td><b style="font-weight:600">{{ r.sign }}</b><br><span class="small">{{ r.source }}</span></td><td><span class="verdict{{ ' yes' if r.verdict.startswith('Matters') else '' }}">{{ r.verdict }}</span></td><td>{{ r.plain }}</td><td class="small">{{ r.test }}</td></tr>{% endfor %}</tbody>
+  </table></div>
+  <details style="margin-top:20px">
+    <summary>Calibration: do the modelled chances match what happened?</summary>
+    <div class="scroll" style="margin-top:10px"><table class="stack">
+      <thead><tr><th>Modelled chance</th><th class="n">Pack-months</th><th class="n">Average modelled</th><th class="n">Actually conceded</th></tr></thead>
+      <tbody>{% for b in d.calib %}<tr><td>{{ (b.bin.split('-')[0]|float*100)|round|int }}–{{ (b.bin.split('-')[1]|float*100)|round|int }}%</td><td class="n">{{ "{:,}".format(b.n) }}</td><td class="n">{{ "%.1f"|format(b.mean_predicted*100) }}%</td><td class="n">{{ "%.1f"|format(b.observed*100) }}%</td></tr>{% endfor %}</tbody>
+    </table></div>
+  </details>
+  <details>
+    <summary>Test details</summary>
+    <p class="small" style="margin-top:8px">{{ "{:,}".format(d.split.train) }} pack-months for training, {{ "{:,}".format(d.split.valid) }} for tuning, {{ "{:,}".format(d.holdout.rows) }} held out. The first model was scored at commit <code>{{ d.holdout.commit }}</code> and the upgraded one at <code>{{ d.holdout.commit_v2 }}</code>; the upgrade is a second look at the same held-out months, so its small gain ({{ d.hits.up }} against {{ d.hits.v1 }} correct, positive in {{ (d.boot.share_positive*100)|round|int }}% of resamples) should be read cautiously. Of {{ d.lead.new_concessions }} new concessions in the period, {{ (d.lead.flagged_month_before*100)|round|int }}% were in the top 50 the month before.</p>
+  </details>
+</div></section>
+
+<section class="band" id="method" aria-labelledby="h-m"><div class="in">
+  <h2 id="h-m">Method, sources and limits</h2>
+  <div class="meth" style="margin-top:20px">
+    <ul class="small">
+      <li>One row per Drug Tariff Part VIIIA pack per month, January 2014 onwards, about 487,000 rows. The target is a concession for that pack next month.</li>
+      <li>Inputs: concession history, the Tariff price path including next month's published price, whether that price covers the last concession price, category, prescribing volume (three months behind), other packs of the same medicine, and season. A gradient-boosted model, compared against simple rules and a logistic regression.</li>
+      <li>The forecast is made early each month, once the previous month's concession list is final, giving two to six weeks' notice.</li>
+      <li>Data checks were done by a second AI run that was not shown the build notes, plus a later AI review against CPE's archive. There has been no human or external audit.</li>
+      <li>Weak spots: first-ever supply failures leave no trace in prices and are missed; Category C packs are close to unpredictable.</li>
+    </ul>
+    <ul class="small">
+      <li><a href="https://cpe.org.uk/funding-and-reimbursement/reimbursement/price-concessions/archive/">Community Pharmacy England price concessions archive</a></li>
+      <li><a href="https://www.nhsbsa.nhs.uk/pharmacies-gp-practices-and-appliance-contractors/drug-tariff">NHSBSA Drug Tariff Part VIIIA</a></li>
+      <li><a href="https://opendata.nhsbsa.net/dataset/english-prescribing-data-epd">NHSBSA English Prescribing Dataset</a> and Prescription Cost Analysis</li>
+      <li><a href="https://www.nhsbsa.nhs.uk/pharmacies-gp-practices-and-appliance-contractors/serious-shortage-protocols-ssps">NHSBSA Serious Shortage Protocols</a></li>
+      <li><a href="https://www.gov.uk/government/collections/medicine-supply-disruption-statistics-uk">DHSC medicine supply disruption statistics</a></li>
+      <li><a href="https://cpe.org.uk/our-latest-news-category/dispensing-and-supply/">CPE dispensing and supply news</a></li>
+      <li>Data as of {{ d.as_of_label }}: concession lists to {{ d.feature_label }}, Drug Tariff to {{ d.target_label }}, prescribing volume to {{ d.volume_label }}.</li>
+    </ul>
+  </div>
+</div></section>
+</main>
+
+<footer class="band"><div class="in">
+  <div class="stack-v">
+    <p class="brand">Concession Watch</p>
+    <p class="small">Built by Matt Meredith, a Biological Sciences student at Queen's University Belfast on a regulatory affairs placement year. Independent student research using public data. Not clinical or purchasing advice. Not affiliated with or reviewed by any employer, the NHS or DHSC.</p>
+  </div>
+  <div class="stack-v">
+    <p class="small">Questions, corrections or ideas to take it further are welcome: matthewmeredith4@gmail.com</p>
+    <p class="small">Formerly Shortage Watch: renamed because the data measure price concessions, not confirmed shortages.</p>
+  </div>
+</div></footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/echarts/5.5.0/echarts.min.js"></script>
+<script>
+{
+const D = {{ data_json|safe }};
+const $ = s => document.querySelector(s);
+const css = n => getComputedStyle(document.body).getPropertyValue(n).trim();
+const gbp = x => x == null ? "" : "£" + x.toFixed(2);
+const pct = x => Math.round(x * 100) + "%";
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const MON = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+const ml = ym => MON[+ym.slice(5,7)-1] + " " + ym.slice(0,4);
+const has = typeof echarts !== "undefined";
+const charts = {};
+let sel = D.watch[0].vmpp;
+const narrow = () => innerWidth < 520;
+
+function col(v) {
+  const el = document.createElement("span"); el.style.color = v; document.body.appendChild(el);
+  const c = getComputedStyle(el).color; el.remove(); return c;
+}
+function C() { return {ink:col("var(--ink)"), ink2:col("var(--ink2)"), ink3:col("var(--ink3)"), rule:col("var(--rule)"), teal:col("var(--teal)"), tsoft:col("var(--tealsoft)"), red:col("var(--red)"), bg:col("var(--bg)"), band:col("var(--band)")}; }
+function ax(c) { return {axisLine:{lineStyle:{color:c.rule}}, axisTick:{show:false}, axisLabel:{color:c.ink2, fontSize:12, hideOverlap:true}, splitLine:{show:false}}; }
+function yax(c, fmt) { return {type:"value", axisLine:{show:false}, axisLabel:{color:c.ink2, fontSize:12, formatter:fmt}, splitLine:{lineStyle:{color:c.rule}}}; }
+function tip(c, extra) { return Object.assign({backgroundColor:c.bg, borderColor:c.rule, textStyle:{color:c.ink, fontSize:13}}, extra); }
+function draw(id, opt) {
+  const el = document.getElementById(id);
+  if (!has) { el.textContent = "The chart library did not load. The tables and text on this page carry the same findings."; return; }
+  charts[id] = charts[id] || echarts.init(el, null, {renderer:"svg"});
+  charts[id].setOption(Object.assign({animation:false, textStyle:{fontFamily:"Inter, system-ui, sans-serif"}}, opt), true);
+}
+
+function hero(c) {
+  const M = D.monthly, i0 = M.findIndex(m => m.m === "2022-04"), i1 = M.findIndex(m => m.m === "2023-03");
+  const pk = M.reduce((a, b) => b.v > a.v ? b : a), last = M[M.length - 1];
+  draw("c-hero", {
+    grid:{left:narrow() ? 46 : 50, right:narrow() ? 12 : 24, top:30, bottom:30},
+    tooltip:tip(c, {trigger:"axis", formatter:p => `${ml(p[0].name)}<br><b>£${p[0].value.toFixed(1)}m</b> extra`}),
+    xAxis:Object.assign({type:"category", data:M.map(m => m.m), boundaryGap:false}, ax(c), {axisLabel:{color:c.ink2, fontSize:12, interval:(i, v) => v.endsWith("-01") && (+v.slice(0,4)) % (narrow() ? 2 : 1) === 0, formatter:v => v.slice(0,4)}}),
+    yAxis:yax(c, v => "£" + v + "m"),
+    series:[{type:"line", data:M.map(m => m.v), showSymbol:false, lineStyle:{width:2.5, color:c.red}, itemStyle:{color:c.red}, areaStyle:{color:c.red, opacity:.12},
+      markArea:{silent:true, itemStyle:{color:c.tsoft, opacity:.9}, data:[[{xAxis:M[i0].m}, {xAxis:M[i1].m}]]},
+      markPoint:{silent:true, symbol:"circle", symbolSize:7, itemStyle:{color:c.red, borderColor:c.bg, borderWidth:2},
+        label:{show:true, color:c.ink, fontSize:12, position:"top", distance:8},
+        data:[{coord:[pk.m, pk.v], value:`£${Math.round(pk.v)}m, ${ml(pk.m)}`, label:{formatter:"{c}", position:narrow() ? "right" : "top"}},
+              {coord:[last.m, last.v], value:`£${Math.round(last.v)}m, ${ml(last.m)}`, label:{formatter:"{c}", position:"bottom", distance:10, offset:[-34,0]}}]}}]});
+}
+function fy(c) {
+  const F = D.fy, mx = Math.max(...F.map(f => f.m));
+  draw("c-fy", {
+    grid:{left:narrow() ? 40 : 52, right:14, top:34, bottom:narrow() ? 52 : 40},
+    tooltip:tip(c, {trigger:"axis", formatter:p => { const f = F[p[0].dataIndex]; return `${f.fy}: <b>£${f.m}m</b>` + (f.est ? "<br>estimated" : "") + (f.part ? `<br>${f.months} months only` : ""); }}),
+    xAxis:Object.assign({type:"category", data:F.map(f => f.fy)}, ax(c), {axisLabel:{color:c.ink2, fontSize:11, rotate:narrow() ? 60 : 40, interval:0}}),
+    yAxis:yax(c, v => "£" + v + "m"),
+    series:[{type:"bar", barMaxWidth:28, data:F.map(f => ({value:f.m, itemStyle:f.part
+        ? {color:c.bg, borderColor:c.red, borderWidth:1.5, decal:{symbol:"rect", dashArrayX:[1,0], dashArrayY:[3,4], rotation:-Math.PI/4, color:c.red}}
+        : {color:c.red, opacity:f.est ? .35 : 1}})),
+      label:{show:true, position:"top", color:c.ink, fontSize:11, formatter:p => { const f = F[p.dataIndex]; return f.part ? `£${Math.round(f.m)}m` : f.m === mx ? `£${Math.round(f.m)}m` : ""; }}}]});
+}
+function px(c) {
+  const P = D.proxy.monthly;
+  draw("c-px", {
+    grid:{left:40, right:14, top:20, bottom:30},
+    tooltip:tip(c, {trigger:"axis"}),
+    xAxis:Object.assign({type:"category", data:P.map(m => m.m), boundaryGap:false}, ax(c), {axisLabel:{color:c.ink2, fontSize:12, interval:(i, v) => v.endsWith("-01"), formatter:v => v.slice(0,4)}}),
+    yAxis:yax(c),
+    series:[{name:"Packs on concession", type:"line", data:P.map(m => m.conc), showSymbol:false, lineStyle:{width:2.5, color:c.red}, itemStyle:{color:c.red}},
+            {name:"Supply issues reported to DHSC", type:"line", data:P.map(m => m.notif), showSymbol:false, lineStyle:{width:2, color:c.teal}, itemStyle:{color:c.teal}}]});
+}
+function bt(c) {
+  draw("c-bt", {
+    grid:{left:30, right:12, top:20, bottom:narrow() ? 52 : 44},
+    tooltip:tip(c, {trigger:"axis", formatter:p => { const b = D.bt[p[0].dataIndex]; return `${b.target}: <b>${b.hits20} of 20</b> came true<br>${b.new} new concessions that month`; }}),
+    xAxis:Object.assign({type:"category", data:D.bt.map(b => b.target)}, ax(c), {axisLabel:{color:c.ink2, fontSize:11, rotate:50, interval:narrow() ? 1 : 0}}),
+    yAxis:Object.assign(yax(c), {min:0, max:8, minInterval:1}),
+    series:[{type:"bar", data:D.bt.map(b => b.hits20), barMaxWidth:16, itemStyle:{color:c.teal, borderRadius:[2,2,0,0]}}]});
+}
+function rows() {
+  const q = $("#q").value.trim().toLowerCase();
+  const list = D.watch.filter(r => !q || r.name.toLowerCase().includes(q));
+  $("#watch tbody").innerHTML = list.map(r =>
+    `<tr class="pick${r.vmpp === sel ? " on" : ""}" tabindex="0" data-v="${esc(r.vmpp)}"><td class="n">${r.rank}</td><td>${esc(r.name)}${r.ann ? ' <span class="tag">conceded</span>' : ""}</td><td><span class="cat">${esc(r.cat || "")}</span></td><td class="n">${gbp(r.price)}</td><td class="n">${r.c12}</td><td class="n"><span class="mini"><i style="width:${Math.round(r.score * 100)}%"></i></span>${pct(r.score)}</td></tr>`
+  ).join("") || `<tr><td colspan="6">No pack on this list matches "${esc(q)}". The list has 50 packs; clear the search to see them all.</td></tr>`;
+}
+function pack(c) {
+  const r = D.watch.find(x => x.vmpp === sel), h = D.hist[sel];
+  $("#p-name").textContent = r.name;
+  const n = h ? h.c.filter(x => x != null).length : 0;
+  const cov = r.covered === 1 ? " Its Tariff price now covers the last concession price." : r.covered === 0 ? " Its Tariff price is still below the last concession price." : "";
+  $("#p-meta").textContent = `Category ${r.cat}. On concession in ${n} of ${h ? h.m.length : 0} months since October 2019, ${r.c12} of them in the last 12.${cov} Modelled chance for ${D.target_label}: ${pct(r.score)}.`;
+  if (!h) return;
+  draw("c-pack", {
+    grid:{left:46, right:16, top:16, bottom:30},
+    tooltip:tip(c, {trigger:"axis", valueFormatter:v => v == null ? "none" : gbp(v)}),
+    xAxis:Object.assign({type:"category", data:h.m, boundaryGap:false}, ax(c), {axisLabel:{color:c.ink2, fontSize:12, interval:(i, v) => v.endsWith("-01") && +v.slice(0,4) % 2 === 0, formatter:v => v.slice(0,4)}}),
+    yAxis:Object.assign(yax(c, v => "£" + v), {min:0}),
+    series:[{name:"Tariff price", type:"line", step:"end", data:h.t, showSymbol:false, lineStyle:{width:2, color:c.teal}, itemStyle:{color:c.teal}},
+            {name:"Concession price", type:"scatter", data:h.c, symbolSize:8, itemStyle:{color:c.red, borderColor:c.bg, borderWidth:1.5}}]});
+}
+function live() {
+  const F = D.nov_final;
+  if (F) {
+    const v = F.lists.v1, u = F.lists.upgraded;
+    $("#partmonth").textContent = F.checked >= "2026-12-03"
+      ? `Final result, checked on 3 December 2026 against Community Pharmacy England's complete November list (${F.nov_lines} concessions, every update to 2 December). ${F.oct_packs_back_on} of October's ${F.oct_packs} concession packs came back, and ${F.new} packs got a new concession (products of the author's employer left out), where the model expected about ${Math.round(u.exp_new)}. So the model over-forecast how many would come. On which ones: the list as first published on 17 November had ${v.top20} of the ${F.new} in its top 20 and ${v.top50} in its top 50, close to the back-test's rate (it expected about ${Math.round(u.exp20)} in the top 20); the upgraded list shown here had ${u.top20} and ${u.top50}. Picking 50 packs at random would have caught well under one. Packs caught by the published list: ${v.hits.map(h => h[1]).join(", ")}. Earlier part-month checks (24 November and 1 December) saw only the first updates and are replaced by this one.`
+      : `Checked on 1 December 2026 against Community Pharmacy England's November notices up to 25 November (${F.nov_lines} concessions; one later update of 27 November is not yet included). November was a quiet month: ${F.oct_packs_back_on} of October's ${F.oct_packs} concession packs came back, and only ${F.new} packs got a new concession, where the model expected about ${Math.round(u.exp_new)}. So the model over-forecast how many would come, by a lot. On which ones: the list as first published on 17 November had ${v.top20} of the ${F.new} in its top 20 and ${v.top50} in its top 50; the upgraded list shown here had ${u.top20} and ${u.top50}. Picking 50 packs at random would have caught well under one. Packs caught: ${v.hits.map(h => h[1]).join(", ")}. A check run on 24 November had reported "all October packs rolled over" and 250 lines; that reading was wrong and is replaced by this one.`;
+    return;
+  }
+  const pm = D.part_month, v1 = D.v1_list;
+  $("#partmonth").textContent = pm.status === "ok"
+    ? `Checked against Community Pharmacy England's list on ${D.as_of_label}, before the month closed (${pm.lines_announced} lines announced; more can still be added). A poor month so far: only ${pm.announced_new} packs had a new concession, where the model expected about ${Math.round(D.summary.expected_new)}. The list as first published on 17 November had ${v1.top20_announced} of its top 20 and ${v1.top50_announced} of its top 50 conceded (it expected about ${Math.round(v1.expected_hits_top20)} and ${Math.round(v1.expected_hits_top50)}); the upgraded list shown here had ${pm.top20_new_announced} and ${pm.top50_new_announced}. Five cases prove little either way, and the result is shown as it is. A final check follows once November's list is archived.`
+    : `Not yet checked against the concessions announced for ${D.target_label}.`;
+}
+function all() { const c = C(); hero(c); fy(c); px(c); bt(c); rows(); pack(c); live(); }
+
+$("#q").addEventListener("input", rows);
+function choose(e) {
+  const tr = e.target.closest("tr.pick"); if (!tr) return;
+  if (e.type === "keydown" && e.key !== "Enter" && e.key !== " ") return;
+  if (e.type === "keydown") e.preventDefault();
+  sel = tr.dataset.v; rows(); pack(C());
+}
+$("#watch tbody").addEventListener("click", choose);
+$("#watch tbody").addEventListener("keydown", choose);
+all();
+let rt; const ro = new ResizeObserver(() => { clearTimeout(rt); rt = setTimeout(() => { Object.values(charts).forEach(ch => ch.resize()); all(); }, 120); });
+ro.observe(document.body);
+matchMedia("(prefers-color-scheme: dark)").addEventListener("change", all);
+const mo = new MutationObserver(all); mo.observe(document.documentElement, {attributes:true, attributeFilter:["data-theme"]});
+}
+</script>
+</body>
+</html>

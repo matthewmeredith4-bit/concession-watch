@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+# raw HTTP cache (rebuildable) and checker notes that name excluded products stay private
+data/raw/
+data/private/
+logs/
+*.tmp
+# large tables rebuilt by the pipeline; the panel slice is committed
+data/stage/volume.parquet
+data/features.parquet
+data/features_v2.parquet

@@ -1,0 +1,2279 @@
+{
+ "target_label": "November 2026",
+ "feature_label": "October 2026",
+ "volume_label": "August 2026",
+ "as_of_label": "24 November 2026",
+ "as_of": "2026-11-24",
+ "feature_month": "2026-10",
+ "target_month": "2026-11",
+ "summary": {
+  "packs_scored": 3401,
+  "on_concession_now": 240,
+  "not_on_concession_now": 3161,
+  "expected_concessions_next_month": 256.5,
+  "expected_rollovers": 216.7,
+  "expected_new": 39.8
+ },
+ "lines": {
+  "cpe_lines": 245,
+  "matched_to_tariff_pack": 245,
+  "excluded_takeda_family": 5,
+  "shown": 240
+ },
+ "part_month": {
+  "source": "https://cpe.org.uk/funding-and-reimbursement/reimbursement/price-concessions/",
+  "status": "ok",
+  "read_at": "2026-11-24",
+  "lines_announced": 250,
+  "matched_to_scored_pack": 245,
+  "unmatched_or_excluded": 5,
+  "announced_already_on_concession": 240,
+  "on_concession_last_month_not_yet_announced": 0,
+  "announced_new": 5,
+  "top20_new_announced": 1,
+  "top50_new_announced": 1,
+  "new_base_rate_so_far": 0.0016,
+  "announced_new_median_rank_upgraded": 226.0,
+  "announced_new_median_rank_v1": 35.0,
+  "announced_new_in_top200_upgraded": 2,
+  "announced_new_in_top200_v1": 3,
+  "announced_new_labels": [
+   "Amoxicillin 125mg/5ml oral suspension sugar free (100 ml)",
+   "Dabigatran etexilate 110mg capsules (60)",
+   "Dabigatran etexilate 110mg capsules (10)",
+   "Budesonide 500micrograms/2ml nebuliser liquid unit dose vials (20)",
+   "Cefalexin 250mg tablets (28)"
+  ],
+  "announced_new_never_conceded_before": 1,
+  "announced_new_by_category": {
+   "M": 3,
+   "A": 2
+  },
+  "note": "part-month list: more concessions are normally added until the month closes"
+ },
+ "v1_list": {
+  "published": "2026-11-17T00:26:04Z",
+  "same_top20_when_refitted_today": true,
+  "expected_hits_top20": 4.2,
+  "expected_hits_top50": 8.6,
+  "top20_announced": 1,
+  "top50_announced": 3,
+  "top50_announced_labels": [
+   "Amoxicillin 125mg/5ml oral suspension sugar free (100 ml)",
+   "Dabigatran etexilate 110mg capsules (60)",
+   "Dabigatran etexilate 110mg capsules (10)"
+  ],
+  "top50_came_off_concession_last_month": 41,
+  "top50_tariff_now_at_or_above_last_concession_price": 28,
+  "top50_still_in_upgraded_top50": 31
+ },
+ "expected_hits": {
+  "top20": 4.1,
+  "top50": 8.1
+ },
+ "watch": [
+  {
+   "rank": 1,
+   "vmpp": "1135411000001101",
+   "name": "Bisoprolol 10mg tablets (28)",
+   "cat": "M",
+   "price": 0.81,
+   "c12": 3,
+   "since": 1,
+   "covered": 0,
+   "score": 0.3349,
+   "ann": false
+  },
+  {
+   "rank": 2,
+   "vmpp": "14237111000001109",
+   "name": "Rivaroxaban 10mg tablets (30)",
+   "cat": "M",
+   "price": 1.15,
+   "c12": 3,
+   "since": 1,
+   "covered": 0,
+   "score": 0.3192,
+   "ann": false
+  },
+  {
+   "rank": 3,
+   "vmpp": "3199211000001104",
+   "name": "Zolpidem 10mg tablets (28)",
+   "cat": "M",
+   "price": 1.0,
+   "c12": 5,
+   "since": 1,
+   "covered": 0,
+   "score": 0.2864,
+   "ann": false
+  },
+  {
+   "rank": 4,
+   "vmpp": "1121411000001102",
+   "name": "Bisoprolol 5mg tablets (28)",
+   "cat": "M",
+   "price": 0.83,
+   "c12": 3,
+   "since": 1,
+   "covered": 0,
+   "score": 0.2726,
+   "ann": false
+  },
+  {
+   "rank": 5,
+   "vmpp": "1209011000001102",
+   "name": "Sertraline 100mg tablets (28)",
+   "cat": "M",
+   "price": 1.12,
+   "c12": 5,
+   "since": 1,
+   "covered": 0,
+   "score": 0.2398,
+   "ann": false
+  },
+  {
+   "rank": 6,
+   "vmpp": "10422111000001108",
+   "name": "Ropinirole 2mg tablets (28)",
+   "cat": "M",
+   "price": 10.64,
+   "c12": 6,
+   "since": 1,
+   "covered": 0,
+   "score": 0.2349,
+   "ann": false
+  },
+  {
+   "rank": 7,
+   "vmpp": "1288111000001109",
+   "name": "Doxazosin 4mg modified-release tablets (28)",
+   "cat": "H",
+   "price": 2.95,
+   "c12": 1,
+   "since": 1,
+   "covered": 0,
+   "score": 0.228,
+   "ann": false
+  },
+  {
+   "rank": 8,
+   "vmpp": "1230711000001104",
+   "name": "Gabapentin 300mg capsules (100)",
+   "cat": "M",
+   "price": 1.87,
+   "c12": 4,
+   "since": 1,
+   "covered": 1,
+   "score": 0.1937,
+   "ann": false
+  },
+  {
+   "rank": 9,
+   "vmpp": "1245011000001108",
+   "name": "Co-amilofruse 5mg/40mg tablets (28)",
+   "cat": "M",
+   "price": 4.81,
+   "c12": 9,
+   "since": 1,
+   "covered": 0,
+   "score": 0.1852,
+   "ann": false
+  },
+  {
+   "rank": 10,
+   "vmpp": "1196311000001106",
+   "name": "Pyridostigmine bromide 60mg tablets (200)",
+   "cat": "M",
+   "price": 14.24,
+   "c12": 11,
+   "since": 1,
+   "covered": 0,
+   "score": 0.1817,
+   "ann": false
+  },
+  {
+   "rank": 11,
+   "vmpp": "1197211000001101",
+   "name": "Amoxicillin 125mg/5ml oral suspension sugar free (100 ml)",
+   "cat": "M",
+   "price": 0.98,
+   "c12": 1,
+   "since": 1,
+   "covered": 1,
+   "score": 0.1758,
+   "ann": true
+  },
+  {
+   "rank": 12,
+   "vmpp": "1161411000001107",
+   "name": "Atorvastatin 80mg tablets (28)",
+   "cat": "M",
+   "price": 1.45,
+   "c12": 1,
+   "since": 1,
+   "covered": 1,
+   "score": 0.1687,
+   "ann": false
+  },
+  {
+   "rank": 13,
+   "vmpp": "976011000001101",
+   "name": "Clotrimazole 500mg pessaries (1)",
+   "cat": "M",
+   "price": 8.54,
+   "c12": 11,
+   "since": 1,
+   "covered": 0,
+   "score": 0.1678,
+   "ann": false
+  },
+  {
+   "rank": 14,
+   "vmpp": "941211000001102",
+   "name": "Nefopam 30mg tablets (90)",
+   "cat": "M",
+   "price": 3.73,
+   "c12": 7,
+   "since": 2,
+   "covered": 0,
+   "score": 0.1672,
+   "ann": false
+  },
+  {
+   "rank": 15,
+   "vmpp": "941311000001105",
+   "name": "Gabapentin 100mg capsules (100)",
+   "cat": "M",
+   "price": 1.28,
+   "c12": 1,
+   "since": 4,
+   "covered": 0,
+   "score": 0.1658,
+   "ann": false
+  },
+  {
+   "rank": 16,
+   "vmpp": "1054611000001107",
+   "name": "Propranolol 10mg tablets (28)",
+   "cat": "M",
+   "price": 0.71,
+   "c12": 0,
+   "since": null,
+   "covered": 0,
+   "score": 0.1658,
+   "ann": false
+  },
+  {
+   "rank": 17,
+   "vmpp": "1144411000001103",
+   "name": "Indapamide 1.5mg modified-release tablets (30)",
+   "cat": "A",
+   "price": 1.4,
+   "c12": 6,
+   "since": 1,
+   "covered": 0,
+   "score": 0.1591,
+   "ann": false
+  },
+  {
+   "rank": 18,
+   "vmpp": "19840511000001109",
+   "name": "Rivaroxaban 15mg tablets (28)",
+   "cat": "M",
+   "price": 0.97,
+   "c12": 5,
+   "since": 1,
+   "covered": 1,
+   "score": 0.1586,
+   "ann": false
+  },
+  {
+   "rank": 19,
+   "vmpp": "1251111000001105",
+   "name": "Paracetamol 500mg tablets (100)",
+   "cat": "M",
+   "price": 2.22,
+   "c12": 1,
+   "since": 2,
+   "covered": 0,
+   "score": 0.1583,
+   "ann": false
+  },
+  {
+   "rank": 20,
+   "vmpp": "14998411000001107",
+   "name": "Ranolazine 375mg modified-release tablets (60)",
+   "cat": "M",
+   "price": 6.31,
+   "c12": 6,
+   "since": 1,
+   "covered": 1,
+   "score": 0.152,
+   "ann": false
+  },
+  {
+   "rank": 21,
+   "vmpp": "1293511000001105",
+   "name": "Paracetamol 250mg/5ml oral suspension sugar free (200 ml)",
+   "cat": "M",
+   "price": 3.53,
+   "c12": 0,
+   "since": 19,
+   "covered": 0,
+   "score": 0.152,
+   "ann": false
+  },
+  {
+   "rank": 22,
+   "vmpp": "1102611000001100",
+   "name": "Atorvastatin 10mg tablets (28)",
+   "cat": "M",
+   "price": 0.67,
+   "c12": 0,
+   "since": null,
+   "covered": 0,
+   "score": 0.1504,
+   "ann": false
+  },
+  {
+   "rank": 23,
+   "vmpp": "23474211000001105",
+   "name": "Venlafaxine 37.5mg modified-release capsules (28)",
+   "cat": "M",
+   "price": 2.84,
+   "c12": 0,
+   "since": null,
+   "covered": null,
+   "score": 0.1494,
+   "ann": false
+  },
+  {
+   "rank": 24,
+   "vmpp": "15375611000001107",
+   "name": "Venlafaxine 75mg modified-release tablets (30)",
+   "cat": "M",
+   "price": 3.17,
+   "c12": 1,
+   "since": 1,
+   "covered": 0,
+   "score": 0.1486,
+   "ann": false
+  },
+  {
+   "rank": 25,
+   "vmpp": "19684211000001101",
+   "name": "Melatonin 2mg modified-release tablets (30)",
+   "cat": "M",
+   "price": 2.55,
+   "c12": 9,
+   "since": 1,
+   "covered": 0,
+   "score": 0.1478,
+   "ann": false
+  },
+  {
+   "rank": 26,
+   "vmpp": "1275511000001101",
+   "name": "Aspirin 300mg dispersible tablets (32)",
+   "cat": "A",
+   "price": 0.94,
+   "c12": 1,
+   "since": 1,
+   "covered": 0,
+   "score": 0.145,
+   "ann": false
+  },
+  {
+   "rank": 27,
+   "vmpp": "1064711000001107",
+   "name": "Paracetamol 500mg tablets (32)",
+   "cat": "M",
+   "price": 0.71,
+   "c12": 1,
+   "since": 2,
+   "covered": 0,
+   "score": 0.144,
+   "ann": false
+  },
+  {
+   "rank": 28,
+   "vmpp": "1247411000001105",
+   "name": "Naftidrofuryl 100mg capsules (84)",
+   "cat": "M",
+   "price": 11.16,
+   "c12": 11,
+   "since": 1,
+   "covered": 1,
+   "score": 0.1436,
+   "ann": false
+  },
+  {
+   "rank": 29,
+   "vmpp": "987211000001103",
+   "name": "Betahistine 8mg tablets (84)",
+   "cat": "M",
+   "price": 1.26,
+   "c12": 0,
+   "since": null,
+   "covered": 0,
+   "score": 0.1434,
+   "ann": false
+  },
+  {
+   "rank": 30,
+   "vmpp": "968711000001109",
+   "name": "Prochlorperazine 5mg tablets (28)",
+   "cat": "M",
+   "price": 0.93,
+   "c12": 0,
+   "since": null,
+   "covered": 0,
+   "score": 0.1419,
+   "ann": false
+  },
+  {
+   "rank": 31,
+   "vmpp": "1008211000001105",
+   "name": "Azathioprine 25mg tablets (28)",
+   "cat": "M",
+   "price": 1.3,
+   "c12": 0,
+   "since": null,
+   "covered": 0,
+   "score": 0.1396,
+   "ann": false
+  },
+  {
+   "rank": 32,
+   "vmpp": "1095711000001108",
+   "name": "Quinine sulfate 200mg tablets (28)",
+   "cat": "M",
+   "price": 2.07,
+   "c12": 0,
+   "since": null,
+   "covered": 0,
+   "score": 0.1394,
+   "ann": false
+  },
+  {
+   "rank": 33,
+   "vmpp": "1136811000001107",
+   "name": "Amitriptyline 25mg tablets (28)",
+   "cat": "M",
+   "price": 0.67,
+   "c12": 0,
+   "since": null,
+   "covered": null,
+   "score": 0.1366,
+   "ann": false
+  },
+  {
+   "rank": 34,
+   "vmpp": "8049011000001108",
+   "name": "Duloxetine 40mg gastro-resistant capsules (56)",
+   "cat": "M",
+   "price": 2.55,
+   "c12": 0,
+   "since": null,
+   "covered": 0,
+   "score": 0.1361,
+   "ann": false
+  },
+  {
+   "rank": 35,
+   "vmpp": "10563311000001103",
+   "name": "Ondansetron 4mg tablets (10)",
+   "cat": "M",
+   "price": 1.37,
+   "c12": 1,
+   "since": 2,
+   "covered": 0,
+   "score": 0.1347,
+   "ann": false
+  },
+  {
+   "rank": 36,
+   "vmpp": "1197011000001106",
+   "name": "Aciclovir 800mg tablets (35)",
+   "cat": "M",
+   "price": 2.4,
+   "c12": 0,
+   "since": null,
+   "covered": 0,
+   "score": 0.1332,
+   "ann": false
+  },
+  {
+   "rank": 37,
+   "vmpp": "27160211000001103",
+   "name": "Rivaroxaban 2.5mg tablets (56)",
+   "cat": "M",
+   "price": 0.83,
+   "c12": 0,
+   "since": null,
+   "covered": null,
+   "score": 0.1332,
+   "ann": false
+  },
+  {
+   "rank": 38,
+   "vmpp": "29937411000001101",
+   "name": "Midodrine 2.5mg tablets (100)",
+   "cat": "M",
+   "price": 7.15,
+   "c12": 1,
+   "since": 1,
+   "covered": 1,
+   "score": 0.1323,
+   "ann": false
+  },
+  {
+   "rank": 39,
+   "vmpp": "32938611000001105",
+   "name": "Fluoxetine 30mg capsules (30)",
+   "cat": "M",
+   "price": 1.43,
+   "c12": 0,
+   "since": null,
+   "covered": null,
+   "score": 0.1288,
+   "ann": false
+  },
+  {
+   "rank": 40,
+   "vmpp": "1235911000001106",
+   "name": "Diclofenac sodium 50mg gastro-resistant tablets (28)",
+   "cat": "M",
+   "price": 3.54,
+   "c12": 10,
+   "since": 2,
+   "covered": 0,
+   "score": 0.1281,
+   "ann": false
+  },
+  {
+   "rank": 41,
+   "vmpp": "1018811000001108",
+   "name": "Hydroxychloroquine 200mg tablets (60)",
+   "cat": "M",
+   "price": 3.93,
+   "c12": 9,
+   "since": 1,
+   "covered": 0,
+   "score": 0.128,
+   "ann": false
+  },
+  {
+   "rank": 42,
+   "vmpp": "33617511000001105",
+   "name": "Levothyroxine sodium 12.5microgram tablets (28)",
+   "cat": "M",
+   "price": 10.87,
+   "c12": 7,
+   "since": 1,
+   "covered": 1,
+   "score": 0.126,
+   "ann": false
+  },
+  {
+   "rank": 43,
+   "vmpp": "13914211000001103",
+   "name": "Memantine 20mg tablets (28)",
+   "cat": "M",
+   "price": 1.3,
+   "c12": 0,
+   "since": 18,
+   "covered": 0,
+   "score": 0.1219,
+   "ann": false
+  },
+  {
+   "rank": 44,
+   "vmpp": "7650311000001102",
+   "name": "Atomoxetine 40mg capsules (28)",
+   "cat": "M",
+   "price": 5.73,
+   "c12": 6,
+   "since": 1,
+   "covered": 0,
+   "score": 0.1214,
+   "ann": false
+  },
+  {
+   "rank": 45,
+   "vmpp": "1067211000001107",
+   "name": "Lisinopril 10mg tablets (28)",
+   "cat": "M",
+   "price": 0.9,
+   "c12": 3,
+   "since": 2,
+   "covered": 0,
+   "score": 0.1211,
+   "ann": false
+  },
+  {
+   "rank": 46,
+   "vmpp": "1271511000001104",
+   "name": "Atorvastatin 20mg tablets (28)",
+   "cat": "M",
+   "price": 0.83,
+   "c12": 1,
+   "since": 1,
+   "covered": 1,
+   "score": 0.1209,
+   "ann": false
+  },
+  {
+   "rank": 47,
+   "vmpp": "8479611000001107",
+   "name": "Eplerenone 50mg tablets (28)",
+   "cat": "M",
+   "price": 4.37,
+   "c12": 7,
+   "since": 1,
+   "covered": 1,
+   "score": 0.1196,
+   "ann": false
+  },
+  {
+   "rank": 48,
+   "vmpp": "9037811000001107",
+   "name": "Aripiprazole 5mg tablets (28)",
+   "cat": "M",
+   "price": 1.13,
+   "c12": 0,
+   "since": null,
+   "covered": 0,
+   "score": 0.1188,
+   "ann": false
+  },
+  {
+   "rank": 49,
+   "vmpp": "1073211000001109",
+   "name": "Risperidone 1mg tablets (20)",
+   "cat": "M",
+   "price": 0.88,
+   "c12": 0,
+   "since": null,
+   "covered": 0,
+   "score": 0.1185,
+   "ann": false
+  },
+  {
+   "rank": 50,
+   "vmpp": "1320811000001101",
+   "name": "Metformin 500mg tablets (28)",
+   "cat": "M",
+   "price": 0.67,
+   "c12": 0,
+   "since": null,
+   "covered": null,
+   "score": 0.1176,
+   "ann": false
+  }
+ ],
+ "methods": [
+  {
+   "name": "Upgraded model (24 Nov 2026)",
+   "p20": 99,
+   "p50": 96,
+   "n20": 18,
+   "n50": 13
+  },
+  {
+   "name": "Model as first published (17 Nov 2026)",
+   "p20": 99,
+   "p50": 96,
+   "n20": 17,
+   "n50": 12
+  },
+  {
+   "name": "Logistic regression",
+   "p20": 95,
+   "p50": 90,
+   "n20": 17,
+   "n50": 12
+  },
+  {
+   "name": "Rule: persistence (conceded this month)",
+   "p20": 78,
+   "p50": 78,
+   "n20": 1,
+   "n50": 1
+  },
+  {
+   "name": "Rule: any concession in last 12 months",
+   "p20": 35,
+   "p50": 35,
+   "n20": 5,
+   "n50": 5
+  },
+  {
+   "name": "Rule: count of concessions in last 12 months",
+   "p20": 80,
+   "p50": 78,
+   "n20": 8,
+   "n50": 6
+  }
+ ],
+ "base_new": 1.0,
+ "lead": {
+  "k": 50,
+  "new_concessions": 772,
+  "flagged_month_before": 0.1878,
+  "flagged_2_months_running": 0.0415,
+  "flagged_3_months_running": 0.0168
+ },
+ "lead_v1": {
+  "k": 50,
+  "new_concessions": 772,
+  "flagged_month_before": 0.1684,
+  "flagged_2_months_running": 0.0324,
+  "flagged_3_months_running": 0.013
+ },
+ "calib": [
+  {
+   "bin": "0.00-0.01",
+   "n": 58529,
+   "mean_predicted": 0.0011,
+   "observed": 0.0017
+  },
+  {
+   "bin": "0.01-0.02",
+   "n": 5062,
+   "mean_predicted": 0.0147,
+   "observed": 0.0239
+  },
+  {
+   "bin": "0.02-0.05",
+   "n": 7257,
+   "mean_predicted": 0.0312,
+   "observed": 0.0378
+  },
+  {
+   "bin": "0.05-0.10",
+   "n": 2324,
+   "mean_predicted": 0.0695,
+   "observed": 0.0676
+  },
+  {
+   "bin": "0.10-0.20",
+   "n": 946,
+   "mean_predicted": 0.1342,
+   "observed": 0.1173
+  },
+  {
+   "bin": "0.20-0.40",
+   "n": 292,
+   "mean_predicted": 0.2705,
+   "observed": 0.2192
+  },
+  {
+   "bin": "0.40-0.60",
+   "n": 200,
+   "mean_predicted": 0.5182,
+   "observed": 0.59
+  },
+  {
+   "bin": "0.60-0.80",
+   "n": 746,
+   "mean_predicted": 0.7152,
+   "observed": 0.7534
+  },
+  {
+   "bin": "0.80-1.00",
+   "n": 1949,
+   "mean_predicted": 0.9249,
+   "observed": 0.9395
+  }
+ ],
+ "bt": [
+  {
+   "target": "Jan 25",
+   "hits20": 4,
+   "hits20_v1": 7,
+   "new": 37,
+   "chance20": 0.21,
+   "k": "2025-01"
+  },
+  {
+   "target": "Feb 25",
+   "hits20": 4,
+   "hits20_v1": 2,
+   "new": 24,
+   "chance20": 0.14,
+   "k": "2025-02"
+  },
+  {
+   "target": "Mar 25",
+   "hits20": 2,
+   "hits20_v1": 1,
+   "new": 16,
+   "chance20": 0.09,
+   "k": "2025-03"
+  },
+  {
+   "target": "Apr 25",
+   "hits20": 5,
+   "hits20_v1": 5,
+   "new": 36,
+   "chance20": 0.2,
+   "k": "2025-04"
+  },
+  {
+   "target": "May 25",
+   "hits20": 2,
+   "hits20_v1": 1,
+   "new": 21,
+   "chance20": 0.12,
+   "k": "2025-05"
+  },
+  {
+   "target": "Jun 25",
+   "hits20": 4,
+   "hits20_v1": 4,
+   "new": 15,
+   "chance20": 0.09,
+   "k": "2025-06"
+  },
+  {
+   "target": "Jul 25",
+   "hits20": 4,
+   "hits20_v1": 3,
+   "new": 17,
+   "chance20": 0.1,
+   "k": "2025-07"
+  },
+  {
+   "target": "Aug 25",
+   "hits20": 3,
+   "hits20_v1": 4,
+   "new": 25,
+   "chance20": 0.14,
+   "k": "2025-08"
+  },
+  {
+   "target": "Sep 25",
+   "hits20": 2,
+   "hits20_v1": 1,
+   "new": 18,
+   "chance20": 0.11,
+   "k": "2025-09"
+  },
+  {
+   "target": "Oct 25",
+   "hits20": 5,
+   "hits20_v1": 3,
+   "new": 42,
+   "chance20": 0.25,
+   "k": "2025-10"
+  },
+  {
+   "target": "Nov 25",
+   "hits20": 4,
+   "hits20_v1": 4,
+   "new": 12,
+   "chance20": 0.07,
+   "k": "2025-11"
+  },
+  {
+   "target": "Dec 25",
+   "hits20": 2,
+   "hits20_v1": 4,
+   "new": 20,
+   "chance20": 0.12,
+   "k": "2025-12"
+  },
+  {
+   "target": "Jan 26",
+   "hits20": 4,
+   "hits20_v1": 3,
+   "new": 66,
+   "chance20": 0.39,
+   "k": "2026-01"
+  },
+  {
+   "target": "Feb 26",
+   "hits20": 3,
+   "hits20_v1": 2,
+   "new": 48,
+   "chance20": 0.29,
+   "k": "2026-02"
+  },
+  {
+   "target": "Mar 26",
+   "hits20": 6,
+   "hits20_v1": 5,
+   "new": 47,
+   "chance20": 0.29,
+   "k": "2026-03"
+  },
+  {
+   "target": "Apr 26",
+   "hits20": 6,
+   "hits20_v1": 5,
+   "new": 53,
+   "chance20": 0.33,
+   "k": "2026-04"
+  },
+  {
+   "target": "May 26",
+   "hits20": 1,
+   "hits20_v1": 2,
+   "new": 33,
+   "chance20": 0.2,
+   "k": "2026-05"
+  },
+  {
+   "target": "Jun 26",
+   "hits20": 1,
+   "hits20_v1": 2,
+   "new": 37,
+   "chance20": 0.23,
+   "k": "2026-06"
+  },
+  {
+   "target": "Jul 26",
+   "hits20": 4,
+   "hits20_v1": 5,
+   "new": 41,
+   "chance20": 0.26,
+   "k": "2026-07"
+  },
+  {
+   "target": "Aug 26",
+   "hits20": 1,
+   "hits20_v1": 1,
+   "new": 33,
+   "chance20": 0.21,
+   "k": "2026-08"
+  },
+  {
+   "target": "Sep 26",
+   "hits20": 5,
+   "hits20_v1": 6,
+   "new": 58,
+   "chance20": 0.36,
+   "k": "2026-09"
+  },
+  {
+   "target": "Oct 26",
+   "hits20": 7,
+   "hits20_v1": 6,
+   "new": 73,
+   "chance20": 0.46,
+   "k": "2026-10"
+  }
+ ],
+ "hits": {
+  "up": 79,
+  "v1": 76,
+  "picks": 440,
+  "refit": 72
+ },
+ "boot": {
+  "resamples": 500,
+  "share_positive": 0.89,
+  "p05": -0.0012,
+  "p50": 0.0043,
+  "p95": 0.0084
+ },
+ "holdout": {
+  "months": [
+   "2025-01-01",
+   "2026-10-01"
+  ],
+  "commit": "ab527df",
+  "commit_v2": "944854a",
+  "rows": 77305,
+  "rows_scored": 77908,
+  "packs_removed": 29
+ },
+ "split": {
+  "train": 143001,
+  "valid": 88897
+ },
+ "fy": [
+  {
+   "fy": "2014/15",
+   "m": 28.7,
+   "months": 12,
+   "est": true,
+   "part": false
+  },
+  {
+   "fy": "2015/16",
+   "m": 55.2,
+   "months": 12,
+   "est": true,
+   "part": false
+  },
+  {
+   "fy": "2016/17",
+   "m": 48.8,
+   "months": 12,
+   "est": true,
+   "part": false
+  },
+  {
+   "fy": "2017/18",
+   "m": 210.5,
+   "months": 12,
+   "est": true,
+   "part": false
+  },
+  {
+   "fy": "2018/19",
+   "m": 179.4,
+   "months": 12,
+   "est": true,
+   "part": false
+  },
+  {
+   "fy": "2019/20",
+   "m": 102.9,
+   "months": 12,
+   "est": true,
+   "part": false
+  },
+  {
+   "fy": "2020/21",
+   "m": 144.7,
+   "months": 12,
+   "est": false,
+   "part": false
+  },
+  {
+   "fy": "2021/22",
+   "m": 55.2,
+   "months": 12,
+   "est": false,
+   "part": false
+  },
+  {
+   "fy": "2022/23",
+   "m": 333.9,
+   "months": 12,
+   "est": false,
+   "part": false
+  },
+  {
+   "fy": "2023/24",
+   "m": 215.9,
+   "months": 12,
+   "est": false,
+   "part": false
+  },
+  {
+   "fy": "2024/25",
+   "m": 154.2,
+   "months": 12,
+   "est": false,
+   "part": false
+  },
+  {
+   "fy": "2025/26",
+   "m": 156.2,
+   "months": 12,
+   "est": false,
+   "part": false
+  },
+  {
+   "fy": "2026/27",
+   "m": 158.8,
+   "months": 5,
+   "est": false,
+   "part": true
+  }
+ ],
+ "peak": {
+  "fy": "2022/23",
+  "m": 333.9,
+  "months": 12,
+  "est": false,
+  "part": false
+ },
+ "cur": {
+  "fy": "2026/27",
+  "m": 158.8,
+  "months": 5,
+  "est": false,
+  "part": true
+ },
+ "prev": {
+  "fy": "2025/26",
+  "m": 156.2,
+  "months": 12,
+  "est": false,
+  "part": false
+ },
+ "run_rate": {
+  "cur": 31.8,
+  "peak": 27.8,
+  "prev": 13.0
+ },
+ "monthly": [
+  {
+   "m": "2019-10",
+   "v": 4.17
+  },
+  {
+   "m": "2019-11",
+   "v": 7.22
+  },
+  {
+   "m": "2019-12",
+   "v": 8.51
+  },
+  {
+   "m": "2020-01",
+   "v": 6.02
+  },
+  {
+   "m": "2020-02",
+   "v": 5.65
+  },
+  {
+   "m": "2020-03",
+   "v": 23.07
+  },
+  {
+   "m": "2020-04",
+   "v": 27.4
+  },
+  {
+   "m": "2020-05",
+   "v": 25.8
+  },
+  {
+   "m": "2020-06",
+   "v": 19.44
+  },
+  {
+   "m": "2020-07",
+   "v": 16.12
+  },
+  {
+   "m": "2020-08",
+   "v": 13.49
+  },
+  {
+   "m": "2020-09",
+   "v": 12.29
+  },
+  {
+   "m": "2020-10",
+   "v": 5.89
+  },
+  {
+   "m": "2020-11",
+   "v": 4.61
+  },
+  {
+   "m": "2020-12",
+   "v": 4.47
+  },
+  {
+   "m": "2021-01",
+   "v": 4.85
+  },
+  {
+   "m": "2021-02",
+   "v": 4.66
+  },
+  {
+   "m": "2021-03",
+   "v": 5.66
+  },
+  {
+   "m": "2021-04",
+   "v": 4.6
+  },
+  {
+   "m": "2021-05",
+   "v": 4.25
+  },
+  {
+   "m": "2021-06",
+   "v": 4.85
+  },
+  {
+   "m": "2021-07",
+   "v": 3.61
+  },
+  {
+   "m": "2021-08",
+   "v": 2.47
+  },
+  {
+   "m": "2021-09",
+   "v": 2.73
+  },
+  {
+   "m": "2021-10",
+   "v": 2.25
+  },
+  {
+   "m": "2021-11",
+   "v": 3.08
+  },
+  {
+   "m": "2021-12",
+   "v": 5.72
+  },
+  {
+   "m": "2022-01",
+   "v": 6.67
+  },
+  {
+   "m": "2022-02",
+   "v": 6.55
+  },
+  {
+   "m": "2022-03",
+   "v": 8.45
+  },
+  {
+   "m": "2022-04",
+   "v": 7.73
+  },
+  {
+   "m": "2022-05",
+   "v": 8.97
+  },
+  {
+   "m": "2022-06",
+   "v": 14.7
+  },
+  {
+   "m": "2022-07",
+   "v": 21.96
+  },
+  {
+   "m": "2022-08",
+   "v": 28.65
+  },
+  {
+   "m": "2022-09",
+   "v": 35.6
+  },
+  {
+   "m": "2022-10",
+   "v": 30.43
+  },
+  {
+   "m": "2022-11",
+   "v": 37.64
+  },
+  {
+   "m": "2022-12",
+   "v": 54.35
+  },
+  {
+   "m": "2023-01",
+   "v": 33.8
+  },
+  {
+   "m": "2023-02",
+   "v": 29.33
+  },
+  {
+   "m": "2023-03",
+   "v": 30.77
+  },
+  {
+   "m": "2023-04",
+   "v": 18.03
+  },
+  {
+   "m": "2023-05",
+   "v": 19.8
+  },
+  {
+   "m": "2023-06",
+   "v": 18.98
+  },
+  {
+   "m": "2023-07",
+   "v": 21.1
+  },
+  {
+   "m": "2023-08",
+   "v": 22.25
+  },
+  {
+   "m": "2023-09",
+   "v": 18.05
+  },
+  {
+   "m": "2023-10",
+   "v": 16.34
+  },
+  {
+   "m": "2023-11",
+   "v": 15.56
+  },
+  {
+   "m": "2023-12",
+   "v": 18.77
+  },
+  {
+   "m": "2024-01",
+   "v": 17.19
+  },
+  {
+   "m": "2024-02",
+   "v": 16.04
+  },
+  {
+   "m": "2024-03",
+   "v": 13.79
+  },
+  {
+   "m": "2024-04",
+   "v": 11.04
+  },
+  {
+   "m": "2024-05",
+   "v": 13.73
+  },
+  {
+   "m": "2024-06",
+   "v": 15.1
+  },
+  {
+   "m": "2024-07",
+   "v": 18.02
+  },
+  {
+   "m": "2024-08",
+   "v": 25.41
+  },
+  {
+   "m": "2024-09",
+   "v": 21.5
+  },
+  {
+   "m": "2024-10",
+   "v": 11.56
+  },
+  {
+   "m": "2024-11",
+   "v": 8.93
+  },
+  {
+   "m": "2024-12",
+   "v": 9.5
+  },
+  {
+   "m": "2025-01",
+   "v": 7.5
+  },
+  {
+   "m": "2025-02",
+   "v": 5.91
+  },
+  {
+   "m": "2025-03",
+   "v": 6.01
+  },
+  {
+   "m": "2025-04",
+   "v": 6.08
+  },
+  {
+   "m": "2025-05",
+   "v": 6.9
+  },
+  {
+   "m": "2025-06",
+   "v": 9.25
+  },
+  {
+   "m": "2025-07",
+   "v": 12.01
+  },
+  {
+   "m": "2025-08",
+   "v": 12.86
+  },
+  {
+   "m": "2025-09",
+   "v": 12.06
+  },
+  {
+   "m": "2025-10",
+   "v": 12.84
+  },
+  {
+   "m": "2025-11",
+   "v": 11.93
+  },
+  {
+   "m": "2025-12",
+   "v": 13.1
+  },
+  {
+   "m": "2026-01",
+   "v": 17.9
+  },
+  {
+   "m": "2026-02",
+   "v": 19.98
+  },
+  {
+   "m": "2026-03",
+   "v": 21.28
+  },
+  {
+   "m": "2026-04",
+   "v": 25.94
+  },
+  {
+   "m": "2026-05",
+   "v": 31.54
+  },
+  {
+   "m": "2026-06",
+   "v": 38.75
+  },
+  {
+   "m": "2026-07",
+   "v": 32.67
+  },
+  {
+   "m": "2026-08",
+   "v": 29.91
+  }
+ ],
+ "top_cost": [
+  {
+   "name": "Aspirin 75mg dispersible tablets",
+   "m": 17.9
+  },
+  {
+   "name": "Bisoprolol 1.25mg tablets",
+   "m": 11.4
+  },
+  {
+   "name": "Sumatriptan 50mg tablets",
+   "m": 9.9
+  },
+  {
+   "name": "Ramipril 1.25mg capsules",
+   "m": 9.8
+  },
+  {
+   "name": "Indapamide 2.5mg tablets",
+   "m": 9.5
+  },
+  {
+   "name": "Ezetimibe 10mg tablets",
+   "m": 8.5
+  },
+  {
+   "name": "Apixaban 5mg tablets",
+   "m": 8.5
+  },
+  {
+   "name": "Ramipril 10mg capsules",
+   "m": 7.2
+  },
+  {
+   "name": "Co-codamol 30mg/500mg tablets",
+   "m": 7.2
+  },
+  {
+   "name": "Fexofenadine 180mg tablets",
+   "m": 6.3
+  }
+ ],
+ "volume_to": "2026-08",
+ "signals": {
+  "tariff": [
+   {
+    "tariff_change": "1 cut of 20% or more",
+    "pack_months": 2532,
+    "new_concessions": 220,
+    "rate_pct": 8.69
+   },
+   {
+    "tariff_change": "2 cut of 5% to 20%",
+    "pack_months": 7752,
+    "new_concessions": 357,
+    "rate_pct": 4.61
+   },
+   {
+    "tariff_change": "3 within 5%",
+    "pack_months": 281525,
+    "new_concessions": 1325,
+    "rate_pct": 0.47
+   },
+   {
+    "tariff_change": "4 rise of 5% to 20%",
+    "pack_months": 5844,
+    "new_concessions": 72,
+    "rate_pct": 1.23
+   },
+   {
+    "tariff_change": "5 rise of 20% or more",
+    "pack_months": 1241,
+    "new_concessions": 20,
+    "rate_pct": 1.61
+   }
+  ],
+  "last": [
+   {
+    "last_concession": "1 last month",
+    "pack_months": 1704,
+    "new_concessions": 224,
+    "rate_pct": 13.15
+   },
+   {
+    "last_concession": "2 2-3 months ago",
+    "pack_months": 2840,
+    "new_concessions": 169,
+    "rate_pct": 5.95
+   },
+   {
+    "last_concession": "3 4-12 months ago",
+    "pack_months": 9889,
+    "new_concessions": 281,
+    "rate_pct": 2.84
+   },
+   {
+    "last_concession": "4 over a year ago",
+    "pack_months": 8853,
+    "new_concessions": 230,
+    "rate_pct": 2.6
+   },
+   {
+    "last_concession": "5 never (since 2014)",
+    "pack_months": 276600,
+    "new_concessions": 1090,
+    "rate_pct": 0.39
+   }
+  ]
+ },
+ "signs": [
+  {
+   "sign": "Tariff price cut published for next month",
+   "source": "NHSBSA Drug Tariff",
+   "verdict": "Matters",
+   "plain": "8.7% of packs with a cut of 20% or more got a new concession the next month, against 0.5% when the price was flat.",
+   "test": "In the model since the first version"
+  },
+  {
+   "sign": "Came off concession recently",
+   "source": "CPE concession lists",
+   "verdict": "Matters",
+   "plain": "13.2% of packs that came off concession last month went straight back on, against 0.4% for packs never conceded.",
+   "test": "In the model since the first version"
+  },
+  {
+   "sign": "New Tariff price still below the last concession price",
+   "source": "NHSBSA Drug Tariff + CPE",
+   "verdict": "Matters (new)",
+   "plain": "Among packs just off concession, 19.8% went back on when the Tariff price stayed below the old concession price, against 4.2% when it had been raised to cover it.",
+   "test": "Validation: +0.010 on the new-concession score (positive in 97% of resamples). Added to the model"
+  },
+  {
+   "sign": "Season and the quarterly Category M reset",
+   "source": "calendar",
+   "verdict": "No extra value",
+   "plain": "Category M packs get more new concessions in reset months (4.4% against 2.8%), but the model already sees the price change itself.",
+   "test": "Validation: \u22120.002. Left out"
+  },
+  {
+   "sign": "Serious Shortage Protocol for the same molecule",
+   "source": "NHSBSA SSP list",
+   "verdict": "Real but too rare",
+   "plain": "1.9% against 0.7% without one, but only 16 Drug Tariff molecules have ever had one.",
+   "test": "Validation: \u22120.002. Left out"
+  },
+  {
+   "sign": "Medicine Supply Notification in the last 3 months",
+   "source": "DHSC notices as relayed in CPE news",
+   "verdict": "Weak, and cannot be back-tested",
+   "plain": "1.5% against 1.0% without one. The public feed only reaches back to October 2024.",
+   "test": "No history in the training or validation years. Left out"
+  },
+  {
+   "sign": "Number of suppliers listed for the product",
+   "source": "NHS dm+d (mid-2026 snapshot)",
+   "verdict": "Promising, not yet usable",
+   "plain": "Crowded markets get more concessions, not fewer: 2.4% with eight or more suppliers against 0.5% with two or three (Categories A and M).",
+   "test": "Validation: +0.005, but today's supplier list is used for past months, which flatters it. Left out until a dated source exists"
+  },
+  {
+   "sign": "On the US FDA or EMA shortage list",
+   "source": "openFDA, EMA catalogue (snapshots)",
+   "verdict": "No value",
+   "plain": "Packs whose molecule is on the US list were less likely to get a new concession (0.26% against 0.69%): that list is mostly hospital injections. The EMA list has 86 entries, mostly brands.",
+   "test": "Validation: no change at all. Left out"
+  }
+ ],
+ "gap": [
+  {
+   "group": "1 Tariff price still below the last concession price",
+   "pack_months": 980,
+   "new_concessions": 194,
+   "rate_pct": 19.8
+  },
+  {
+   "group": "2 Tariff price raised to or above the last concession price",
+   "pack_months": 722,
+   "new_concessions": 30,
+   "rate_pct": 4.16
+  }
+ ],
+ "proxy": {
+  "msn": {
+   "feed_months": [
+    "2024-10-01",
+    "2026-10-01"
+   ],
+   "notices_matched_to_a_tariff_molecule": 99,
+   "notices_total": 100,
+   "molecules_with_a_notice": 76,
+   "new_concessions_in_window": 608,
+   "new_concessions_with_notice_within_3_months_pct": 9.5,
+   "comparison_pack_months_not_on_concession": 64227,
+   "comparison_with_notice_within_3_months_pct": 5.5,
+   "molecule_months_with_notice": 82,
+   "after_notice_concession_within_3_months_pct": 42.7,
+   "after_notice_new_concession_within_3_months_pct": 25.6,
+   "all_molecule_months_concession_within_3_months_pct": 13.1,
+   "all_molecule_months_new_concession_within_3_months_pct": 8.1
+  },
+  "ssp": {
+   "feed_months": [
+    "2019-10-01",
+    "2026-09-01"
+   ],
+   "notices_matched_to_a_tariff_molecule": 52,
+   "notices_total": 85,
+   "molecules_with_a_notice": 16,
+   "new_concessions_in_window": 1764,
+   "new_concessions_with_notice_within_3_months_pct": 2.2,
+   "comparison_pack_months_not_on_concession": 279485,
+   "comparison_with_notice_within_3_months_pct": 0.5,
+   "molecule_months_with_notice": 27,
+   "after_notice_concession_within_3_months_pct": 59.3,
+   "after_notice_new_concession_within_3_months_pct": 40.7,
+   "all_molecule_months_concession_within_3_months_pct": 9.5,
+   "all_molecule_months_new_concession_within_3_months_pct": 5.6
+  },
+  "agg": {
+   "months": 69,
+   "from": "2020-10-01",
+   "to": "2026-06-01",
+   "concessions": {
+    "pearson": 0.41,
+    "spearman": 0.46,
+    "pearson_by_lead_of_notifications_months": {
+     "-3": 0.49,
+     "-2": 0.5,
+     "-1": 0.51,
+     "0": 0.41,
+     "1": 0.37,
+     "2": 0.34,
+     "3": 0.36
+    }
+   },
+   "new_concessions": {
+    "pearson": 0.17,
+    "spearman": 0.27,
+    "pearson_by_lead_of_notifications_months": {
+     "-3": 0.23,
+     "-2": 0.25,
+     "-1": 0.5,
+     "0": 0.17,
+     "1": 0.17,
+     "2": 0.14,
+     "3": 0.07
+    }
+   },
+   "by_year": [
+    {
+     "year": 2020,
+     "supply_issue_notifications": 404,
+     "concessions": 116,
+     "new_concessions": 29,
+     "months": 3
+    },
+    {
+     "year": 2021,
+     "supply_issue_notifications": 989,
+     "concessions": 532,
+     "new_concessions": 127,
+     "months": 12
+    },
+    {
+     "year": 2022,
+     "supply_issue_notifications": 1608,
+     "concessions": 1472,
+     "new_concessions": 333,
+     "months": 12
+    },
+    {
+     "year": 2023,
+     "supply_issue_notifications": 1629,
+     "concessions": 1743,
+     "new_concessions": 285,
+     "months": 12
+    },
+    {
+     "year": 2024,
+     "supply_issue_notifications": 1942,
+     "concessions": 1681,
+     "new_concessions": 312,
+     "months": 12
+    },
+    {
+     "year": 2025,
+     "supply_issue_notifications": 1411,
+     "concessions": 1187,
+     "new_concessions": 283,
+     "months": 12
+    },
+    {
+     "year": 2026,
+     "supply_issue_notifications": 687,
+     "concessions": 1196,
+     "new_concessions": 284,
+     "months": 6
+    }
+   ]
+  },
+  "per_month": {
+   "n25": 118,
+   "n26": 114,
+   "c25": 99,
+   "c26": 199
+  },
+  "monthly": [
+   {
+    "m": "2020-10",
+    "notif": 182,
+    "conc": 40,
+    "new": 15
+   },
+   {
+    "m": "2020-11",
+    "notif": 134,
+    "conc": 37,
+    "new": 8
+   },
+   {
+    "m": "2020-12",
+    "notif": 88,
+    "conc": 39,
+    "new": 6
+   },
+   {
+    "m": "2021-01",
+    "notif": 89,
+    "conc": 40,
+    "new": 14
+   },
+   {
+    "m": "2021-02",
+    "notif": 67,
+    "conc": 45,
+    "new": 6
+   },
+   {
+    "m": "2021-03",
+    "notif": 62,
+    "conc": 46,
+    "new": 5
+   },
+   {
+    "m": "2021-04",
+    "notif": 54,
+    "conc": 41,
+    "new": 11
+   },
+   {
+    "m": "2021-05",
+    "notif": 64,
+    "conc": 36,
+    "new": 3
+   },
+   {
+    "m": "2021-06",
+    "notif": 125,
+    "conc": 36,
+    "new": 5
+   },
+   {
+    "m": "2021-07",
+    "notif": 61,
+    "conc": 34,
+    "new": 9
+   },
+   {
+    "m": "2021-08",
+    "notif": 101,
+    "conc": 37,
+    "new": 6
+   },
+   {
+    "m": "2021-09",
+    "notif": 90,
+    "conc": 42,
+    "new": 9
+   },
+   {
+    "m": "2021-10",
+    "notif": 76,
+    "conc": 45,
+    "new": 19
+   },
+   {
+    "m": "2021-11",
+    "notif": 99,
+    "conc": 59,
+    "new": 24
+   },
+   {
+    "m": "2021-12",
+    "notif": 101,
+    "conc": 71,
+    "new": 16
+   },
+   {
+    "m": "2022-01",
+    "notif": 114,
+    "conc": 97,
+    "new": 43
+   },
+   {
+    "m": "2022-02",
+    "notif": 131,
+    "conc": 88,
+    "new": 10
+   },
+   {
+    "m": "2022-03",
+    "notif": 70,
+    "conc": 97,
+    "new": 18
+   },
+   {
+    "m": "2022-04",
+    "notif": 95,
+    "conc": 87,
+    "new": 19
+   },
+   {
+    "m": "2022-05",
+    "notif": 118,
+    "conc": 100,
+    "new": 22
+   },
+   {
+    "m": "2022-06",
+    "notif": 137,
+    "conc": 109,
+    "new": 19
+   },
+   {
+    "m": "2022-07",
+    "notif": 205,
+    "conc": 93,
+    "new": 28
+   },
+   {
+    "m": "2022-08",
+    "notif": 137,
+    "conc": 138,
+    "new": 49
+   },
+   {
+    "m": "2022-09",
+    "notif": 182,
+    "conc": 158,
+    "new": 30
+   },
+   {
+    "m": "2022-10",
+    "notif": 128,
+    "conc": 154,
+    "new": 37
+   },
+   {
+    "m": "2022-11",
+    "notif": 179,
+    "conc": 156,
+    "new": 14
+   },
+   {
+    "m": "2022-12",
+    "notif": 112,
+    "conc": 195,
+    "new": 44
+   },
+   {
+    "m": "2023-01",
+    "notif": 168,
+    "conc": 175,
+    "new": 25
+   },
+   {
+    "m": "2023-02",
+    "notif": 128,
+    "conc": 173,
+    "new": 15
+   },
+   {
+    "m": "2023-03",
+    "notif": 136,
+    "conc": 177,
+    "new": 18
+   },
+   {
+    "m": "2023-04",
+    "notif": 115,
+    "conc": 142,
+    "new": 20
+   },
+   {
+    "m": "2023-05",
+    "notif": 115,
+    "conc": 152,
+    "new": 25
+   },
+   {
+    "m": "2023-06",
+    "notif": 130,
+    "conc": 128,
+    "new": 11
+   },
+   {
+    "m": "2023-07",
+    "notif": 130,
+    "conc": 126,
+    "new": 47
+   },
+   {
+    "m": "2023-08",
+    "notif": 160,
+    "conc": 128,
+    "new": 22
+   },
+   {
+    "m": "2023-09",
+    "notif": 114,
+    "conc": 134,
+    "new": 19
+   },
+   {
+    "m": "2023-10",
+    "notif": 128,
+    "conc": 125,
+    "new": 36
+   },
+   {
+    "m": "2023-11",
+    "notif": 169,
+    "conc": 134,
+    "new": 21
+   },
+   {
+    "m": "2023-12",
+    "notif": 136,
+    "conc": 149,
+    "new": 26
+   },
+   {
+    "m": "2024-01",
+    "notif": 158,
+    "conc": 157,
+    "new": 49
+   },
+   {
+    "m": "2024-02",
+    "notif": 283,
+    "conc": 167,
+    "new": 21
+   },
+   {
+    "m": "2024-03",
+    "notif": 150,
+    "conc": 140,
+    "new": 16
+   },
+   {
+    "m": "2024-04",
+    "notif": 106,
+    "conc": 132,
+    "new": 28
+   },
+   {
+    "m": "2024-05",
+    "notif": 182,
+    "conc": 144,
+    "new": 17
+   },
+   {
+    "m": "2024-06",
+    "notif": 134,
+    "conc": 150,
+    "new": 35
+   },
+   {
+    "m": "2024-07",
+    "notif": 175,
+    "conc": 150,
+    "new": 41
+   },
+   {
+    "m": "2024-08",
+    "notif": 167,
+    "conc": 149,
+    "new": 17
+   },
+   {
+    "m": "2024-09",
+    "notif": 193,
+    "conc": 138,
+    "new": 18
+   },
+   {
+    "m": "2024-10",
+    "notif": 144,
+    "conc": 105,
+    "new": 22
+   },
+   {
+    "m": "2024-11",
+    "notif": 147,
+    "conc": 114,
+    "new": 23
+   },
+   {
+    "m": "2024-12",
+    "notif": 103,
+    "conc": 135,
+    "new": 25
+   },
+   {
+    "m": "2025-01",
+    "notif": 183,
+    "conc": 118,
+    "new": 37
+   },
+   {
+    "m": "2025-02",
+    "notif": 166,
+    "conc": 101,
+    "new": 24
+   },
+   {
+    "m": "2025-03",
+    "notif": 146,
+    "conc": 92,
+    "new": 16
+   },
+   {
+    "m": "2025-04",
+    "notif": 126,
+    "conc": 93,
+    "new": 36
+   },
+   {
+    "m": "2025-05",
+    "notif": 125,
+    "conc": 96,
+    "new": 21
+   },
+   {
+    "m": "2025-06",
+    "notif": 111,
+    "conc": 93,
+    "new": 15
+   },
+   {
+    "m": "2025-07",
+    "notif": 116,
+    "conc": 88,
+    "new": 17
+   },
+   {
+    "m": "2025-08",
+    "notif": 75,
+    "conc": 94,
+    "new": 25
+   },
+   {
+    "m": "2025-09",
+    "notif": 88,
+    "conc": 100,
+    "new": 18
+   },
+   {
+    "m": "2025-10",
+    "notif": 90,
+    "conc": 104,
+    "new": 42
+   },
+   {
+    "m": "2025-11",
+    "notif": 100,
+    "conc": 97,
+    "new": 12
+   },
+   {
+    "m": "2025-12",
+    "notif": 85,
+    "conc": 111,
+    "new": 20
+   },
+   {
+    "m": "2026-01",
+    "notif": 101,
+    "conc": 144,
+    "new": 66
+   },
+   {
+    "m": "2026-02",
+    "notif": 112,
+    "conc": 172,
+    "new": 48
+   },
+   {
+    "m": "2026-03",
+    "notif": 150,
+    "conc": 199,
+    "new": 47
+   },
+   {
+    "m": "2026-04",
+    "notif": 91,
+    "conc": 210,
+    "new": 53
+   },
+   {
+    "m": "2026-05",
+    "notif": 100,
+    "conc": 222,
+    "new": 33
+   },
+   {
+    "m": "2026-06",
+    "notif": 133,
+    "conc": 249,
+    "new": 37
+   }
+  ]
+ },
+ "missed_pct": 81,
+ "nov_final": {
+  "checked": "2026-12-03",
+  "source": "CPE price concessions page, full November 2026 list (245 lines, all updates to 2 Dec), read 3 Dec 2026",
+  "nov_lines": 245,
+  "matched": 245,
+  "unmatched": [],
+  "oct_packs_back_on": 214,
+  "oct_packs": 245,
+  "new": 31,
+  "new_labels": [
+   "Acetazolamide 250mg tablets",
+   "Amoxicillin 125mg/5ml oral suspension sugar free",
+   "Budesonide 500micrograms/2ml nebuliser liquid unit dose vials",
+   "Bumetanide 5mg tablets",
+   "Cefalexin 250mg tablets",
+   "Chlordiazepoxide 10mg capsules",
+   "Dabigatran etexilate 110mg capsules",
+   "Dabigatran etexilate 110mg capsules",
+   "Degarelix 80mg powder and solvent for solution for injection vials",
+   "Fluoxetine 20mg/5ml oral solution sugar free",
+   "Gliclazide 160mg tablets",
+   "Hyoscine butylbromide 20mg/1ml solution for injection ampoules",
+   "Isosorbide mononitrate 20mg tablets",
+   "Levothyroxine sodium 25micrograms/5ml oral solution sugar free",
+   "Levothyroxine sodium 50micrograms/5ml oral solution sugar free",
+   "Loprazolam 1mg tablets",
+   "Losartan 12.5mg tablets",
+   "Memantine 10mg tablets",
+   "Memantine 20mg tablets",
+   "Midazolam 10mg/2ml solution for injection ampoules",
+   "Midodrine 2.5mg tablets",
+   "Nortriptyline 50mg tablets",
+   "Pregabalin 20mg/ml oral solution sugar free",
+   "Propranolol 10mg tablets",
+   "Propranolol 40mg tablets",
+   "Propylthiouracil 50mg tablets",
+   "Risperidone 1mg/ml oral solution sugar free",
+   "Sitagliptin 100mg tablets",
+   "Topiramate 50mg tablets",
+   "Venlafaxine 150mg modified-release tablets",
+   "Venlafaxine 75mg modified-release tablets"
+  ],
+  "lists": {
+   "v1": {
+    "top20": 3,
+    "top50": 6,
+    "hits": [
+     [
+      7,
+      "Amoxicillin 125mg/5ml oral suspension sugar free"
+     ],
+     [
+      12,
+      "Venlafaxine 75mg modified-release tablets"
+     ],
+     [
+      14,
+      "Midodrine 2.5mg tablets"
+     ],
+     [
+      21,
+      "Dabigatran etexilate 110mg capsules"
+     ],
+     [
+      35,
+      "Dabigatran etexilate 110mg capsules"
+     ],
+     [
+      41,
+      "Propranolol 10mg tablets"
+     ]
+    ],
+    "exp20": null,
+    "exp_new": 40.5
+   },
+   "upgraded": {
+    "top20": 2,
+    "top50": 5,
+    "hits": [
+     [
+      11,
+      "Amoxicillin 125mg/5ml oral suspension sugar free"
+     ],
+     [
+      16,
+      "Propranolol 10mg tablets"
+     ],
+     [
+      24,
+      "Venlafaxine 75mg modified-release tablets"
+     ],
+     [
+      38,
+      "Midodrine 2.5mg tablets"
+     ],
+     [
+      43,
+      "Memantine 20mg tablets"
+     ]
+    ],
+    "exp20": 4.1,
+    "exp_new": 39.8
+   }
+  }
+ }
+}

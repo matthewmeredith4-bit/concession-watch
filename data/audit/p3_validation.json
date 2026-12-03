@@ -1,0 +1,607 @@
+{
+ "split": {
+  "train_rows": 144108,
+  "valid_rows": 89588,
+  "train_months": [
+   "2019-11-01",
+   "2022-12-01"
+  ],
+  "valid_months": [
+   "2023-01-01",
+   "2024-12-01"
+  ]
+ },
+ "baselines": {
+  "persistence (conceded this month)": {
+   "p20": 0.814,
+   "p50": 0.814,
+   "onset_p20": 0.0069,
+   "onset_p50": 0.0069,
+   "positives": 142.8333,
+   "onsets": 24.8333,
+   "months": 24,
+   "rows": 89588,
+   "base_rate": 0.0383,
+   "auc_pr": 0.677,
+   "auc_roc": 0.9093,
+   "onset_base_rate": 0.0069,
+   "onset_auc_pr": 0.0069,
+   "onset_auc_roc": 0.5
+  },
+  "any concession in last 12 months": {
+   "p20": 0.3784,
+   "p50": 0.3784,
+   "onset_p20": 0.0574,
+   "onset_p50": 0.0574,
+   "positives": 142.8333,
+   "onsets": 24.8333,
+   "months": 24,
+   "rows": 89588,
+   "base_rate": 0.0383,
+   "auc_pr": 0.345,
+   "auc_roc": 0.9226,
+   "onset_base_rate": 0.0069,
+   "onset_auc_pr": 0.0295,
+   "onset_auc_roc": 0.6996
+  },
+  "count of concessions in last 12 months": {
+   "p20": 0.8271,
+   "p50": 0.8234,
+   "onset_p20": 0.0696,
+   "onset_p50": 0.0567,
+   "positives": 142.8333,
+   "onsets": 24.8333,
+   "months": 24,
+   "rows": 89588,
+   "base_rate": 0.0383,
+   "auc_pr": 0.7174,
+   "auc_roc": 0.9438,
+   "onset_base_rate": 0.0069,
+   "onset_auc_pr": 0.0321,
+   "onset_auc_roc": 0.6997
+  }
+ },
+ "gbm": [
+  {
+   "params": {
+    "max_iter": 200,
+    "learning_rate": 0.05,
+    "max_leaf_nodes": 15,
+    "min_samples_leaf": 50,
+    "l2_regularization": 1.0
+   },
+   "p20": 0.9938,
+   "p50": 0.9708,
+   "onset_p20": 0.1646,
+   "onset_p50": 0.1283,
+   "positives": 142.8333,
+   "onsets": 24.8333,
+   "months": 24,
+   "rows": 89588,
+   "base_rate": 0.0383,
+   "auc_pr": 0.8634,
+   "auc_roc": 0.985,
+   "onset_base_rate": 0.0069,
+   "onset_auc_pr": 0.1123,
+   "onset_auc_roc": 0.9278
+  },
+  {
+   "params": {
+    "max_iter": 400,
+    "learning_rate": 0.03,
+    "max_leaf_nodes": 31,
+    "min_samples_leaf": 100,
+    "l2_regularization": 1.0
+   },
+   "p20": 0.9979,
+   "p50": 0.97,
+   "onset_p20": 0.1812,
+   "onset_p50": 0.1133,
+   "positives": 142.8333,
+   "onsets": 24.8333,
+   "months": 24,
+   "rows": 89588,
+   "base_rate": 0.0383,
+   "auc_pr": 0.8625,
+   "auc_roc": 0.9848,
+   "onset_base_rate": 0.0069,
+   "onset_auc_pr": 0.109,
+   "onset_auc_roc": 0.9268
+  },
+  {
+   "params": {
+    "max_iter": 300,
+    "learning_rate": 0.05,
+    "max_leaf_nodes": 7,
+    "min_samples_leaf": 200,
+    "l2_regularization": 5.0
+   },
+   "p20": 0.9958,
+   "p50": 0.97,
+   "onset_p20": 0.2021,
+   "onset_p50": 0.1275,
+   "positives": 142.8333,
+   "onsets": 24.8333,
+   "months": 24,
+   "rows": 89588,
+   "base_rate": 0.0383,
+   "auc_pr": 0.8645,
+   "auc_roc": 0.9854,
+   "onset_base_rate": 0.0069,
+   "onset_auc_pr": 0.1228,
+   "onset_auc_roc": 0.9295
+  }
+ ],
+ "logit": [
+  {
+   "C": 0.01,
+   "p20": 0.9458,
+   "p50": 0.9275,
+   "onset_p20": 0.1646,
+   "onset_p50": 0.1192,
+   "positives": 142.8333,
+   "onsets": 24.8333,
+   "months": 24,
+   "rows": 89588,
+   "base_rate": 0.0383,
+   "auc_pr": 0.8244,
+   "auc_roc": 0.9827,
+   "onset_base_rate": 0.0069,
+   "onset_auc_pr": 0.0862,
+   "onset_auc_roc": 0.9182
+  },
+  {
+   "C": 0.1,
+   "p20": 0.9458,
+   "p50": 0.9242,
+   "onset_p20": 0.1771,
+   "onset_p50": 0.1192,
+   "positives": 142.8333,
+   "onsets": 24.8333,
+   "months": 24,
+   "rows": 89588,
+   "base_rate": 0.0383,
+   "auc_pr": 0.8204,
+   "auc_roc": 0.9821,
+   "onset_base_rate": 0.0069,
+   "onset_auc_pr": 0.0855,
+   "onset_auc_roc": 0.9151
+  },
+  {
+   "C": 1.0,
+   "p20": 0.9458,
+   "p50": 0.92,
+   "onset_p20": 0.1687,
+   "onset_p50": 0.1192,
+   "positives": 142.8333,
+   "onsets": 24.8333,
+   "months": 24,
+   "rows": 89588,
+   "base_rate": 0.0383,
+   "auc_pr": 0.8183,
+   "auc_roc": 0.9817,
+   "onset_base_rate": 0.0069,
+   "onset_auc_pr": 0.0832,
+   "onset_auc_roc": 0.9131
+  }
+ ],
+ "chosen": {
+  "logit_C": 0.01,
+  "gbm_params": {
+   "max_iter": 300,
+   "learning_rate": 0.05,
+   "max_leaf_nodes": 7,
+   "min_samples_leaf": 200,
+   "l2_regularization": 5.0
+  }
+ },
+ "gbm_calibration_valid": {
+  "brier": 0.01076,
+  "bins": [
+   {
+    "bin": "0.00-0.01",
+    "n": 73087,
+    "mean_predicted": 0.0009,
+    "observed": 0.001
+   },
+   {
+    "bin": "0.01-0.02",
+    "n": 1770,
+    "mean_predicted": 0.0151,
+    "observed": 0.0181
+   },
+   {
+    "bin": "0.02-0.05",
+    "n": 5792,
+    "mean_predicted": 0.0338,
+    "observed": 0.0243
+   },
+   {
+    "bin": "0.05-0.10",
+    "n": 3480,
+    "mean_predicted": 0.0692,
+    "observed": 0.0382
+   },
+   {
+    "bin": "0.10-0.20",
+    "n": 1577,
+    "mean_predicted": 0.1381,
+    "observed": 0.0818
+   },
+   {
+    "bin": "0.20-0.40",
+    "n": 618,
+    "mean_predicted": 0.2763,
+    "observed": 0.2217
+   },
+   {
+    "bin": "0.40-0.60",
+    "n": 237,
+    "mean_predicted": 0.5036,
+    "observed": 0.5443
+   },
+   {
+    "bin": "0.60-0.80",
+    "n": 624,
+    "mean_predicted": 0.7247,
+    "observed": 0.7372
+   },
+   {
+    "bin": "0.80-1.00",
+    "n": 2403,
+    "mean_predicted": 0.9199,
+    "observed": 0.913
+   }
+  ]
+ },
+ "gbm_lead_time_valid": {
+  "k": 50,
+  "new_concessions": 596,
+  "flagged_month_before": 0.2567,
+  "flagged_2_months_running": 0.0638,
+  "flagged_3_months_running": 0.0419
+ },
+ "ablation": {
+  "history only": {
+   "p20": 0.9792,
+   "p50": 0.9386,
+   "onset_p20": 0.1417,
+   "onset_p50": 0.1039,
+   "positives": 142.8333,
+   "onsets": 24.8333,
+   "months": 24,
+   "rows": 89588,
+   "base_rate": 0.0383,
+   "auc_pr": 0.8322,
+   "auc_roc": 0.9794,
+   "onset_base_rate": 0.0069,
+   "onset_auc_pr": 0.0684,
+   "onset_auc_roc": 0.8977
+  },
+  "history + tariff": {
+   "p20": 0.9896,
+   "p50": 0.9675,
+   "onset_p20": 0.1854,
+   "onset_p50": 0.1242,
+   "positives": 142.8333,
+   "onsets": 24.8333,
+   "months": 24,
+   "rows": 89588,
+   "base_rate": 0.0383,
+   "auc_pr": 0.8636,
+   "auc_roc": 0.9842,
+   "onset_base_rate": 0.0069,
+   "onset_auc_pr": 0.1156,
+   "onset_auc_roc": 0.9228
+  },
+  "tariff + volume (no concession history)": {
+   "p20": 0.8479,
+   "p50": 0.7442,
+   "onset_p20": 0.0938,
+   "onset_p50": 0.07,
+   "positives": 142.8333,
+   "onsets": 24.8333,
+   "months": 24,
+   "rows": 89588,
+   "base_rate": 0.0383,
+   "auc_pr": 0.5367,
+   "auc_roc": 0.9508,
+   "onset_base_rate": 0.0069,
+   "onset_auc_pr": 0.0538,
+   "onset_auc_roc": 0.9032
+  }
+ },
+ "strict_gbm": {
+  "p20": 0.9854,
+  "p50": 0.9333,
+  "onset_p20": 0.1729,
+  "onset_p50": 0.1292,
+  "positives": 142.8333,
+  "onsets": 24.8333,
+  "months": 24,
+  "rows": 89588,
+  "base_rate": 0.0383,
+  "auc_pr": 0.757,
+  "auc_roc": 0.9729,
+  "onset_base_rate": 0.0069,
+  "onset_auc_pr": 0.1067,
+  "onset_auc_roc": 0.9229
+ },
+ "strict_persistence": {
+  "p20": 0.6044,
+  "p50": 0.6044,
+  "onset_p20": 0.1012,
+  "onset_p50": 0.0738,
+  "positives": 142.8333,
+  "onsets": 24.8333,
+  "months": 24,
+  "rows": 89588,
+  "base_rate": 0.0383,
+  "auc_pr": 0.3955,
+  "auc_roc": 0.807,
+  "onset_base_rate": 0.0069,
+  "onset_auc_pr": 0.0192,
+  "onset_auc_roc": 0.5715
+ },
+ "history_only_trained_from_2014": {
+  "train_rows": 299321,
+  "p20": 0.9813,
+  "p50": 0.9378,
+  "onset_p20": 0.1582,
+  "onset_p50": 0.1158,
+  "positives": 142.8333,
+  "onsets": 24.8333,
+  "months": 24,
+  "rows": 89588,
+  "base_rate": 0.0383,
+  "auc_pr": 0.8323,
+  "auc_roc": 0.9789,
+  "onset_base_rate": 0.0069,
+  "onset_auc_pr": 0.0723,
+  "onset_auc_roc": 0.8951
+ },
+ "gbm_next3_valid": {
+  "p20": 0.9979,
+  "p50": 0.9717,
+  "onset_p20": 0.2729,
+  "onset_p50": 0.2033,
+  "positives": 189.7083,
+  "onsets": 66.6667,
+  "months": 24,
+  "rows": 89588,
+  "base_rate": 0.0508,
+  "auc_pr": 0.7784,
+  "auc_roc": 0.9666,
+  "onset_base_rate": 0.0186,
+  "onset_auc_pr": 0.1568,
+  "onset_auc_roc": 0.913
+ },
+ "persistence_next3_valid": {
+  "p20": 0.8491,
+  "p50": 0.8491,
+  "onset_p20": 0.0186,
+  "onset_p50": 0.0186,
+  "positives": 189.7083,
+  "onsets": 66.6667,
+  "months": 24,
+  "rows": 89588,
+  "base_rate": 0.0508,
+  "auc_pr": 0.5666,
+  "auc_roc": 0.8211,
+  "onset_base_rate": 0.0186,
+  "onset_auc_pr": 0.0186,
+  "onset_auc_roc": 0.5
+ },
+ "permutation_importance": [
+  {
+   "feature": "months_since_conc",
+   "drop_auc_pr": 0.0295,
+   "drop_onset_auc_pr": 0.0396
+  },
+  {
+   "feature": "conc_t",
+   "drop_auc_pr": 0.1153,
+   "drop_onset_auc_pr": 0.0391
+  },
+  {
+   "feature": "d_next",
+   "drop_auc_pr": 0.0204,
+   "drop_onset_auc_pr": 0.0271
+  },
+  {
+   "feature": "cat_conc_share_t",
+   "drop_auc_pr": 0.0173,
+   "drop_onset_auc_pr": 0.0239
+  },
+  {
+   "feature": "generic_share_l3",
+   "drop_auc_pr": 0.0191,
+   "drop_onset_auc_pr": 0.0209
+  },
+  {
+   "feature": "log_nic_l3",
+   "drop_auc_pr": 0.0035,
+   "drop_onset_auc_pr": 0.0155
+  },
+  {
+   "feature": "log_items_l3",
+   "drop_auc_pr": 0.0052,
+   "drop_onset_auc_pr": 0.0153
+  },
+  {
+   "feature": "sib_conc_t",
+   "drop_auc_pr": 0.0031,
+   "drop_onset_auc_pr": 0.0145
+  },
+  {
+   "feature": "items_g12",
+   "drop_auc_pr": 0.0016,
+   "drop_onset_auc_pr": 0.0144
+  },
+  {
+   "feature": "dn12",
+   "drop_auc_pr": -0.0003,
+   "drop_onset_auc_pr": 0.0124
+  },
+  {
+   "feature": "dn3",
+   "drop_auc_pr": 0.001,
+   "drop_onset_auc_pr": 0.0123
+  },
+  {
+   "feature": "uplift_last",
+   "drop_auc_pr": 0.0403,
+   "drop_onset_auc_pr": 0.0113
+  },
+  {
+   "feature": "conc_cnt3",
+   "drop_auc_pr": 0.0034,
+   "drop_onset_auc_pr": 0.0111
+  },
+  {
+   "feature": "next_vs_min12",
+   "drop_auc_pr": 0.0007,
+   "drop_onset_auc_pr": 0.0103
+  },
+  {
+   "feature": "log_price",
+   "drop_auc_pr": 0.0017,
+   "drop_onset_auc_pr": 0.0071
+  },
+  {
+   "feature": "cat_C",
+   "drop_auc_pr": 0.0011,
+   "drop_onset_auc_pr": 0.004
+  },
+  {
+   "feature": "brand_ratio_l3",
+   "drop_auc_pr": 0.0015,
+   "drop_onset_auc_pr": 0.0038
+  },
+  {
+   "feature": "n_packs_vtm",
+   "drop_auc_pr": 0.0007,
+   "drop_onset_auc_pr": 0.0022
+  },
+  {
+   "feature": "mkt_conc_share_l1",
+   "drop_auc_pr": 0.0012,
+   "drop_onset_auc_pr": 0.002
+  },
+  {
+   "feature": "mkt_conc_share_t",
+   "drop_auc_pr": -0.0,
+   "drop_onset_auc_pr": 0.0018
+  },
+  {
+   "feature": "moy_cos",
+   "drop_auc_pr": 0.0009,
+   "drop_onset_auc_pr": 0.0016
+  },
+  {
+   "feature": "d1",
+   "drop_auc_pr": 0.0002,
+   "drop_onset_auc_pr": 0.0015
+  },
+  {
+   "feature": "items_g3",
+   "drop_auc_pr": 0.0001,
+   "drop_onset_auc_pr": 0.0007
+  },
+  {
+   "feature": "conc_cnt24",
+   "drop_auc_pr": -0.0001,
+   "drop_onset_auc_pr": 0.0004
+  },
+  {
+   "feature": "conc_streak",
+   "drop_auc_pr": 0.0002,
+   "drop_onset_auc_pr": 0.0003
+  },
+  {
+   "feature": "dn6",
+   "drop_auc_pr": 0.0004,
+   "drop_onset_auc_pr": 0.0003
+  },
+  {
+   "feature": "next_vs_max12",
+   "drop_auc_pr": 0.0001,
+   "drop_onset_auc_pr": 0.0003
+  },
+  {
+   "feature": "conc_cnt12",
+   "drop_auc_pr": -0.0,
+   "drop_onset_auc_pr": 0.0002
+  },
+  {
+   "feature": "conc_l1",
+   "drop_auc_pr": 0.0,
+   "drop_onset_auc_pr": 0.0
+  },
+  {
+   "feature": "conc_l2",
+   "drop_auc_pr": 0.0,
+   "drop_onset_auc_pr": 0.0
+  },
+  {
+   "feature": "conc_cnt6",
+   "drop_auc_pr": 0.0,
+   "drop_onset_auc_pr": 0.0
+  },
+  {
+   "feature": "cat_M",
+   "drop_auc_pr": 0.0,
+   "drop_onset_auc_pr": 0.0
+  },
+  {
+   "feature": "in_tariff_next",
+   "drop_auc_pr": 0.0,
+   "drop_onset_auc_pr": 0.0
+  },
+  {
+   "feature": "cat_changes_next",
+   "drop_auc_pr": 0.0,
+   "drop_onset_auc_pr": 0.0
+  },
+  {
+   "feature": "cat_A",
+   "drop_auc_pr": 0.0001,
+   "drop_onset_auc_pr": -0.0002
+  },
+  {
+   "feature": "d6",
+   "drop_auc_pr": -0.0001,
+   "drop_onset_auc_pr": -0.0003
+  },
+  {
+   "feature": "sib_conc_cnt3",
+   "drop_auc_pr": 0.0001,
+   "drop_onset_auc_pr": -0.0004
+  },
+  {
+   "feature": "d3",
+   "drop_auc_pr": 0.0003,
+   "drop_onset_auc_pr": -0.0005
+  },
+  {
+   "feature": "d12",
+   "drop_auc_pr": 0.0001,
+   "drop_onset_auc_pr": -0.0007
+  },
+  {
+   "feature": "moy_sin",
+   "drop_auc_pr": -0.0002,
+   "drop_onset_auc_pr": -0.0011
+  },
+  {
+   "feature": "paid_over_tariff_l3",
+   "drop_auc_pr": 0.0005,
+   "drop_onset_auc_pr": -0.0015
+  },
+  {
+   "feature": "log_unit_price",
+   "drop_auc_pr": 0.0021,
+   "drop_onset_auc_pr": -0.0025
+  }
+ ]
+}

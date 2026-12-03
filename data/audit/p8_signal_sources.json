@@ -1,0 +1,20 @@
+{
+ "ssp": {
+  "status": "ok",
+  "rows": 90
+ },
+ "openfda": {
+  "status": "ok",
+  "rows": 1581
+ },
+ "ema": {
+  "status": "ok",
+  "rows": 86
+ },
+ "dhsc_stats": {
+  "status": "ok",
+  "release": "/government/statistics/medicine-supply-disruption-statistics-uk-data-to-june-2026",
+  "file": "https://assets.publishing.service.gov.uk/media/6a706c64cceb23e867897823/medicine-supply-disruption-statistics-uk-data-to-june-2026.ods",
+  "months": 69
+ }
+}

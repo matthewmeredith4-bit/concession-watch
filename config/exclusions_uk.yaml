@@ -1,0 +1,26 @@
+# UK supplement to the repo-level config/exclusions.yaml (which this project may not edit).
+# Same format and matching rules. Public information only: UK spellings (INNs) and UK brand
+# names of products where a Takeda-family company is or was the originator or marketer.
+# All entries are unreviewed (review: true) until Matt checks them. Over-exclusion preferred.
+# A second, automatic rule in src/takeda.py also flags any product for which dm+d lists a
+# Takeda-family company as a supplier of any brand or generic of the same presentation.
+version: 1
+reason_code: takeda_family
+assets:
+  - {pattern: 'leuprorelin|prostap', note: 'UK INN for leuprolide; Prostap is Takeda UK', review: true}
+  - {pattern: 'pantoprazole|protium', note: 'Nycomed/Takeda originator (Protium)', review: true}
+  - {pattern: 'lansoprazole|zoton', note: 'Takeda originator molecule', review: true}
+  - {pattern: 'pioglitazone|actos|competact', note: 'Takeda originator', review: true}
+  - {pattern: 'candesartan|amias', note: 'Takeda originator (Amias is Takeda UK)', review: true}
+  - {pattern: 'mesalazine|mezavant|pentasa', note: 'Shire marketed Mezavant (and Pentasa in the US); whole molecule dropped', review: true}
+  - {pattern: 'lanthanum|fosrenol', note: 'Shire', review: true}
+  - {pattern: 'guanfacine|intuniv', note: 'Shire', review: true}
+  - {pattern: 'elvanse|equasym', note: 'Shire UK ADHD brands', review: true}
+  - {pattern: 'anagrelide|xagrid', note: 'Shire', review: true}
+  - {pattern: 'calcium acetate|phosex|adcal|calcichew', note: 'Shire / Takeda UK calcium brands', review: true}
+  - {pattern: 'ciclesonide|alvesco|roflumilast|daxas', note: 'Nycomed/Takeda originator', review: true}
+  - {pattern: 'vipidia|vipdomet|edarbi|adenuric|rienso|instanyl|matrifen|revestive|resolor', note: 'UK brand names of Takeda-family assets', review: true}
+  # added after the Phase 4 independent check (16 Nov 2026)
+  - {pattern: 'methylphenidate', note: 'Shire marketed Equasym XL; the supplier rule caught only some packs, so the whole molecule is dropped', review: true}
+  - {pattern: 'calcium carbonate|colecalciferol \+ calcium', note: 'Calcichew / Calcichew-D3 / Adcal presentations (Takeda UK / Shire)', review: true}
+  - {pattern: 'natpar', note: 'UK spelling of Natpara (Shire)', review: true}

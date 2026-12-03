@@ -1,0 +1,423 @@
+{
+ "commit_before_scoring": "944854aa001b480d1f5bcd35622ce5503a144079",
+ "fit_rows": 231898,
+ "holdout_rows": 77305,
+ "holdout_months": [
+  "2025-01-01",
+  "2026-10-01"
+ ],
+ "kept_groups": [
+  "gap"
+ ],
+ "n_features": 47,
+ "upgraded": {
+  "p20": 0.9886,
+  "p50": 0.96,
+  "onset_p20": 0.1795,
+  "onset_p50": 0.1318,
+  "positives": 151.6364,
+  "onsets": 35.0909,
+  "months": 22,
+  "rows": 77305,
+  "base_rate": 0.0432,
+  "auc_pr": 0.8257,
+  "auc_roc": 0.9735,
+  "onset_base_rate": 0.0104,
+  "onset_auc_pr": 0.1014,
+  "onset_auc_roc": 0.8975
+ },
+ "base_refit": {
+  "p20": 0.9886,
+  "p50": 0.9591,
+  "onset_p20": 0.1636,
+  "onset_p50": 0.1227,
+  "positives": 151.6364,
+  "onsets": 35.0909,
+  "months": 22,
+  "rows": 77305,
+  "base_rate": 0.0432,
+  "auc_pr": 0.8224,
+  "auc_roc": 0.9732,
+  "onset_base_rate": 0.0104,
+  "onset_auc_pr": 0.0973,
+  "onset_auc_roc": 0.8965
+ },
+ "paired_month_bootstrap_onset_auc_pr": {
+  "resamples": 500,
+  "share_positive": 0.89,
+  "p05": -0.0012,
+  "p50": 0.0043,
+  "p95": 0.0084
+ },
+ "baselines": {
+  "persistence (conceded this month)": {
+   "p20": 0.785,
+   "p50": 0.785,
+   "onset_p20": 0.0106,
+   "onset_p50": 0.0106,
+   "positives": 151.6364,
+   "onsets": 35.0909,
+   "months": 22,
+   "rows": 77305,
+   "base_rate": 0.0432,
+   "auc_pr": 0.6199,
+   "auc_roc": 0.8798,
+   "onset_base_rate": 0.0104,
+   "onset_auc_pr": 0.0104,
+   "onset_auc_roc": 0.5
+  },
+  "any concession in last 12 months": {
+   "p20": 0.3461,
+   "p50": 0.3461,
+   "onset_p20": 0.0531,
+   "onset_p50": 0.0531,
+   "positives": 151.6364,
+   "onsets": 35.0909,
+   "months": 22,
+   "rows": 77305,
+   "base_rate": 0.0432,
+   "auc_pr": 0.3054,
+   "auc_roc": 0.8858,
+   "onset_base_rate": 0.0104,
+   "onset_auc_pr": 0.0232,
+   "onset_auc_roc": 0.6253
+  },
+  "count of concessions in last 12 months": {
+   "p20": 0.8039,
+   "p50": 0.7807,
+   "onset_p20": 0.0769,
+   "onset_p50": 0.058,
+   "positives": 151.6364,
+   "onsets": 35.0909,
+   "months": 22,
+   "rows": 77305,
+   "base_rate": 0.0432,
+   "auc_pr": 0.6486,
+   "auc_roc": 0.9085,
+   "onset_base_rate": 0.0104,
+   "onset_auc_pr": 0.025,
+   "onset_auc_roc": 0.6257
+  }
+ },
+ "upgraded_calibration": {
+  "brier": 0.01375,
+  "bins": [
+   {
+    "bin": "0.00-0.01",
+    "n": 58529,
+    "mean_predicted": 0.0011,
+    "observed": 0.0017
+   },
+   {
+    "bin": "0.01-0.02",
+    "n": 5062,
+    "mean_predicted": 0.0147,
+    "observed": 0.0239
+   },
+   {
+    "bin": "0.02-0.05",
+    "n": 7257,
+    "mean_predicted": 0.0312,
+    "observed": 0.0378
+   },
+   {
+    "bin": "0.05-0.10",
+    "n": 2324,
+    "mean_predicted": 0.0695,
+    "observed": 0.0676
+   },
+   {
+    "bin": "0.10-0.20",
+    "n": 946,
+    "mean_predicted": 0.1342,
+    "observed": 0.1173
+   },
+   {
+    "bin": "0.20-0.40",
+    "n": 292,
+    "mean_predicted": 0.2705,
+    "observed": 0.2192
+   },
+   {
+    "bin": "0.40-0.60",
+    "n": 200,
+    "mean_predicted": 0.5182,
+    "observed": 0.59
+   },
+   {
+    "bin": "0.60-0.80",
+    "n": 746,
+    "mean_predicted": 0.7152,
+    "observed": 0.7534
+   },
+   {
+    "bin": "0.80-1.00",
+    "n": 1949,
+    "mean_predicted": 0.9249,
+    "observed": 0.9395
+   }
+  ]
+ },
+ "upgraded_lead_time": {
+  "k": 50,
+  "new_concessions": 772,
+  "flagged_month_before": 0.1878,
+  "flagged_2_months_running": 0.0415,
+  "flagged_3_months_running": 0.0168
+ },
+ "base_lead_time_refit": {
+  "k": 50,
+  "new_concessions": 772,
+  "flagged_month_before": 0.1749,
+  "flagged_2_months_running": 0.0337,
+  "flagged_3_months_running": 0.0155
+ },
+ "by_year": {
+  "2025": {
+   "upgraded": {
+    "p20": 0.9875,
+    "p50": 0.9367,
+    "onset_p20": 0.1708,
+    "onset_p50": 0.1033,
+    "positives": 98.9167,
+    "onsets": 23.5833,
+    "months": 12,
+    "rows": 42932,
+    "base_rate": 0.0276,
+    "auc_pr": 0.8005,
+    "auc_roc": 0.9734,
+    "onset_base_rate": 0.0068,
+    "onset_auc_pr": 0.0975,
+    "onset_auc_roc": 0.8982
+   },
+   "base": {
+    "p20": 0.9875,
+    "p50": 0.9367,
+    "onset_p20": 0.1458,
+    "onset_p50": 0.1033,
+    "positives": 98.9167,
+    "onsets": 23.5833,
+    "months": 12,
+    "rows": 42932,
+    "base_rate": 0.0276,
+    "auc_pr": 0.7939,
+    "auc_roc": 0.9731,
+    "onset_base_rate": 0.0068,
+    "onset_auc_pr": 0.0923,
+    "onset_auc_roc": 0.8974
+   }
+  },
+  "2026": {
+   "upgraded": {
+    "p20": 0.99,
+    "p50": 0.988,
+    "onset_p20": 0.19,
+    "onset_p50": 0.166,
+    "positives": 214.9,
+    "onsets": 48.9,
+    "months": 10,
+    "rows": 34373,
+    "base_rate": 0.0625,
+    "auc_pr": 0.8513,
+    "auc_roc": 0.9734,
+    "onset_base_rate": 0.0151,
+    "onset_auc_pr": 0.1202,
+    "onset_auc_roc": 0.897
+   },
+   "base": {
+    "p20": 0.99,
+    "p50": 0.986,
+    "onset_p20": 0.185,
+    "onset_p50": 0.146,
+    "positives": 214.9,
+    "onsets": 48.9,
+    "months": 10,
+    "rows": 34373,
+    "base_rate": 0.0625,
+    "auc_pr": 0.8465,
+    "auc_roc": 0.9727,
+    "onset_base_rate": 0.0151,
+    "onset_auc_pr": 0.1132,
+    "onset_auc_roc": 0.8945
+   }
+  }
+ },
+ "monthly_new_only": [
+  {
+   "target": "2025-01",
+   "new": 37,
+   "hits20_base": 7,
+   "hits20_upgraded": 4,
+   "hits50_base": 8,
+   "hits50_upgraded": 7
+  },
+  {
+   "target": "2025-02",
+   "new": 24,
+   "hits20_base": 2,
+   "hits20_upgraded": 4,
+   "hits50_base": 7,
+   "hits50_upgraded": 7
+  },
+  {
+   "target": "2025-03",
+   "new": 16,
+   "hits20_base": 1,
+   "hits20_upgraded": 2,
+   "hits50_base": 4,
+   "hits50_upgraded": 5
+  },
+  {
+   "target": "2025-04",
+   "new": 36,
+   "hits20_base": 4,
+   "hits20_upgraded": 5,
+   "hits50_base": 7,
+   "hits50_upgraded": 7
+  },
+  {
+   "target": "2025-05",
+   "new": 21,
+   "hits20_base": 1,
+   "hits20_upgraded": 2,
+   "hits50_base": 2,
+   "hits50_upgraded": 2
+  },
+  {
+   "target": "2025-06",
+   "new": 15,
+   "hits20_base": 3,
+   "hits20_upgraded": 4,
+   "hits50_base": 4,
+   "hits50_upgraded": 5
+  },
+  {
+   "target": "2025-07",
+   "new": 17,
+   "hits20_base": 3,
+   "hits20_upgraded": 4,
+   "hits50_base": 6,
+   "hits50_upgraded": 5
+  },
+  {
+   "target": "2025-08",
+   "new": 25,
+   "hits20_base": 3,
+   "hits20_upgraded": 3,
+   "hits50_base": 5,
+   "hits50_upgraded": 5
+  },
+  {
+   "target": "2025-09",
+   "new": 18,
+   "hits20_base": 1,
+   "hits20_upgraded": 2,
+   "hits50_base": 2,
+   "hits50_upgraded": 2
+  },
+  {
+   "target": "2025-10",
+   "new": 42,
+   "hits20_base": 2,
+   "hits20_upgraded": 5,
+   "hits50_base": 8,
+   "hits50_upgraded": 8
+  },
+  {
+   "target": "2025-11",
+   "new": 12,
+   "hits20_base": 4,
+   "hits20_upgraded": 4,
+   "hits50_base": 5,
+   "hits50_upgraded": 5
+  },
+  {
+   "target": "2025-12",
+   "new": 20,
+   "hits20_base": 4,
+   "hits20_upgraded": 2,
+   "hits50_base": 4,
+   "hits50_upgraded": 4
+  },
+  {
+   "target": "2026-01",
+   "new": 66,
+   "hits20_base": 4,
+   "hits20_upgraded": 4,
+   "hits50_base": 8,
+   "hits50_upgraded": 9
+  },
+  {
+   "target": "2026-02",
+   "new": 48,
+   "hits20_base": 2,
+   "hits20_upgraded": 3,
+   "hits50_base": 7,
+   "hits50_upgraded": 11
+  },
+  {
+   "target": "2026-03",
+   "new": 47,
+   "hits20_base": 5,
+   "hits20_upgraded": 6,
+   "hits50_base": 8,
+   "hits50_upgraded": 8
+  },
+  {
+   "target": "2026-04",
+   "new": 53,
+   "hits20_base": 5,
+   "hits20_upgraded": 6,
+   "hits50_base": 13,
+   "hits50_upgraded": 11
+  },
+  {
+   "target": "2026-05",
+   "new": 33,
+   "hits20_base": 2,
+   "hits20_upgraded": 1,
+   "hits50_base": 3,
+   "hits50_upgraded": 3
+  },
+  {
+   "target": "2026-06",
+   "new": 37,
+   "hits20_base": 1,
+   "hits20_upgraded": 1,
+   "hits50_base": 5,
+   "hits50_upgraded": 6
+  },
+  {
+   "target": "2026-07",
+   "new": 41,
+   "hits20_base": 5,
+   "hits20_upgraded": 4,
+   "hits50_base": 8,
+   "hits50_upgraded": 10
+  },
+  {
+   "target": "2026-08",
+   "new": 33,
+   "hits20_base": 1,
+   "hits20_upgraded": 1,
+   "hits50_base": 2,
+   "hits50_upgraded": 3
+  },
+  {
+   "target": "2026-09",
+   "new": 58,
+   "hits20_base": 6,
+   "hits20_upgraded": 5,
+   "hits50_base": 8,
+   "hits50_upgraded": 12
+  },
+  {
+   "target": "2026-10",
+   "new": 73,
+   "hits20_base": 6,
+   "hits20_upgraded": 7,
+   "hits50_base": 11,
+   "hits50_upgraded": 10
+  }
+ ]
+}

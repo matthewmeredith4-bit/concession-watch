@@ -1,0 +1,182 @@
+{
+ "rows_all": 309203,
+ "rows_not_on_concession": 299886,
+ "months": [
+  "2019-10-01",
+  "2026-09-01"
+ ],
+ "base_rate_new_pct": 0.66,
+ "rollover_share_pct": 79.0,
+ "stay_on_rate_pct": 80.7,
+ "by_next_month_tariff_change": [
+  {
+   "tariff_change": "1 cut of 20% or more",
+   "pack_months": 2532,
+   "new_concessions": 220,
+   "rate_pct": 8.69
+  },
+  {
+   "tariff_change": "2 cut of 5% to 20%",
+   "pack_months": 7752,
+   "new_concessions": 357,
+   "rate_pct": 4.61
+  },
+  {
+   "tariff_change": "3 within 5%",
+   "pack_months": 281525,
+   "new_concessions": 1325,
+   "rate_pct": 0.47
+  },
+  {
+   "tariff_change": "4 rise of 5% to 20%",
+   "pack_months": 5844,
+   "new_concessions": 72,
+   "rate_pct": 1.23
+  },
+  {
+   "tariff_change": "5 rise of 20% or more",
+   "pack_months": 1241,
+   "new_concessions": 20,
+   "rate_pct": 1.61
+  }
+ ],
+ "by_months_since_last_concession": [
+  {
+   "last_concession": "1 last month",
+   "pack_months": 1704,
+   "new_concessions": 224,
+   "rate_pct": 13.15
+  },
+  {
+   "last_concession": "2 2-3 months ago",
+   "pack_months": 2840,
+   "new_concessions": 169,
+   "rate_pct": 5.95
+  },
+  {
+   "last_concession": "3 4-12 months ago",
+   "pack_months": 9889,
+   "new_concessions": 281,
+   "rate_pct": 2.84
+  },
+  {
+   "last_concession": "4 over a year ago",
+   "pack_months": 8853,
+   "new_concessions": 230,
+   "rate_pct": 2.6
+  },
+  {
+   "last_concession": "5 never (since 2014)",
+   "pack_months": 276600,
+   "new_concessions": 1090,
+   "rate_pct": 0.39
+  }
+ ],
+ "by_category": [
+  {
+   "category": "A",
+   "pack_months": 47570,
+   "new_concessions": 330,
+   "rate_pct": 0.69
+  },
+  {
+   "category": "C",
+   "pack_months": 207918,
+   "new_concessions": 174,
+   "rate_pct": 0.08
+  },
+  {
+   "category": "H",
+   "pack_months": 77,
+   "new_concessions": 1,
+   "rate_pct": 1.3
+  },
+  {
+   "category": "M",
+   "pack_months": 44321,
+   "new_concessions": 1489,
+   "rate_pct": 3.36
+  }
+ ],
+ "by_generic_price_as_share_of_brand": [
+  {
+   "generic_share_of_brand_price": "1 under 1%",
+   "pack_months": 3785,
+   "new_concessions": 14,
+   "rate_pct": 0.37
+  },
+  {
+   "generic_share_of_brand_price": "2 1% to 7% (WaveData band)",
+   "pack_months": 8960,
+   "new_concessions": 240,
+   "rate_pct": 2.68
+  },
+  {
+   "generic_share_of_brand_price": "3 7% to 20%",
+   "pack_months": 7799,
+   "new_concessions": 236,
+   "rate_pct": 3.03
+  },
+  {
+   "generic_share_of_brand_price": "4 20% to 50%",
+   "pack_months": 9624,
+   "new_concessions": 268,
+   "rate_pct": 2.78
+  },
+  {
+   "generic_share_of_brand_price": "5 over 50%",
+   "pack_months": 181757,
+   "new_concessions": 594,
+   "rate_pct": 0.33
+  }
+ ],
+ "brand_ratio_coverage_pct": 70.7,
+ "concentration": {
+  "packs_ever_conceded": 908,
+  "packs_in_panel": 4387,
+  "concession_months": 9317,
+  "share_from_top_100_packs_pct": 31.4
+ },
+ "concessions_by_year": [
+  {
+   "year": 2019,
+   "concession_months": 155,
+   "per_month": 52.0
+  },
+  {
+   "year": 2020,
+   "concession_months": 638,
+   "per_month": 53.0
+  },
+  {
+   "year": 2021,
+   "concession_months": 532,
+   "per_month": 44.0
+  },
+  {
+   "year": 2022,
+   "concession_months": 1472,
+   "per_month": 123.0
+  },
+  {
+   "year": 2023,
+   "concession_months": 1743,
+   "per_month": 145.0
+  },
+  {
+   "year": 2024,
+   "concession_months": 1681,
+   "per_month": 140.0
+  },
+  {
+   "year": 2025,
+   "concession_months": 1187,
+   "per_month": 99.0
+  },
+  {
+   "year": 2026,
+   "concession_months": 1909,
+   "per_month": 212.0
+  }
+ ]
+}

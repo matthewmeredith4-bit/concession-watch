@@ -1,0 +1,244 @@
+{
+ "volume_to": "2026-08-01",
+ "concession_rows": 11437,
+ "rows_costed": 11257,
+ "rows_not_costed": {
+  "no_reference_price": 132,
+  "no_volume": 48
+ },
+ "takeda_family_concession_rows_excluded": 321,
+ "by_year": [
+  {
+   "year": 2014,
+   "method_a_gbp": 16149753,
+   "method_b_gbp_real_tariff_months": 0,
+   "method_a_gbp_real_tariff_months": 0,
+   "share_rows_real_tariff": 0.0,
+   "presentation_months": 109,
+   "months": 11
+  },
+  {
+   "year": 2015,
+   "method_a_gbp": 51141491,
+   "method_b_gbp_real_tariff_months": 17919790,
+   "method_a_gbp_real_tariff_months": 17898763,
+   "share_rows_real_tariff": 0.348,
+   "presentation_months": 178,
+   "months": 12
+  },
+  {
+   "year": 2016,
+   "method_a_gbp": 49070777,
+   "method_b_gbp_real_tariff_months": 0,
+   "method_a_gbp_real_tariff_months": 0,
+   "share_rows_real_tariff": 0.0,
+   "presentation_months": 231,
+   "months": 12
+  },
+  {
+   "year": 2017,
+   "method_a_gbp": 212130754,
+   "method_b_gbp_real_tariff_months": 0,
+   "method_a_gbp_real_tariff_months": 0,
+   "share_rows_real_tariff": 0.0,
+   "presentation_months": 536,
+   "months": 12
+  },
+  {
+   "year": 2018,
+   "method_a_gbp": 136842289,
+   "method_b_gbp_real_tariff_months": 0,
+   "method_a_gbp_real_tariff_months": 0,
+   "share_rows_real_tariff": 0.0,
+   "presentation_months": 657,
+   "months": 12
+  },
+  {
+   "year": 2019,
+   "method_a_gbp": 126113765,
+   "method_b_gbp_real_tariff_months": 22358771,
+   "method_a_gbp_real_tariff_months": 19905677,
+   "share_rows_real_tariff": 0.229,
+   "presentation_months": 676,
+   "months": 12
+  },
+  {
+   "year": 2020,
+   "method_a_gbp": 164255429,
+   "method_b_gbp_real_tariff_months": 170769452,
+   "method_a_gbp_real_tariff_months": 164255429,
+   "share_rows_real_tariff": 1.0,
+   "presentation_months": 624,
+   "months": 12
+  },
+  {
+   "year": 2021,
+   "method_a_gbp": 48719770,
+   "method_b_gbp_real_tariff_months": 50155773,
+   "method_a_gbp_real_tariff_months": 48719770,
+   "share_rows_real_tariff": 1.0,
+   "presentation_months": 513,
+   "months": 12
+  },
+  {
+   "year": 2022,
+   "method_a_gbp": 261689119,
+   "method_b_gbp_real_tariff_months": 265035457,
+   "method_a_gbp_real_tariff_months": 261689119,
+   "share_rows_real_tariff": 1.0,
+   "presentation_months": 1395,
+   "months": 12
+  },
+  {
+   "year": 2023,
+   "method_a_gbp": 262766845,
+   "method_b_gbp_real_tariff_months": 271470914,
+   "method_a_gbp_real_tariff_months": 262766845,
+   "share_rows_real_tariff": 1.0,
+   "presentation_months": 1655,
+   "months": 12
+  },
+  {
+   "year": 2024,
+   "method_a_gbp": 181811678,
+   "method_b_gbp_real_tariff_months": 206535517,
+   "method_a_gbp_real_tariff_months": 181811678,
+   "share_rows_real_tariff": 1.0,
+   "presentation_months": 1628,
+   "months": 12
+  },
+  {
+   "year": 2025,
+   "method_a_gbp": 116452798,
+   "method_b_gbp_real_tariff_months": 121945436,
+   "method_a_gbp_real_tariff_months": 116452798,
+   "share_rows_real_tariff": 1.0,
+   "presentation_months": 1133,
+   "months": 12
+  },
+  {
+   "year": 2026,
+   "method_a_gbp": 217957707,
+   "method_b_gbp_real_tariff_months": 221527722,
+   "method_a_gbp_real_tariff_months": 217957707,
+   "share_rows_real_tariff": 1.0,
+   "presentation_months": 1574,
+   "months": 8
+  }
+ ],
+ "by_financial_year_method_a": [
+  {
+   "fy": "2013/14",
+   "gbp": 653208,
+   "months": 2
+  },
+  {
+   "fy": "2014/15",
+   "gbp": 28682795,
+   "months": 12
+  },
+  {
+   "fy": "2015/16",
+   "gbp": 55231737,
+   "months": 12
+  },
+  {
+   "fy": "2016/17",
+   "gbp": 48785101,
+   "months": 12
+  },
+  {
+   "fy": "2017/18",
+   "gbp": 210512952,
+   "months": 12
+  },
+  {
+   "fy": "2018/19",
+   "gbp": 179391580,
+   "months": 12
+  },
+  {
+   "fy": "2019/20",
+   "gbp": 102934500,
+   "months": 12
+  },
+  {
+   "fy": "2020/21",
+   "gbp": 144689561,
+   "months": 12
+  },
+  {
+   "fy": "2021/22",
+   "gbp": 55209946,
+   "months": 12
+  },
+  {
+   "fy": "2022/23",
+   "gbp": 333914294,
+   "months": 12
+  },
+  {
+   "fy": "2023/24",
+   "gbp": 215895957,
+   "months": 12
+  },
+  {
+   "fy": "2024/25",
+   "gbp": 154206119,
+   "months": 12
+  },
+  {
+   "fy": "2025/26",
+   "gbp": 156195248,
+   "months": 12
+  },
+  {
+   "fy": "2026/27",
+   "gbp": 158799175,
+   "months": 5
+  }
+ ],
+ "top10_last_12_months_method_a": [
+  {
+   "name": "Aspirin 75mg dispersible tablets",
+   "gbp": 17860640
+  },
+  {
+   "name": "Bisoprolol 1.25mg tablets",
+   "gbp": 11402120
+  },
+  {
+   "name": "Sumatriptan 50mg tablets",
+   "gbp": 9899063
+  },
+  {
+   "name": "Ramipril 1.25mg capsules",
+   "gbp": 9815849
+  },
+  {
+   "name": "Indapamide 2.5mg tablets",
+   "gbp": 9451307
+  },
+  {
+   "name": "Ezetimibe 10mg tablets",
+   "gbp": 8474347
+  },
+  {
+   "name": "Apixaban 5mg tablets",
+   "gbp": 8467531
+  },
+  {
+   "name": "Ramipril 10mg capsules",
+   "gbp": 7202935
+  },
+  {
+   "name": "Co-codamol 30mg/500mg tablets",
+   "gbp": 7196498
+  },
+  {
+   "name": "Fexofenadine 180mg tablets",
+   "gbp": 6263096
+  }
+ ],
+ "fy_2019_20_real_tariff_months_only_gbp": 54648722
+}

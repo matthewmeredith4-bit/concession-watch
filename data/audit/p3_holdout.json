@@ -1,0 +1,653 @@
+{
+ "commit_before_scoring": "ab527df9684f29f06f19b67a117954716b766c7f",
+ "fit_rows": 233696,
+ "holdout_rows": 77908,
+ "holdout_months": [
+  "2025-01-01",
+  "2026-10-01"
+ ],
+ "chosen": {
+  "logit_C": 0.01,
+  "gbm_params": {
+   "max_iter": 300,
+   "learning_rate": 0.05,
+   "max_leaf_nodes": 7,
+   "min_samples_leaf": 200,
+   "l2_regularization": 5.0
+  }
+ },
+ "baselines": {
+  "persistence (conceded this month)": {
+   "p20": 0.7849,
+   "p50": 0.7849,
+   "onset_p20": 0.0105,
+   "onset_p50": 0.0105,
+   "positives": 151.7273,
+   "onsets": 35.0909,
+   "months": 22,
+   "rows": 77908,
+   "base_rate": 0.0428,
+   "auc_pr": 0.6198,
+   "auc_roc": 0.8799,
+   "onset_base_rate": 0.0103,
+   "onset_auc_pr": 0.0103,
+   "onset_auc_roc": 0.5
+  },
+  "any concession in last 12 months": {
+   "p20": 0.3459,
+   "p50": 0.3459,
+   "onset_p20": 0.053,
+   "onset_p50": 0.053,
+   "positives": 151.7273,
+   "onsets": 35.0909,
+   "months": 22,
+   "rows": 77908,
+   "base_rate": 0.0428,
+   "auc_pr": 0.305,
+   "auc_roc": 0.8861,
+   "onset_base_rate": 0.0103,
+   "onset_auc_pr": 0.0231,
+   "onset_auc_roc": 0.6254
+  },
+  "count of concessions in last 12 months": {
+   "p20": 0.8039,
+   "p50": 0.78,
+   "onset_p20": 0.0769,
+   "onset_p50": 0.0577,
+   "positives": 151.7273,
+   "onsets": 35.0909,
+   "months": 22,
+   "rows": 77908,
+   "base_rate": 0.0428,
+   "auc_pr": 0.6485,
+   "auc_roc": 0.9086,
+   "onset_base_rate": 0.0103,
+   "onset_auc_pr": 0.0249,
+   "onset_auc_roc": 0.6258
+  }
+ },
+ "gbm": {
+  "p20": 0.9909,
+  "p50": 0.9564,
+  "onset_p20": 0.1727,
+  "onset_p50": 0.1182,
+  "positives": 151.7273,
+  "onsets": 35.0909,
+  "months": 22,
+  "rows": 77908,
+  "base_rate": 0.0428,
+  "auc_pr": 0.823,
+  "auc_roc": 0.9733,
+  "onset_base_rate": 0.0103,
+  "onset_auc_pr": 0.098,
+  "onset_auc_roc": 0.8969
+ },
+ "gbm_calibration": {
+  "brier": 0.01396,
+  "bins": [
+   {
+    "bin": "0.00-0.01",
+    "n": 58918,
+    "mean_predicted": 0.0011,
+    "observed": 0.0016
+   },
+   {
+    "bin": "0.01-0.02",
+    "n": 5727,
+    "mean_predicted": 0.0149,
+    "observed": 0.0253
+   },
+   {
+    "bin": "0.02-0.05",
+    "n": 6723,
+    "mean_predicted": 0.0307,
+    "observed": 0.0361
+   },
+   {
+    "bin": "0.05-0.10",
+    "n": 2279,
+    "mean_predicted": 0.0681,
+    "observed": 0.0693
+   },
+   {
+    "bin": "0.10-0.20",
+    "n": 977,
+    "mean_predicted": 0.1369,
+    "observed": 0.1044
+   },
+   {
+    "bin": "0.20-0.40",
+    "n": 332,
+    "mean_predicted": 0.2742,
+    "observed": 0.253
+   },
+   {
+    "bin": "0.40-0.60",
+    "n": 278,
+    "mean_predicted": 0.5075,
+    "observed": 0.4856
+   },
+   {
+    "bin": "0.60-0.80",
+    "n": 741,
+    "mean_predicted": 0.7238,
+    "observed": 0.7598
+   },
+   {
+    "bin": "0.80-1.00",
+    "n": 1933,
+    "mean_predicted": 0.9213,
+    "observed": 0.9374
+   }
+  ]
+ },
+ "gbm_lead_time": {
+  "k": 50,
+  "new_concessions": 772,
+  "flagged_month_before": 0.1684,
+  "flagged_2_months_running": 0.0324,
+  "flagged_3_months_running": 0.013
+ },
+ "logit": {
+  "p20": 0.9523,
+  "p50": 0.9018,
+  "onset_p20": 0.1659,
+  "onset_p50": 0.1182,
+  "positives": 151.7273,
+  "onsets": 35.0909,
+  "months": 22,
+  "rows": 77908,
+  "base_rate": 0.0428,
+  "auc_pr": 0.7944,
+  "auc_roc": 0.9734,
+  "onset_base_rate": 0.0103,
+  "onset_auc_pr": 0.0906,
+  "onset_auc_roc": 0.9004
+ },
+ "by_year": {
+  "2025": {
+   "gbm": {
+    "p20": 0.9875,
+    "p50": 0.9333,
+    "onset_p20": 0.1625,
+    "onset_p50": 0.095,
+    "positives": 99.0833,
+    "onsets": 23.5833,
+    "months": 12,
+    "rows": 43275,
+    "base_rate": 0.0275,
+    "auc_pr": 0.7943,
+    "auc_roc": 0.9733,
+    "onset_base_rate": 0.0067,
+    "onset_auc_pr": 0.096,
+    "onset_auc_roc": 0.8981
+   },
+   "persistence": {
+    "p20": 0.7531,
+    "p50": 0.7531,
+    "onset_p20": 0.0067,
+    "onset_p50": 0.0067,
+    "positives": 99.0833,
+    "onsets": 23.5833,
+    "months": 12,
+    "rows": 43275,
+    "base_rate": 0.0275,
+    "auc_pr": 0.5752,
+    "auc_roc": 0.8773,
+    "onset_base_rate": 0.0067,
+    "onset_auc_pr": 0.0067,
+    "onset_auc_roc": 0.5
+   }
+  },
+  "2026": {
+   "gbm": {
+    "p20": 0.995,
+    "p50": 0.984,
+    "onset_p20": 0.185,
+    "onset_p50": 0.146,
+    "positives": 214.9,
+    "onsets": 48.9,
+    "months": 10,
+    "rows": 34633,
+    "base_rate": 0.0621,
+    "auc_pr": 0.8465,
+    "auc_roc": 0.9726,
+    "onset_base_rate": 0.015,
+    "onset_auc_pr": 0.1123,
+    "onset_auc_roc": 0.8942
+   },
+   "persistence": {
+    "p20": 0.8231,
+    "p50": 0.8231,
+    "onset_p20": 0.015,
+    "onset_p50": 0.015,
+    "positives": 214.9,
+    "onsets": 48.9,
+    "months": 10,
+    "rows": 34633,
+    "base_rate": 0.0621,
+    "auc_pr": 0.6489,
+    "auc_roc": 0.8807,
+    "onset_base_rate": 0.015,
+    "onset_auc_pr": 0.015,
+    "onset_auc_roc": 0.5
+   }
+  }
+ },
+ "gbm_next3": {
+  "p20": 0.995,
+  "p50": 0.971,
+  "onset_p20": 0.2525,
+  "onset_p50": 0.204,
+  "positives": 207.15,
+  "onsets": 92.65,
+  "months": 20,
+  "rows": 71035,
+  "base_rate": 0.0583,
+  "auc_pr": 0.706,
+  "auc_roc": 0.9437,
+  "onset_base_rate": 0.0271,
+  "onset_auc_pr": 0.1476,
+  "onset_auc_roc": 0.8811
+ },
+ "persistence_next3": {
+  "p20": 0.8249,
+  "p50": 0.8249,
+  "onset_p20": 0.0275,
+  "onset_p50": 0.0275,
+  "positives": 207.15,
+  "onsets": 92.65,
+  "months": 20,
+  "rows": 71035,
+  "base_rate": 0.0583,
+  "auc_pr": 0.4882,
+  "auc_roc": 0.773,
+  "onset_base_rate": 0.0271,
+  "onset_auc_pr": 0.0271,
+  "onset_auc_roc": 0.5
+ },
+ "missed_new_concessions_lowest_scores": [
+  {
+   "month": "2025-10-01",
+   "target_month": "2025-11-01",
+   "name": "Phenelzine 15mg tablets",
+   "category": "C",
+   "conc_t": 0,
+   "y_next1": 1,
+   "d_next": 0.0,
+   "conc_cnt12": 0,
+   "score": 0.00020001590283373304
+  },
+  {
+   "month": "2025-01-01",
+   "target_month": "2025-02-01",
+   "name": "Lidocaine 2% cream",
+   "category": "C",
+   "conc_t": 0,
+   "y_next1": 1,
+   "d_next": 0.0,
+   "conc_cnt12": 0,
+   "score": 0.0002408178694033769
+  },
+  {
+   "month": "2025-07-01",
+   "target_month": "2025-08-01",
+   "name": "Conjugated oestrogens 300microgram / Medroxyprogesterone 1.5mg modified-release tablets",
+   "category": "C",
+   "conc_t": 0,
+   "y_next1": 1,
+   "d_next": 0.0,
+   "conc_cnt12": 0,
+   "score": 0.0002821105133678621
+  },
+  {
+   "month": "2025-02-01",
+   "target_month": "2025-03-01",
+   "name": "Ivermectin 10mg/g cream",
+   "category": "C",
+   "conc_t": 0,
+   "y_next1": 1,
+   "d_next": 0.0,
+   "conc_cnt12": 0,
+   "score": 0.0003834304128721345
+  },
+  {
+   "month": "2026-05-01",
+   "target_month": "2026-06-01",
+   "name": "Flucloxacillin 1g powder for solution for injection vials",
+   "category": "C",
+   "conc_t": 0,
+   "y_next1": 1,
+   "d_next": 0.0,
+   "conc_cnt12": 0,
+   "score": 0.0003915303647638236
+  },
+  {
+   "month": "2026-05-01",
+   "target_month": "2026-06-01",
+   "name": "Flucloxacillin 500mg powder for solution for injection vials",
+   "category": "C",
+   "conc_t": 0,
+   "y_next1": 1,
+   "d_next": 0.0,
+   "conc_cnt12": 0,
+   "score": 0.00045487059715967236
+  },
+  {
+   "month": "2025-01-01",
+   "target_month": "2025-02-01",
+   "name": "Colestyramine 4g oral powder sachets",
+   "category": "C",
+   "conc_t": 0,
+   "y_next1": 1,
+   "d_next": 0.0,
+   "conc_cnt12": 0,
+   "score": 0.0004995763548703503
+  },
+  {
+   "month": "2026-04-01",
+   "target_month": "2026-05-01",
+   "name": "Sennosides 7.5mg/5ml oral solution sugar free",
+   "category": "C",
+   "conc_t": 0,
+   "y_next1": 1,
+   "d_next": 0.0,
+   "conc_cnt12": 0,
+   "score": 0.0005424444854883575
+  },
+  {
+   "month": "2026-05-01",
+   "target_month": "2026-06-01",
+   "name": "Vitamins A and D capsules BPC 1973",
+   "category": "C",
+   "conc_t": 0,
+   "y_next1": 1,
+   "d_next": 0.0,
+   "conc_cnt12": 0,
+   "score": 0.0006347814073857128
+  },
+  {
+   "month": "2026-02-01",
+   "target_month": "2026-03-01",
+   "name": "Alfentanil 1mg/2ml solution for injection ampoules",
+   "category": "C",
+   "conc_t": 0,
+   "y_next1": 1,
+   "d_next": 0.0,
+   "conc_cnt12": 0,
+   "score": 0.0006816734173796642
+  },
+  {
+   "month": "2025-09-01",
+   "target_month": "2025-10-01",
+   "name": "Atomoxetine 4mg/ml oral solution sugar free",
+   "category": "C",
+   "conc_t": 0,
+   "y_next1": 1,
+   "d_next": 0.0,
+   "conc_cnt12": 0,
+   "score": 0.0006832919210149143
+  },
+  {
+   "month": "2025-09-01",
+   "target_month": "2025-10-01",
+   "name": "Clonidine 150micrograms/1ml solution for injection ampoules",
+   "category": "C",
+   "conc_t": 0,
+   "y_next1": 1,
+   "d_next": 0.0,
+   "conc_cnt12": 0,
+   "score": 0.0007505941300902177
+  },
+  {
+   "month": "2026-07-01",
+   "target_month": "2026-08-01",
+   "name": "Tapentadol 50mg modified-release capsules",
+   "category": "C",
+   "conc_t": 0,
+   "y_next1": 1,
+   "d_next": 0.0,
+   "conc_cnt12": 0,
+   "score": 0.0007584084166079468
+  },
+  {
+   "month": "2025-10-01",
+   "target_month": "2025-11-01",
+   "name": "Aripiprazole 2.5mg tablets",
+   "category": "C",
+   "conc_t": 0,
+   "y_next1": 1,
+   "d_next": 0.0,
+   "conc_cnt12": 0,
+   "score": 0.0007639180934311229
+  },
+  {
+   "month": "2026-07-01",
+   "target_month": "2026-08-01",
+   "name": "Tapentadol 50mg modified-release capsules",
+   "category": "C",
+   "conc_t": 0,
+   "y_next1": 1,
+   "d_next": 0.0,
+   "conc_cnt12": 0,
+   "score": 0.0007827825350161826
+  }
+ ],
+ "false_alarms_highest_scores": [
+  {
+   "month": "2026-01-01",
+   "target_month": "2026-02-01",
+   "name": "Olanzapine 7.5mg tablets",
+   "category": "M",
+   "conc_t": 0,
+   "y_next1": 0,
+   "d_next": 0.0,
+   "conc_cnt12": 5,
+   "score": 0.5520405037814343
+  },
+  {
+   "month": "2025-03-01",
+   "target_month": "2025-04-01",
+   "name": "Ondansetron 4mg tablets",
+   "category": "M",
+   "conc_t": 0,
+   "y_next1": 0,
+   "d_next": 0.16799173123912947,
+   "conc_cnt12": 7,
+   "score": 0.4721112159975666
+  },
+  {
+   "month": "2026-03-01",
+   "target_month": "2026-04-01",
+   "name": "Esomeprazole 20mg gastro-resistant capsules",
+   "category": "M",
+   "conc_t": 0,
+   "y_next1": 0,
+   "d_next": -0.29219675280630764,
+   "conc_cnt12": 9,
+   "score": 0.4468141332691111
+  },
+  {
+   "month": "2026-07-01",
+   "target_month": "2026-08-01",
+   "name": "Propranolol 80mg modified-release capsules",
+   "category": "C",
+   "conc_t": 0,
+   "y_next1": 0,
+   "d_next": 0.0,
+   "conc_cnt12": 11,
+   "score": 0.42983758400911193
+  },
+  {
+   "month": "2025-09-01",
+   "target_month": "2025-10-01",
+   "name": "Levothyroxine sodium 12.5microgram tablets",
+   "category": "M",
+   "conc_t": 0,
+   "y_next1": 0,
+   "d_next": -0.1414567824401063,
+   "conc_cnt12": 1,
+   "score": 0.422109266315304
+  },
+  {
+   "month": "2025-09-01",
+   "target_month": "2025-10-01",
+   "name": "Propantheline bromide 15mg tablets",
+   "category": "C",
+   "conc_t": 0,
+   "y_next1": 0,
+   "d_next": 0.0,
+   "conc_cnt12": 10,
+   "score": 0.3996839972035787
+  },
+  {
+   "month": "2025-09-01",
+   "target_month": "2025-10-01",
+   "name": "Venlafaxine 225mg modified-release capsules",
+   "category": "M",
+   "conc_t": 0,
+   "y_next1": 0,
+   "d_next": 0.00552705710214596,
+   "conc_cnt12": 8,
+   "score": 0.38598483945144
+  },
+  {
+   "month": "2026-03-01",
+   "target_month": "2026-04-01",
+   "name": "Esomeprazole 40mg gastro-resistant capsules",
+   "category": "M",
+   "conc_t": 0,
+   "y_next1": 0,
+   "d_next": -0.167692246777996,
+   "conc_cnt12": 8,
+   "score": 0.38307886117663753
+  },
+  {
+   "month": "2024-12-01",
+   "target_month": "2025-01-01",
+   "name": "Brimonidine 0.2% eye drops",
+   "category": "M",
+   "conc_t": 0,
+   "y_next1": 0,
+   "d_next": -0.2643347084547898,
+   "conc_cnt12": 6,
+   "score": 0.37557973743785944
+  },
+  {
+   "month": "2025-06-01",
+   "target_month": "2025-07-01",
+   "name": "Duloxetine 30mg gastro-resistant capsules",
+   "category": "M",
+   "conc_t": 0,
+   "y_next1": 0,
+   "d_next": -0.08434114843375085,
+   "conc_cnt12": 3,
+   "score": 0.36844144759144143
+  },
+  {
+   "month": "2025-02-01",
+   "target_month": "2025-03-01",
+   "name": "Buprenorphine 2mg sublingual tablets sugar free",
+   "category": "M",
+   "conc_t": 0,
+   "y_next1": 0,
+   "d_next": 0.0,
+   "conc_cnt12": 1,
+   "score": 0.3578968947481914
+  },
+  {
+   "month": "2025-09-01",
+   "target_month": "2025-10-01",
+   "name": "Ondansetron 4mg tablets",
+   "category": "M",
+   "conc_t": 0,
+   "y_next1": 0,
+   "d_next": -0.2699196161119408,
+   "conc_cnt12": 3,
+   "score": 0.35114672785722517
+  },
+  {
+   "month": "2025-08-01",
+   "target_month": "2025-09-01",
+   "name": "Fenofibrate micronised 160mg tablets",
+   "category": "M",
+   "conc_t": 0,
+   "y_next1": 0,
+   "d_next": 0.0,
+   "conc_cnt12": 7,
+   "score": 0.3510915142702501
+  },
+  {
+   "month": "2025-02-01",
+   "target_month": "2025-03-01",
+   "name": "Methenamine hippurate 1g tablets",
+   "category": "M",
+   "conc_t": 0,
+   "y_next1": 0,
+   "d_next": 0.0,
+   "conc_cnt12": 3,
+   "score": 0.345044920671364
+  },
+  {
+   "month": "2026-07-01",
+   "target_month": "2026-08-01",
+   "name": "Gabapentin 100mg capsules",
+   "category": "M",
+   "conc_t": 0,
+   "y_next1": 0,
+   "d_next": 0.0,
+   "conc_cnt12": 1,
+   "score": 0.34260827430509316
+  }
+ ],
+ "gbm_by_category": {
+  "A": {
+   "p20": 0.6568,
+   "p50": 0.3436,
+   "onset_p20": 0.0818,
+   "onset_p50": 0.0555,
+   "positives": 23.0,
+   "onsets": 7.7273,
+   "months": 22,
+   "rows": 9610,
+   "base_rate": 0.0527,
+   "auc_pr": 0.7175,
+   "auc_roc": 0.9193,
+   "onset_base_rate": 0.0186,
+   "onset_auc_pr": 0.0844,
+   "onset_auc_roc": 0.7759
+  },
+  "C": {
+   "p20": 0.3386,
+   "p50": 0.1491,
+   "onset_p20": 0.0455,
+   "onset_p50": 0.0245,
+   "positives": 10.2273,
+   "onsets": 3.9545,
+   "months": 22,
+   "rows": 55033,
+   "base_rate": 0.0041,
+   "auc_pr": 0.5486,
+   "auc_roc": 0.9517,
+   "onset_base_rate": 0.0016,
+   "onset_auc_pr": 0.0486,
+   "onset_auc_roc": 0.8771
+  },
+  "M": {
+   "p20": 0.9932,
+   "p50": 0.95,
+   "onset_p20": 0.1591,
+   "onset_p50": 0.1127,
+   "positives": 118.1818,
+   "onsets": 23.3636,
+   "months": 22,
+   "rows": 13180,
+   "base_rate": 0.1973,
+   "auc_pr": 0.86,
+   "auc_roc": 0.9154,
+   "onset_base_rate": 0.0482,
+   "onset_auc_pr": 0.1091,
+   "onset_auc_roc": 0.6221
+  }
+ }
+}

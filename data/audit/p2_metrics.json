@@ -1,0 +1,350 @@
+{
+ "panel": {
+  "rows": 487512,
+  "packs": 4678,
+  "months": 155,
+  "from": "2014-01-01",
+  "to": "2026-11-01",
+  "takeda_family_packs": 119,
+  "takeda_family_rows": 13831,
+  "cat_by_latest_month": {
+   "C": 2424,
+   "A": 470,
+   "M": 619,
+   "H": 19
+  },
+  "by_spine_source": {
+   "backcast": 37408,
+   "concession_only": 14,
+   "tariff_file": 336993,
+   "bracketed": 113097
+  },
+  "by_price_source": {
+   "epd_implied": 145434,
+   "None": 5085,
+   "tariff_file": 336993
+  }
+ },
+ "rows_by_year": {
+  "2014": {
+   "rows": 28062,
+   "packs": 2339,
+   "conceded_rows": 174
+  },
+  "2015": {
+   "rows": 28187,
+   "packs": 2446,
+   "conceded_rows": 187
+  },
+  "2016": {
+   "rows": 27663,
+   "packs": 2307,
+   "conceded_rows": 255
+  },
+  "2017": {
+   "rows": 27663,
+   "packs": 2307,
+   "conceded_rows": 582
+  },
+  "2018": {
+   "rows": 27660,
+   "packs": 2305,
+   "conceded_rows": 695
+  },
+  "2019": {
+   "rows": 32201,
+   "packs": 3843,
+   "conceded_rows": 737
+  },
+  "2020": {
+   "rows": 46505,
+   "packs": 3981,
+   "conceded_rows": 641
+  },
+  "2021": {
+   "rows": 46882,
+   "packs": 3997,
+   "conceded_rows": 546
+  },
+  "2022": {
+   "rows": 47306,
+   "packs": 4027,
+   "conceded_rows": 1496
+  },
+  "2023": {
+   "rows": 46362,
+   "packs": 3982,
+   "conceded_rows": 1796
+  },
+  "2024": {
+   "rows": 45582,
+   "packs": 3912,
+   "conceded_rows": 1700
+  },
+  "2025": {
+   "rows": 44321,
+   "packs": 3876,
+   "conceded_rows": 1243
+  },
+  "2026": {
+   "rows": 39118,
+   "packs": 3649,
+   "conceded_rows": 2206
+  }
+ },
+ "join_rate_by_year": {
+  "2014": {
+   "lines": 182,
+   "coded": 0.956,
+   "pack_ever_in_tariff": 0.9655,
+   "matched_to_panel_pack_that_month": 0.9231,
+   "lines_in_file_months": 0,
+   "matched_in_file_months": 0
+  },
+  "2015": {
+   "lines": 191,
+   "coded": 0.9791,
+   "pack_ever_in_tariff": 1.0,
+   "matched_to_panel_pack_that_month": 0.9686,
+   "lines_in_file_months": 68,
+   "matched_in_file_months": 67
+  },
+  "2016": {
+   "lines": 258,
+   "coded": 0.9884,
+   "pack_ever_in_tariff": 1.0,
+   "matched_to_panel_pack_that_month": 0.9767,
+   "lines_in_file_months": 0,
+   "matched_in_file_months": 0
+  },
+  "2017": {
+   "lines": 588,
+   "coded": 0.9898,
+   "pack_ever_in_tariff": 1.0,
+   "matched_to_panel_pack_that_month": 0.9847,
+   "lines_in_file_months": 0,
+   "matched_in_file_months": 0
+  },
+  "2018": {
+   "lines": 713,
+   "coded": 0.9748,
+   "pack_ever_in_tariff": 1.0,
+   "matched_to_panel_pack_that_month": 0.9748,
+   "lines_in_file_months": 0,
+   "matched_in_file_months": 0
+  },
+  "2019": {
+   "lines": 739,
+   "coded": 0.9973,
+   "pack_ever_in_tariff": 1.0,
+   "matched_to_panel_pack_that_month": 0.9973,
+   "lines_in_file_months": 155,
+   "matched_in_file_months": 155
+  },
+  "2020": {
+   "lines": 641,
+   "coded": 1.0,
+   "pack_ever_in_tariff": 1.0,
+   "matched_to_panel_pack_that_month": 1.0,
+   "lines_in_file_months": 641,
+   "matched_in_file_months": 641
+  },
+  "2021": {
+   "lines": 546,
+   "coded": 1.0,
+   "pack_ever_in_tariff": 1.0,
+   "matched_to_panel_pack_that_month": 1.0,
+   "lines_in_file_months": 546,
+   "matched_in_file_months": 546
+  },
+  "2022": {
+   "lines": 1496,
+   "coded": 1.0,
+   "pack_ever_in_tariff": 1.0,
+   "matched_to_panel_pack_that_month": 1.0,
+   "lines_in_file_months": 1496,
+   "matched_in_file_months": 1496
+  },
+  "2023": {
+   "lines": 1796,
+   "coded": 1.0,
+   "pack_ever_in_tariff": 1.0,
+   "matched_to_panel_pack_that_month": 1.0,
+   "lines_in_file_months": 1796,
+   "matched_in_file_months": 1796
+  },
+  "2024": {
+   "lines": 1700,
+   "coded": 1.0,
+   "pack_ever_in_tariff": 1.0,
+   "matched_to_panel_pack_that_month": 1.0,
+   "lines_in_file_months": 1700,
+   "matched_in_file_months": 1700
+  },
+  "2025": {
+   "lines": 1243,
+   "coded": 1.0,
+   "pack_ever_in_tariff": 1.0,
+   "matched_to_panel_pack_that_month": 1.0,
+   "lines_in_file_months": 1243,
+   "matched_in_file_months": 1243
+  },
+  "2026": {
+   "lines": 2206,
+   "coded": 1.0,
+   "pack_ever_in_tariff": 1.0,
+   "matched_to_panel_pack_that_month": 1.0,
+   "lines_in_file_months": 2206,
+   "matched_in_file_months": 2206
+  }
+ },
+ "join_rate_file_months_overall": 0.9999,
+ "unmatched_in_file_months_top": [
+  [
+   "Flecanide 50mg tablets",
+   60.0,
+   1,
+   "2015-12-01"
+  ]
+ ],
+ "unmatched_in_file_months_distinct": 1,
+ "coverage": {
+  "price_pence": {
+   "all": 0.9896,
+   "2014_2019_09": 0.9682,
+   "2019_10_on": 1.0
+  },
+  "tariff_price_pence": {
+   "all": 0.6913,
+   "2014_2019_09": 0.0591,
+   "2019_10_on": 1.0
+  },
+  "category": {
+   "all": 0.9759,
+   "2014_2019_09": 0.9265,
+   "2019_10_on": 1.0
+  },
+  "bnf_code": {
+   "all": 0.999,
+   "2014_2019_09": 0.9993,
+   "2019_10_on": 0.9988
+  },
+  "items": {
+   "all": 0.7183,
+   "2014_2019_09": 0.9823,
+   "2019_10_on": 0.5893
+  },
+  "family_items": {
+   "all": 0.9419,
+   "2014_2019_09": 0.9828,
+   "2019_10_on": 0.9219
+  },
+  "paid_price_pence": {
+   "all": 0.7183,
+   "2014_2019_09": 0.9823,
+   "2019_10_on": 0.5893
+  },
+  "n_suppliers_generic_2026": {
+   "all": 0.999,
+   "2014_2019_09": 0.9993,
+   "2019_10_on": 0.9988
+  },
+  "y_next1": {
+   "all": 0.9855,
+   "2014_2019_09": 1.0,
+   "2019_10_on": 0.9784
+  },
+  "y_next3": {
+   "all": 0.971,
+   "2014_2019_09": 1.0,
+   "2019_10_on": 0.9568
+  }
+ },
+ "reasons": {
+  "price_reason": {
+   "no_tariff_file_and_paid_price_is_concession_price": 2408,
+   "no_tariff_file_and_no_prescribing": 2576,
+   "no_tariff_file_and_no_bnf_map": 101
+  },
+  "category_reason": {
+   "pack_not_in_tariff_file_that_month": 14,
+   "category_differs_between_bracketing_files": 11738
+  },
+  "volume_reason": {
+   "no_prescribing_recorded": 126239,
+   "no_bnf_map": 500,
+   "volume_not_yet_published": 10599
+  },
+  "map_reason": {
+   "vmpp_not_in_bnf_snomed_map": 500
+  }
+ },
+ "implied_price_validation": {
+  "epd": {
+   "not_conceded": {
+    "n": 47829,
+    "median_ratio": 1.0,
+    "within_2pct": 0.8631,
+    "within_10pct": 0.9211
+   },
+   "conceded": {
+    "n": 853,
+    "median_ratio": 1.72,
+    "within_2pct": 0.0047,
+    "within_10pct": 0.0598
+   },
+   "not_conceded_cat_A": {
+    "n": 9553,
+    "median_ratio": 1.0,
+    "within_2pct": 0.8715,
+    "within_10pct": 0.9633
+   },
+   "not_conceded_cat_C": {
+    "n": 27123,
+    "median_ratio": 1.0,
+    "within_2pct": 0.8251,
+    "within_10pct": 0.878
+   },
+   "not_conceded_cat_M": {
+    "n": 11153,
+    "median_ratio": 1.0009,
+    "within_2pct": 0.9484,
+    "within_10pct": 0.9897
+   },
+   "conceded_closer_to_concession_price": 0.9941
+  },
+  "pca": {
+   "not_conceded": {
+    "n": 107803,
+    "median_ratio": 1.0,
+    "within_2pct": 0.8952,
+    "within_10pct": 0.9474
+   },
+   "conceded": {
+    "n": 8399,
+    "median_ratio": 1.3456,
+    "within_2pct": 0.0229,
+    "within_10pct": 0.1774
+   },
+   "not_conceded_cat_A": {
+    "n": 32452,
+    "median_ratio": 1.0,
+    "within_2pct": 0.8622,
+    "within_10pct": 0.9597
+   },
+   "not_conceded_cat_C": {
+    "n": 39152,
+    "median_ratio": 1.0,
+    "within_2pct": 0.8494,
+    "within_10pct": 0.8965
+   },
+   "not_conceded_cat_M": {
+    "n": 36139,
+    "median_ratio": 1.0007,
+    "within_2pct": 0.9742,
+    "within_10pct": 0.9915
+   },
+   "conceded_closer_to_concession_price": 0.9892
+  }
+ }
+}
